@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>现代西班牙语 学生用书 1 · 学习站</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn sidebar-toggle" id="sidebarToggle" title="目录">☰</button>
+
+  <div class="page-nav">
+    <span class="cur-page" id="curPage" title="当前页">P.—</span>
+    <input class="page-input" id="pageInput" type="text" inputmode="numeric" autocomplete="off"
+           placeholder="跳页" title="输入书上页码（1–289）后回车跳转">
+  </div>
+
+  <div class="brand">
+    <div class="brand-mark">Ñ</div>
+    <div class="brand-text">
+      <strong>现代西班牙语</strong>
+      <span>ESPAÑOL MODERNO · 学生用书 1</span>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <span class="search-ico">⌕</span>
+    <input id="search" type="search" placeholder="搜索课文要点、语法、笔记…  ( / )" autocomplete="off">
+    <div id="searchResults" class="search-results" hidden></div>
+  </div>
+
+  <div class="top-actions">
+    <span class="save-flag" id="saveFlag"></span>
+    <a class="btn ghost nav-link" href="text.html" title="切换到可编辑的文字版">文字版</a>
+    <button class="btn ghost" id="exportBtn" title="导出全部笔记为 Markdown">导出笔记</button>
+    <button class="btn ghost" id="backupBtn" title="备份为 JSON（可再导入）">备份</button>
+    <button class="btn ghost" id="importBtn" title="导入 JSON 备份">导入</button>
+    <button class="icon-btn" id="themeBtn" title="切换主题">◐</button>
+    <input type="file" id="importFile" accept="application/json" hidden>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-head">
+      <div class="side-title">目录 · ÍNDICE</div>
+      <div class="progress-box">
+        <div class="progress-ring" id="progressRing"><span>0</span><small>/16</small></div>
+        <div class="progress-text">已学完 <b id="doneCount">0</b> 课</div>
+      </div>
+    </div>
+    <nav class="tree" id="tree"></nav>
+    <div class="side-foot">扫描页图片取自本地 PDF · 笔记保存在本机浏览器</div>
+  </aside>
+
+  <main class="main" id="main">
+    <div id="view" class="view"></div>
+  </main>
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lb-bar">
+    <button class="lb-btn" id="lbPrev" title="上一页">‹</button>
+    <span id="lbLabel"></span>
+    <button class="lb-btn" id="lbNext" title="下一页">›</button>
+    <button class="lb-btn" id="lbZoomOut" title="缩小">−</button>
+    <button class="lb-btn" id="lbZoomIn" title="放大">+</button>
+    <button class="lb-btn" id="lbClose" title="关闭">✕</button>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <img id="lbImg" alt="教材页面">
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/notebook.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+/* 文字版专用样式，叠加在 style.css 之上 */
+
+/* 左栏文字 + 右侧笔记，需要比图文版更宽 */
+.view { max-width: 1120px; }
+
+.tx-stat { margin-top: 8px; font-size: 12px; color: var(--muted); }
+.tx-stat b { color: var(--ink); }
+
+.tx-head { position: relative; padding: 22px 0 6px; }
+.tx-kicker { font-size: 11px; letter-spacing: 2px; color: var(--accent); text-transform: uppercase; }
+.tx-title { font-family: Georgia, "Songti SC", serif; font-size: 34px; margin: 6px 0 2px; }
+.tx-title span { color: var(--accent); font-style: italic; font-size: 20px; margin-left: 8px; }
+.tx-meta { color: var(--muted); font-size: 12.5px; display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px; }
+.tx-meta span::before { content: "·"; margin-right: 7px; color: var(--faint); }
+.tx-meta span:first-child::before { content: none; }
+
+.tx-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin: 16px 0 8px; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--panel);
+}
+.tx-toolbar .sep { width: 1px; height: 22px; background: var(--line); margin: 0 4px; }
+.tx-toolbar button {
+  height: 28px; padding: 0 10px; border-radius: 6px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--panel-2); color: var(--muted); font-size: 12px;
+}
+.tx-toolbar button:hover { border-color: var(--accent); color: var(--accent); }
+.tx-toolbar button.on { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.tx-toolbar .hint { margin-left: auto; font-size: 11.5px; color: var(--faint); }
+
+.tx-page {
+  padding: 18px 0 16px;
+  border-bottom: 1px dashed var(--line);
+  scroll-margin-top: 80px;
+}
+.tx-page:last-child { border-bottom: 0; }
+.tx-page.target { background: color-mix(in srgb, var(--accent) 6%, transparent); border-radius: 10px; }
+
+.tx-phead { display: flex; align-items: center; gap: 9px; font-size: 12px; color: var(--muted); margin-bottom: 9px; }
+.tx-phead .pid { font-weight: 700; color: var(--ink); letter-spacing: .5px; }
+.tx-phead .badge {
+  font-size: 10.5px; padding: 1px 7px; border-radius: 10px; border: 1px solid var(--line);
+  color: var(--faint); opacity: 0;
+  transition: opacity .15s;
+}
+.tx-page.modified .badge { opacity: 1; color: var(--red); border-color: color-mix(in srgb, var(--red) 40%, var(--line)); }
+.tx-phead .spacer { flex: 1; }
+.tx-phead button {
+  border: 1px solid var(--line); background: var(--panel-2); color: var(--muted);
+  border-radius: 6px; font-size: 11px; padding: 2px 8px; cursor: pointer; white-space: nowrap;
+}
+.tx-phead button:hover { border-color: var(--accent); color: var(--accent); }
+
+.tx-body { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 0; align-items: stretch; }
+.tx-content { padding: 12px 14px 14px; min-width: 0; }
+.tx-note-slot { border-left: 1px solid var(--line); display: flex; }
+
+.tx-pageimg {
+  width: 100%; display: block; cursor: zoom-in;
+  border: 1px solid var(--line); border-radius: 9px;
+  background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+}
+
+.tx-thumb img {
+  width: 100%; display: block; border: 1px solid var(--line);
+  border-radius: 8px; background: #fff; cursor: zoom-in;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+}
+
+.tx-text {
+  white-space: pre-wrap; tab-size: 8;
+  min-height: 74px;
+  padding: 14px 16px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--panel);
+  font-size: 14.5px; line-height: 1.85; color: var(--ink);
+  outline: none; transition: border-color .15s, box-shadow .15s;
+}
+.tx-text:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.tx-text:empty::before { content: "（本页没有识别到文字，可直接在这里输入）"; color: var(--faint); }
+.tx-page.blank .tx-text { border-style: dashed; }
+
+.tx-empty-note { font-size: 11.5px; color: var(--faint); margin-top: 6px; }
+
+/* 字号 */
+body.tx-small .tx-text { font-size: 13px; }
+body.tx-large .tx-text { font-size: 16.5px; }
+
+/* 隐藏原页缩略图 */
+body.hide-thumbs .tx-body { grid-template-columns: 1fr; }
+body.hide-thumbs .tx-thumb { display: none; }
+
+@media (max-width: 900px) {
+  .tx-body { grid-template-columns: 1fr; }
+  .tx-note-slot { border-left: 0; border-top: 1px solid var(--line); }
+  .tx-content { padding: 10px 0 4px; }
+  .tx-title { font-size: 26px; }
+  .tx-toolbar .hint { display: none; }
+}
