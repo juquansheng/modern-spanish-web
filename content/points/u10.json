@@ -1,0 +1,225 @@
+{
+  "unit": 10,
+  "items": [
+    {
+      "id": "p_u10_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "如何命令或祈使",
+      "titleEs": "Pedir y dar órdenes",
+      "kind": "comm",
+      "bodyMd": [
+        "命令可以**直来直去**（`Siéntate` 坐下），也可以**绕个弯**（`¿Te importa sentarte?` 介意坐下吗？）。",
+        "礼貌度大致排序：命令式 + por favor ＜ 疑问句请求 ＜ `¿Podrías...?`（能……吗？）。",
+        "对服务人员或陌生人用 usted 形更稳妥：`Pase, por favor`（您请进）。",
+        "朋友、家人之间 tú 命令式是常态，语气靠语调和句末的 `vale`、`porfa` 调节。"
+      ],
+      "examples": [
+        { "es": "Pásame la sal, por favor.", "zh": "请把盐递给我。" },
+        { "es": "¿Podrías bajar un poco la voz?", "zh": "能稍微小点声吗？" }
+      ],
+      "pitfalls": ["否定的祈使句不用命令式原形，要换虚拟式：`No hables`（别说话），~~No habla~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_v_0",
+      "sec": "vocabulario",
+      "itemIndex": 0,
+      "title": "abrigar",
+      "titleEs": "Abrigar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`abrigar` 意为“使保暖、御寒”，常用自复形式 `abrigarse`（穿暖和、保暖）。",
+        "口语高频句：`Abrígate bien`（穿暖和点）、`La manta abriga mucho`（这毯子很暖和）。",
+        "引申义：`abrigar una esperanza`（怀有希望）、`abrigar sospechas`（心存疑虑）。",
+        "相关名词：`abrigo`（大衣）——冬天出门常听 `Ponte el abrigo`（把大衣穿上）。"
+      ],
+      "examples": [
+        { "es": "Abrígate bien, que hace mucho frío fuera.", "zh": "穿暖和点，外面很冷。" },
+        { "es": "Este abrigo abriga muchísimo.", "zh": "这件大衣非常暖和。" }
+      ],
+      "pitfalls": ["指自己保暖要用自复式：`Abrígate bien`，省掉代词的 ~~Abriba bien~~/~~Abriga bien~~（指自己时）不自然。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_v_1",
+      "sec": "vocabulario",
+      "itemIndex": 1,
+      "title": "creer",
+      "titleEs": "Creer",
+      "kind": "vocab",
+      "bodyMd": [
+        "`creer` 表示“相信、认为”，后接**原形动词**（`Creo llegar tarde`）或 **que 从句**（`Creo que tienes razón`）。",
+        "与 `pensar` 有分工：`creer` 偏“信以为真”，`pensar` 偏“思考、打算”。",
+        "口语回答常用 `Lo creo`（我信）、`No lo creo`（我不信）、`Hombre, no`（哪儿啊）。",
+        "问句 `¿Lo crees?`（你信吗？）在年轻人之间还简化成 `¿Tú crees?`。"
+      ],
+      "examples": [
+        { "es": "¿Crees que va a llover mañana?", "zh": "你觉得明天会下雨吗？" },
+        { "es": "Creo que esta vez tienes razón.", "zh": "我觉得这回你说得对。" }
+      ],
+      "pitfalls": ["`creer` 否定后接虚拟式（`No creo que venga`），肯定后接陈述式（`Creo que viene`），别弄反。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_v_2",
+      "sec": "vocabulario",
+      "itemIndex": 2,
+      "title": "necesitar",
+      "titleEs": "Necesitar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`necesitar` = 需要，后接**名词**（`necesito ayuda` 我需要帮助）或**原形动词**（`necesito descansar` 我需要休息）。",
+        "提问常用 `¿Necesitas algo?`（需要点什么吗？）；服务场景说 `¿Necesita ayuda?`（您需要帮忙吗？）。",
+        "近义无人称结构 `hacer falta`：`Hace falta más azúcar`（还需要点糖），主语不是人。",
+        "购物高频句：`Solo estoy mirando, gracias`（我只是看看，谢谢）常用来回应 `¿Necesita algo?`。"
+      ],
+      "examples": [
+        { "es": "Necesito un poco de ayuda con esta caja.", "zh": "这个箱子我需要帮下忙。" },
+        { "es": "¿Necesitas algo más de la tienda?", "zh": "你还要店里买点什么吗？" }
+      ],
+      "pitfalls": ["`necesitar` 后接动词必须用**原形**，~~necesito comprando~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_v_3",
+      "sec": "vocabulario",
+      "itemIndex": 3,
+      "title": "recordar",
+      "titleEs": "Recordar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`recordar` 有两层意思：“记得、回想起”和“提醒”：`Recuerdo tu cumpleaños`（我记得你的生日）、`Te recuerdo la cita`（提醒你一下约会）。",
+        "音变动词 **e→ie**：`recuerdo`、`recuerdas`、`recuerda`、`recordamos`、`recordáis`、`recuerdan`。",
+        "`recordar + inf.` = 记得做过某事；`recordar que + 句子` = 提醒某人某事。",
+        "近义 `acordarse de`：`Me acuerdo de ti`（我想起你），两者常可互换。"
+      ],
+      "examples": [
+        { "es": "Recuérdame comprar pan cuando salgas.", "zh": "你出门的时候提醒我买面包。" },
+        { "es": "Recuerdo muy bien la primera vez que fuimos allí.", "zh": "我们第一次去那儿的情景我记得很清楚。" }
+      ],
+      "pitfalls": ["`acordarse` 必须带介词 de：`Me acuerdo de él`，~~Me acuerdo él~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_v_4",
+      "sec": "vocabulario",
+      "itemIndex": 4,
+      "title": "traer / llevar",
+      "titleEs": "Traer / llevar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`traer` = 带来、拿来（朝说话人方向）；`llevar` = 带走、拿走（离开说话人方向）。",
+        "对比记忆：`Trae el libro aquí`（把书拿过来）↔ `Lleva el libro a casa`（把书带回家去）。",
+        "`llevar + gerundio` 还能表示“已经……多久”：`Llevo dos horas esperando`（我已经等了两小时）。",
+        "点餐常用 `¿Me traes un café?`（帮我带杯咖啡好吗？）。"
+      ],
+      "examples": [
+        { "es": "¿Puedes traerme la chaqueta del coche?", "zh": "能帮我把车里的外套拿来吗？" },
+        { "es": "Llevo estudiando español dos años.", "zh": "我学西班牙语已经两年了。" }
+      ],
+      "pitfalls": ["方向别搞反：朝自己来用 `traer`，离自己去用 `llevar`，说反了对方会理解错。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "命令式第一人称复数 (NOSOTROS/AS) 和第二人称复数亲昵式 (VOSOTROS/AS)",
+      "titleEs": "Imperativo de nosotros/as y vosotros/as",
+      "kind": "grammar",
+      "bodyMd": [
+        "`nosotros` 命令式 = **虚拟式现在时第一人称复数**：`hablemos`（咱们说吧）、`comamos`（咱们吃吧），用于提议一起做。",
+        "`vosotros` 命令式 = 原形动词 **-r 改 -d**：`hablad`、`comed`、`escribid`；否定回到虚拟式：`no habléis`。",
+        "代词与动词连写同样加重音：`sentémonos`（咱们坐吧）、`digámoselo`（咱们告诉他吧）。",
+        "表达“咱们去做……吧”也可用 `vamos a + inf.`，语气比 `hablemos` 更口语。"
+      ],
+      "examples": [
+        { "es": "Trabajemos juntos esta tarde, ¿vale?", "zh": "下午咱们一起干活吧，好吗？" },
+        { "es": "Chicos, comed despacio, no hay prisa.", "zh": "孩子们，慢慢吃，不着急。" }
+      ],
+      "pitfalls": ["`vosotros` 肯定命令式以 **-d** 结尾，写成 ~~hablar~~、~~habláis~~ 都不是命令式。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "不规则动词 SABER, SER, TRAER 和 VER 的命令式变位",
+      "titleEs": "Imperativo irregular de saber, ser, traer y ver",
+      "kind": "grammar",
+      "bodyMd": [
+        "`ser`：tú `sé`、usted `sea`、nosotros `seamos`、vosotros `sed`、ustedes `sean`——`Sé amable`（请友善点）。",
+        "`saber`：tú `sabe`、usted `sepa`、nosotros `sepamos`、vosotros `sabed`、ustedes `sepan`。",
+        "`traer`：tú `trae`、usted `traiga`、nosotros `traigamos`、vosotros `traed`、ustedes `traigan`。",
+        "`ver`：tú `ve`、usted `vea`、nosotros `veamos`、vosotros `ved`、ustedes `vean`。"
+      ],
+      "examples": [
+        { "es": "Sé paciente con los niños.", "zh": "对孩子们耐心点。" },
+        { "es": "No te quedes sin comer: traedme otra silla.", "zh": "别饿着：再给我拿把椅子来。" }
+      ],
+      "pitfalls": ["`sé` 一字两用：`Sé bueno`（ser 命令式，要乖）vs `No lo sé`（saber，我不知道），靠语境区分。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "直接宾语从句",
+      "titleEs": "Oraciones sustantivas de objeto directo",
+      "kind": "grammar",
+      "bodyMd": [
+        "由 `que` 引导的从句充当动词的直接宾语：`Quiero que vengas`（我想让你来）、`Dijo que no`（他说不）。",
+        "从句有自己的主语时用 `que` 连接，中文常省略对应词，但西语的 `que` 不能省。",
+        "主句是否定、疑问或表愿望/情感时，宾语从句常用**虚拟式**：`No creo que sea verdad`（我不信这是真的）。",
+        "时态呼应：主句过去时，从句常跟过去虚拟式或未完成过去时：`Me dijo que no podía venir`（他说来不了）。"
+      ],
+      "examples": [
+        { "es": "Espero que tengas un buen viaje.", "zh": "祝你旅途愉快。" },
+        { "es": "Ya sabes que la tienda abre a las nueve.", "zh": "你知道商店九点开门。" }
+      ],
+      "pitfalls": ["`que` 不可省略：~~Espero tengas~~ 是错的，必须说 `Espero que tengas`。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "不规则动词 ELEGIR 和 MOSTRAR 的陈述式现在时变位",
+      "titleEs": "Conjugación de elegir y mostrar en presente de indicativo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`elegir`（选择）e→i 音变，且 g→j 拼写调整：`elijo`、`eliges`、`elige`、`elegimos`、`elegís`、`eligen`。",
+        "`mostrar`（展示）o→ue 音变：`muestro`、`muestras`、`muestra`、`mostramos`、`mostráis`、`muestran`。",
+        "同类规律：`elegir` 与 `corregir`、`seguir` 一族；`mostrar` 与 `probar`、`encontrar`、`volver` 一族。",
+        "常用句：`Te muestro la foto`（我给你看照片）、`Elijo el menú del día`（我要今日套餐）。"
+      ],
+      "examples": [
+        { "es": "Elijo el asiento de la ventana.", "zh": "我选靠窗的座位。" },
+        { "es": "Te muestro cómo funciona la máquina.", "zh": "我演示一下这台机器怎么用。" }
+      ],
+      "pitfalls": ["`elegir` 的 yo 形是 `elijo`，写成 ~~eligo~~ 是混淆了 g/j 拼写规则。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u10_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语国家的姓氏",
+      "titleEs": "Los apellidos en los países hispanohablantes",
+      "kind": "culture",
+      "bodyMd": [
+        "西班牙语姓名 = **名 + 父姓 + 母姓**，日常称呼用父姓：`Gabriel García Márquez` 称 `Sr. García`。",
+        "结婚不改姓，子女同时继承父姓和母姓，家族脉络代代相连。",
+        "常见姓氏多来自地名、职业或父名：`García`、`Fernández`、`López`、`Rodríguez`。",
+        "拉美有些地区习惯只用父姓，或在正式文件中省略母姓，随国家略有差异。"
+      ],
+      "examples": [
+        { "es": "Ana López Gómez se llama de casada Ana López Gómez.", "zh": "安娜·洛佩斯·戈麦斯婚后姓名不变。" },
+        { "es": "El apellido paterno va antes del materno.", "zh": "父姓排在母姓之前。" }
+      ],
+      "pitfalls": ["问“贵姓”要说 `¿Cómo se apellida usted?`，问 ~~¿Cuál es su nombre?~~ 是在问名字不是姓。"],
+      "source": "ai-original"
+    }
+  ]
+}

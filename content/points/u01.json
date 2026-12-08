@@ -1,0 +1,291 @@
+{
+  "unit": 1,
+  "items": [
+    {
+      "id": "p_u01_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "问候",
+      "titleEs": "Saludos",
+      "kind": "comm",
+      "bodyMd": [
+        "*hola* 是最通用的打招呼，对应“你好”。按一天时段问候更自然：*buenos días*（上午）、*buenas tardes*（下午到傍晚）、*buenas noches*（晚上见面或道晚安）。",
+        "道别可说 *adiós*（走开较久）、*hasta luego*（回头见）、*hasta mañana*（明天见）。朋友间 *nos vemos* 很常用。",
+        "问候常配动作：握手 *apretón de manos*，熟人贴面 *beso*。初次见面或对长辈多用 *¿Cómo está usted?*。"
+      ],
+      "examples": [
+        { "es": "Hola, ¿qué tal?", "zh": "嗨，最近怎么样？" },
+        { "es": "Buenas tardes, hasta mañana.", "zh": "下午好，明天见。" }
+      ],
+      "pitfalls": ["*buenas noches* 既可晚上问好，也可道晚安，不是只译“晚安”。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "自我介绍",
+      "titleEs": "Presentarse",
+      "kind": "comm",
+      "bodyMd": [
+        "自我介绍核心句式：*Me llamo…*（我叫……）与 *Soy…*（我是……）。",
+        "说来自哪里用 *Soy de + 地名*：*Soy de China* / *Soy de Pekín*。更正式可用 *Mi nombre es…*。",
+        "说完名字常补一句身份或问候收尾：*Soy estudiante. Mucho gusto.*"
+      ],
+      "examples": [
+        { "es": "Me llamo Li y soy de China.", "zh": "我叫李，来自中国。" },
+        { "es": "Soy Marta, mucho gusto.", "zh": "我是 Marta，很高兴认识你。" }
+      ],
+      "pitfalls": ["*llamarse* 是自复动词，必须带 *me*：*Me llamo Ana*，不能说 ~~llamo Ana~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_c_2",
+      "sec": "comunicacion",
+      "itemIndex": 2,
+      "title": "介绍他人",
+      "titleEs": "Presentar a otras personas",
+      "kind": "comm",
+      "bodyMd": [
+        "介绍他人用 *Este es… / Esta es…*（这位是……）；正式场合可用 *Le presento a…*。",
+        "介绍时常补关系或身份：*Es mi amigo* / *Es mi profesora* / *Es mi compañero de clase*。",
+        "被介绍后的标准回应是 *Mucho gusto* 或 *Encantado / Encantada*。"
+      ],
+      "examples": [
+        { "es": "Este es mi compañero Pablo.", "zh": "这是我的同事 Pablo。" },
+        { "es": "Le presento a mi prima, Lucía.", "zh": "我给您介绍一下我的表妹 Lucía。" }
+      ],
+      "pitfalls": ["*encantado* 随说话人性数变：男性 *encantado*，女性 *encantada*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "音素：元音 a, e, i, o, u",
+      "titleEs": "Vocales a, e, i, o, u",
+      "kind": "phonetics",
+      "bodyMd": [
+        "西语只有五个元音音素：*a, e, i, o, u*，每个音短促、清晰、口型固定，不像英语那样滑动。",
+        "*a* 近“啊”，*e* 近“欸”（半开），*i* 近“衣”，*o* 近“欧”但不滑动，*u* 近“乌”。",
+        "元音永不弱读成“呃”：*mesa* 里的 *e* 和 *a* 都要读满。"
+      ],
+      "examples": [
+        { "es": "Ana tiene un mapa.", "zh": "Ana 有一张地图。（练 a/e/i/o/u）" },
+        { "es": "mesa, sino, ojo, uno", "zh": "元音作音节核心的对比练习" }
+      ],
+      "pitfalls": ["*o* 不要读成英语 go 里的双元音；西语 *o* 是单音。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "辅音 l (ll), m, n, p, s, t",
+      "titleEs": "Consonantes l (ll), m, n, p, s, t",
+      "kind": "phonetics",
+      "bodyMd": [
+        "*m* 双唇、*n* 舌尖齿龈，比中文拼音更短促：*mama, nana*。",
+        "*p, t* 是不送气清塞音：*papa, tata*，听感接近拼音的 b/d，不要喷气。",
+        "*l* 舌尖抵上齿龈 *luna*；*ll* 在多数地区读近“耶”（*llave*）。",
+        "*s* 在词首或元音间是清晰齿龈擦音：*sal, casa*。"
+      ],
+      "examples": [
+        { "es": "Mamá come sopa.", "zh": "妈妈喝汤。（练 m/p/s）" },
+        { "es": "La luna está en el mapa.", "zh": "月亮在地图上。（练 l/m/n/p/t）" }
+      ],
+      "pitfalls": ["*p, t* 不送气：*pato* 不要读成“趴兔”。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_f_2",
+      "sec": "fonetica",
+      "itemIndex": 2,
+      "title": "分音节规则 (I)",
+      "titleEs": "División silábica (I)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "一个元音构成一个音节核心：*a-ma* 两音节，*es-tu-dian-te* 四音节。",
+        "辅音夹在两个元音之间时，一般跟后面的元音走：*pa-pa*、*me-sa*。",
+        "辅音连缀 *pr, pl, br, tr, dr, gr, cr, fr* 等算一个音节单位，不拆开：*a-prue-bo*。"
+      ],
+      "examples": [
+        { "es": "ma-no", "zh": "mano 分成 ma-no 两音节" },
+        { "es": "ca-sa", "zh": "casa 分成 ca-sa" }
+      ],
+      "pitfalls": ["两个强元音不是二重元音时要拆开：*ba-ul* 是 ba-ul，不是 bau-l。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_f_3",
+      "sec": "fonetica",
+      "itemIndex": 3,
+      "title": "词与词之间的连读",
+      "titleEs": "Enlace entre palabras",
+      "kind": "phonetics",
+      "bodyMd": [
+        "前一词以元音结尾、后一词以元音开头时，口语里常连成一股气流：*Es una amiga*。",
+        "辅音结尾 + 元音开头也会自然滑过去：*son amigos*。",
+        "连读只影响口语节奏，不影响书写；西语语流比中文更连贯。"
+      ],
+      "examples": [
+        { "es": "Ella es amiga de Ana.", "zh": "她是 Ana 的朋友。（es-a 连读）" },
+        { "es": "Tenemos una idea.", "zh": "我们有个主意。（una-idea 连读）" }
+      ],
+      "pitfalls": ["连读不能吞掉重读音节的元音；*es una* 里的 e 仍要读清。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "普通名词与专有名词",
+      "titleEs": "Sustantivos comunes y propios",
+      "kind": "grammar",
+      "bodyMd": [
+        "普通名词指一类事物（*mesa, libro*），书写小写；专有名词指特定的人地机构（*Ana, Madrid*），**首字母必须大写**。",
+        "例：*Ana es estudiante.*",
+        "易错：月份、星期、语言名小写（*español, lunes*），国家名大写（*España*）。"
+      ],
+      "examples": [
+        { "es": "Ana es estudiante.", "zh": "Ana 是学生。" },
+        { "es": "Madrid es la capital de España.", "zh": "马德里是西班牙的首都。" }
+      ],
+      "pitfalls": ["国家名大写、语言名小写：*España* / *español*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "名词的单数 (I)",
+      "titleEs": "El número singular (I)",
+      "kind": "grammar",
+      "bodyMd": [
+        "本课先掌握单数名词：*casa, libro, coche*，前面常带定冠词 *el / la*。",
+        "表示“一（个）”用不定冠词 *un / una*：*un libro, una mesa*。",
+        "单数名词作主语，动词用单数形式：*La casa es grande.*"
+      ],
+      "examples": [
+        { "es": "El libro es nuevo.", "zh": "这本书是新的。" },
+        { "es": "Tengo una hermana.", "zh": "我有一个姐姐。" }
+      ],
+      "pitfalls": ["阳性单数用 *el*，阴性用 *la*：*el libro* 但 *la casa*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "名词的性",
+      "titleEs": "El género de los sustantivos",
+      "kind": "grammar",
+      "bodyMd": [
+        "名词分阴性、阳性：*-o* 多为阳性（*libro*），*-a* 多为阴性（*mesa*）。",
+        "不按词尾的特例：*problema* 阳性（*el problema*），*mano* 阴性（*la mano*）。",
+        "人称名词常通过词尾变性：*amigo / amiga*，*profesor / profesora*。"
+      ],
+      "examples": [
+        { "es": "El problema es fácil.", "zh": "这个问题很容易。（阳性）" },
+        { "es": "La mano derecha.", "zh": "右手。（阴性）" }
+      ],
+      "pitfalls": ["*-ma* 结尾的希腊语来源名词多为阳性：*el problema, el sistema*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "主格人称代词",
+      "titleEs": "Pronombres personales sujeto",
+      "kind": "grammar",
+      "bodyMd": [
+        "主格代词：*yo, tú, usted, él, ella, nosotros/as, vosotros/as, ustedes, ellos/ellas*。",
+        "西语动词变位已带人称，日常常省略主语：*Soy de China* 比 *Yo soy de China* 自然。",
+        "*tú* 是亲昵“你”；*usted*（缩写 *Ud.*）是礼貌“您”，动词跟第三人称形式。"
+      ],
+      "examples": [
+        { "es": "Tú eres mi amigo.", "zh": "你是我的朋友。" },
+        { "es": "Usted es muy amable.", "zh": "您真客气。" }
+      ],
+      "pitfalls": ["*tú*（你）带重音符号；*tu*（你的）不带：*tú eres* vs *tu casa*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "系动词 SER 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo del verbo SER",
+      "kind": "grammar",
+      "bodyMd": [
+        "*ser* 表本质、身份、职业、来源、材质：*Soy profesor.* / *Es de México.* / *Es de madera.*",
+        "变位一行速记：**soy · eres · es · somos · sois · son**。",
+        "固有属性用 *ser*；临时状态、位置通常用 *estar*（后续展开）。"
+      ],
+      "examples": [
+        { "es": "Ella es médica.", "zh": "她是医生。" },
+        { "es": "Somos estudiantes de español.", "zh": "我们是西班牙语学生。" }
+      ],
+      "pitfalls": ["第一人称 *soy* 高度不规则，不要按 -er 类推成 ~~yo so~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_o_0",
+      "sec": "ortografia",
+      "itemIndex": 0,
+      "title": "大小写规则",
+      "titleEs": "Mayúsculas y minúsculas",
+      "kind": "spelling",
+      "bodyMd": [
+        "句首字母、专有名词（人名、地名、国名）大写：*María vive en Bogotá*。",
+        "语言、星期、月份、国籍形容词小写：*hablo español, el lunes, en mayo, un coche japonés*。",
+        "文章标题里实词才大写，冠词、介词通常小写（风格可统一）。"
+      ],
+      "examples": [
+        { "es": "Luis estudia francés en París.", "zh": "Luis 在巴黎学法语。" },
+        { "es": "El jueves vamos a Sevilla.", "zh": "周四我们去塞维利亚。" }
+      ],
+      "pitfalls": ["星期小写：*el lunes*，不要写成 ~~el Lunes~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_o_1",
+      "sec": "ortografia",
+      "itemIndex": 1,
+      "title": "问号和感叹号的书写",
+      "titleEs": "Signos de interrogación y exclamación",
+      "kind": "spelling",
+      "bodyMd": [
+        "西语问句、感叹句**首尾都有标点**：*¿…?* 与 *¡…!*。",
+        "开倒的 *¿*、*¡* 不能省略：*¿Cómo estás?* / *¡Qué bien!*",
+        "间接引语的问句不加问号：*No sé cómo estás.*（句末不写 ¿?）"
+      ],
+      "examples": [
+        { "es": "¿Cómo te llamas?", "zh": "你叫什么名字？" },
+        { "es": "¡Feliz cumpleaños!", "zh": "生日快乐！" }
+      ],
+      "pitfalls": ["句中嵌入的直接问句也要成对加标点：*¿Sabes dónde está Ana?*"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u01_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语与西班牙语国家",
+      "titleEs": "El español y los países hispanohablantes",
+      "kind": "culture",
+      "bodyMd": [
+        "*español* 与 *castellano* 指同一语言；西班牙本土常称 *castellano*，美洲更常说 *español*。",
+        "西语是二十多个国家和地区的官方语言，覆盖欧洲、美洲以及非洲的赤道几内亚。",
+        "口音有别（*seseo*、*tuteo* 与 *usted* 的使用），但书面语高度互通。"
+      ],
+      "examples": [
+        { "es": "El español se habla en muchos países.", "zh": "西班牙语在很多国家使用。" },
+        { "es": "México, Colombia y Chile hablan español.", "zh": "墨西哥、哥伦比亚和智利说西班牙语。" }
+      ],
+      "pitfalls": ["语言名 *español* 小写；国家名 *España* 才大写。"],
+      "source": "ai-original"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>现代西班牙语 1 · 知识点</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lex.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn sidebar-toggle" id="sidebarToggle" title="目录">☰</button>
+
+  <div class="brand">
+    <div class="brand-mark">Ñ</div>
+    <div class="brand-text">
+      <strong>知识点</strong>
+      <span>ESPAÑOL MODERNO · PUNTOS CLAVE</span>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <span class="search-ico">⌕</span>
+    <input id="search" type="search" placeholder="搜索知识点标题 / 核心西语词…  ( / )" autocomplete="off" spellcheck="false">
+    <div id="searchResults" class="search-results" hidden></div>
+  </div>
+
+  <div class="top-actions">
+    <a class="btn ghost nav-link" href="index.html" title="图文阅读">图文版</a>
+    <a class="btn ghost nav-link" href="text.html" title="OCR 文字版">文字版</a>
+    <a class="btn ghost nav-link" href="words.html" title="单词查询">单词</a>
+    <a class="btn ghost nav-link" href="points.html" title="知识点讲解">知识点</a>
+    <button class="icon-btn" id="themeBtn" title="切换主题">◐</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="lex-side">
+      <div class="lex-side-title">目录 · ÍNDICE</div>
+      <nav class="tree" id="tree"></nav>
+    </div>
+    <div class="side-foot">全部原创讲解 · 正文里的西语词可点进单词查询</div>
+  </aside>
+
+  <main class="main" id="main">
+    <div id="view" class="lex-main"></div>
+  </main>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/words.js"></script>
+<script src="js/words_defs.js"></script>
+<script src="js/word_index.js"></script>
+<script src="js/points_data.js"></script>
+<script src="js/lex_core.js"></script>
+<script src="js/lex_edit.js"></script>
+<script src="js/points_app.js"></script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+{
+  "unit": 6,
+  "items": [
+    {
+      "id": "p_u06_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "建议",
+      "titleEs": "Sugerir",
+      "kind": "comm",
+      "bodyMd": [
+        "提建议常用 `¿Por qué no...?`、`Podríamos...`、`Te sugiero...`，后接**原形动词**。",
+        "朋友间轻松一点：`¿Qué tal si vamos a la playa?`",
+        "回应：`Buena idea.` / `Me parece bien.` / 不同意时 `No estoy de acuerdo, prefiero...`"
+      ],
+      "examples": [
+        {
+          "es": "¿Por qué no vemos una película esta noche? — Buena idea.",
+          "zh": "今晚我们为什么不看部电影呢？——好主意。"
+        }
+      ],
+      "pitfalls": [
+        "`Podríamos + inf.` 最稳妥；`sugerir que` 后面接虚拟式，现阶段先别混用。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "请求",
+      "titleEs": "Pedir o solicitar algo",
+      "kind": "comm",
+      "bodyMd": [
+        "礼貌请求：`¿Podría...?` / `¿Puede ayudarme?` / `Por favor, ¿me pasa...?`",
+        "朋友间更随意：`¿Me prestas tu lápiz?` / `Dame un momento, por favor.`",
+        "回应：`Claro que sí.` / 请人让路说 `Con permiso.`"
+      ],
+      "examples": [
+        {
+          "es": "¿Me puede decir la hora, por favor? — Son las diez y cuarto.",
+          "zh": "请问几点了？——十点一刻。"
+        }
+      ],
+      "pitfalls": [
+        "对陌生人优先用 `usted` 与 `¿Podría...?`，比 `¿Puedes...?` 更得体。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "二重元音 au, eu, ou",
+      "titleEs": "Diptongos au, eu, ou",
+      "kind": "phonetics",
+      "bodyMd": [
+        "`au` 最常见：`auto`, `aula`, `causa`，读作 a+u 连续滑动。",
+        "`eu` 较少，多见于 `Europa`, `neutro`；`ou` 只在 `bou` 等少数词里。",
+        "二重元音整体占**一个音节**，滑动中间不断开。"
+      ],
+      "examples": [
+        {
+          "es": "El aula está en el segundo piso.",
+          "zh": "教室在二楼。"
+        },
+        {
+          "es": "Europa es un continente grande.",
+          "zh": "欧洲是个大洲。"
+        }
+      ],
+      "pitfalls": [
+        "`auto` 是 au-to 两个音节，别拆成三个。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "三重元音 iai, iei, ioi, iau, uay, uey, uau",
+      "titleEs": "Triptongos iai, iei, ioi, iau, uay, uey, uau",
+      "kind": "phonetics",
+      "bodyMd": [
+        "三重元音 = 弱 + 强 + 弱，合成**一个音节**，常见于动词变位 `-áis / -éis`。",
+        "例：`limpiáis`, `averiguáis`, `habláis`。",
+        "`uay / uey` 出现在地名和少数词：`Paraguay`, `Uruguay`, `buey`。"
+      ],
+      "examples": [
+        {
+          "es": "Vosotros habláis muy rápido.",
+          "zh": "你们说得太快了。"
+        },
+        {
+          "es": "El buey es un animal grande.",
+          "zh": "公牛是大型动物。"
+        }
+      ],
+      "pitfalls": [
+        "只有「弱-强-弱」才合成三重元音；`baúl` 这类中间是强元音的要拆音节。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_f_2",
+      "sec": "fonetica",
+      "itemIndex": 2,
+      "title": "位于词首或介于两个元音之间的相邻辅音的发音 (IV)",
+      "titleEs": "Pronunciación de consonantes adyacentes al inicio de palabra o entre vocales (IV)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "词首辅音群 `cl-`, `cr-`, `fl-`, `gr-` 每个辅音都要到位：`clave`, `cráter`, `flor`。",
+        "元音间的 `-rs-`、`-ns-` 保持清晰：`persiana`, `insiste`。",
+        "元音间的 `rr` 读强颤音，单 `r` 轻弹舌：`perro` vs `pero`。"
+      ],
+      "examples": [
+        {
+          "es": "La clave está en el libro de texto.",
+          "zh": "关键在课本里。"
+        },
+        {
+          "es": "Cierra la puerta, por favor.",
+          "zh": "请把门关上。"
+        }
+      ],
+      "pitfalls": [
+        "别把词首 `p/t/c` 读成英语送气音；西语塞音不送气。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_f_3",
+      "sec": "fonetica",
+      "itemIndex": 3,
+      "title": "分音节规则 (III)",
+      "titleEs": "Reglas de silabación (III)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "二重元音、三重元音合为**一个音节**：`lim-pio`、`buey`（单音节）。",
+        "辅音群跟随后一元音：`es-ta-ción`；单独辅音不自成音节。",
+        "以元音结尾的开音节词占多数，分音节时以「辅音 + 元音」为基本单位。"
+      ],
+      "examples": [
+        {
+          "es": "La palabra «estudiantes» tiene cuatro sílabas.",
+          "zh": "estudiantes 这个词有四个音节。"
+        },
+        {
+          "es": "«Buey» es una sola sílaba.",
+          "zh": "buey 只有一个音节。"
+        }
+      ],
+      "pitfalls": [
+        "`buey` 不可拆成两个音节；三重元音只算一个音节。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "第二变位规则动词陈述式现在时的变位",
+      "titleEs": "Presente de indicativo de los verbos regulares de la segunda conjugación",
+      "kind": "grammar",
+      "bodyMd": [
+        "第二变位以 `-er` 结尾，去 `-er` 加词尾：`-o, -es, -e, -emos, -éis, -en`。",
+        "例：`comer` → `como, comes, come, comemos, coméis, comen`。",
+        "重音：`nosotros/vosotros` 在词干音节，其余在词尾。"
+      ],
+      "examples": [
+        {
+          "es": "Yo como pan con queso por la mañana.",
+          "zh": "我早上吃奶酪面包。"
+        },
+        {
+          "es": "Ellos comen en la cafetería.",
+          "zh": "他们在食堂吃饭。"
+        }
+      ],
+      "pitfalls": [
+        "yo 形式是 `como`，别套用其他变位：~~comes yo~~ 不成立。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "动词 GUSTAR 和 ENCANTAR 的用法",
+      "titleEs": "Uso de los verbos GUSTAR y ENCANTAR",
+      "kind": "grammar",
+      "bodyMd": [
+        "`gustar` 以「事物」作主语，人用与格代词：`Me gusta el café.`",
+        "事物是复数时动词变复数：`Me gustan los libros.`",
+        "`encantar` 语气更强：`Me encanta la música.`；疑问 `¿Te gusta bailar?`"
+      ],
+      "examples": [
+        {
+          "es": "¿Te gusta el chocolate? — Sí, me encanta.",
+          "zh": "你喜欢巧克力吗？——喜欢，我超爱。"
+        },
+        {
+          "es": "A mis padres les gustan las películas antiguas.",
+          "zh": "我父母喜欢老电影。"
+        }
+      ],
+      "pitfalls": [
+        "别写成 ~~Yo gusto el chocolate~~；人永远是与格（me/te/le…），事物才是主语。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "动词 COGER 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo del verbo COGER",
+      "kind": "grammar",
+      "bodyMd": [
+        "`coger` 按 `-er` 规则变位，但 `g` 在 e/i 前要加 `u` 写 `j`：`cojo, coges, coge, cogemos, cogéis, cogen`。",
+        "西班牙常用「拿、乘」：`coger el autobús`, `coger flores`。",
+        "拉美很多地区 `coger` 有粗俗含义，改用 `tomar` 或 `agarrar`。"
+      ],
+      "examples": [
+        {
+          "es": "Siempre cojo el metro a las ocho.",
+          "zh": "我总是八点坐地铁。"
+        },
+        {
+          "es": "Coge un paraguas, va a llover.",
+          "zh": "带把伞，要下雨了。"
+        }
+      ],
+      "pitfalls": [
+        "yo 是 `cojo`（g→j），别写成 ~~cogo~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "不规则动词 DESPEDIRSE, ENCONTRAR, FREgar, PONER, SENTIRSE 和 VER 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo de DESPEDIRSE, ENCONTRAR, FREgar, PONER, SENTIRSE y VER",
+      "kind": "grammar",
+      "bodyMd": [
+        "`despedir(se)`、`sentir(se)` 是 e→i：`me despido`, `te sientes`；`encontrar` 是 o→ue：`encuentro`。",
+        "`poner` 的 yo 不规则：`pongo, pones, pone...`；`ver`：`veo, ves, ve...`。",
+        "`fregar` 是 e→ie：`friego`（yo），其余 `fregas, frega...`。"
+      ],
+      "examples": [
+        {
+          "es": "Me siento un poco cansado hoy.",
+          "zh": "我今天觉得有点累。"
+        },
+        {
+          "es": "¿Ves esa casa blanca? — Sí, la veo.",
+          "zh": "你看到那栋白房子了吗？——看到了。"
+        }
+      ],
+      "pitfalls": [
+        "`poner` 的 yo 是 `pongo`，不是 ~~pono~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "连接词 CUANDO 或介词结构 AL + INF. 与时间从句",
+      "titleEs": "La conjunción CUANDO o la estructura AL + INF. en oraciones temporales",
+      "kind": "grammar",
+      "bodyMd": [
+        "`cuando` 引导时间从句，指将来时**从句用现在时**：`Te llamo cuando llego a casa.`",
+        "`al + inf.` 表「一…就…」：`Al llegar a casa, te llamo.`",
+        "主从句主语相同时，`al + inf.` 更简洁。"
+      ],
+      "examples": [
+        {
+          "es": "Al salir del trabajo, voy al gimnasio.",
+          "zh": "下班后我直接去健身房。"
+        },
+        {
+          "es": "Cuando tengo tiempo, leo algo en español.",
+          "zh": "我有空的时候就读点西语。"
+        }
+      ],
+      "pitfalls": [
+        "`al + inf.` 只接原形，别写成 ~~al llegando~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_5",
+      "sec": "gramatica",
+      "itemIndex": 5,
+      "title": "疑问副词 CUANDO 及其引导的疑问句",
+      "titleEs": "El interrogante CUÁNDO y las preguntas que introduce",
+      "kind": "grammar",
+      "bodyMd": [
+        "问时间：`¿Cuándo es la reunión?` / `¿Cuándo llegas?`",
+        "回答常用时间状语：`mañana`, `la próxima semana`, `a las cinco`。",
+        "疑问句记得前后倒问号：`¿Cuándo...?`，首字母大写。"
+      ],
+      "examples": [
+        {
+          "es": "¿Cuándo empieza la clase? — El lunes a las nueve.",
+          "zh": "课什么时候开始？——周一九点。"
+        }
+      ],
+      "pitfalls": [
+        "`cuando`（无重音）是连接词，`cuándo`（有重音）才是疑问词。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_6",
+      "sec": "gramatica",
+      "itemIndex": 6,
+      "title": "基数词 21–50",
+      "titleEs": "Números cardinales del 21 al 50",
+      "kind": "grammar",
+      "bodyMd": [
+        "21–29 是合成词：`veintiuno, veintidós, veintitrés... veintinueve`。",
+        "30 起用 `treinta y uno, treinta y dos...`；40 `cuarenta`，50 `cincuenta`。",
+        "`veintiuno` 在阳性名词前缩写为 `veintiún`。"
+      ],
+      "examples": [
+        {
+          "es": "Mi hermana tiene veintitrés años.",
+          "zh": "我妹妹二十三岁。"
+        },
+        {
+          "es": "Hay cuarenta y dos alumnos en la clase.",
+          "zh": "班里有四十二个学生。"
+        }
+      ],
+      "pitfalls": [
+        "接名词时写 `veintiún años`，不是 ~~veintiuno años~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_g_7",
+      "sec": "gramatica",
+      "itemIndex": 7,
+      "title": "不定代词 NADA 的用法",
+      "titleEs": "Uso del pronombre indefinido NADA",
+      "kind": "grammar",
+      "bodyMd": [
+        "`nada` 表「什么也不」，常与否定词呼应：`No tengo nada.`",
+        "作副词表「一点也不」：`No es nada difícil.`",
+        "疑问句 `¿Necesitas nada?` 相当于「你需要点什么吗？」。"
+      ],
+      "examples": [
+        {
+          "es": "No entiendo nada de esta lección.",
+          "zh": "这一课我一点也听不懂。"
+        },
+        {
+          "es": "¿Quieres nada más? — No, gracias, nada más.",
+          "zh": "你还要别的吗？——不用了，谢谢，够了。"
+        }
+      ],
+      "pitfalls": [
+        "动词后用 `nada` 时前面要有 `no`：`No veo nada`；别单独把 `nada` 放句首作否定句。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u06_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语国家的语言差异",
+      "titleEs": "Diferencias lingüísticas entre los países hispanohablantes",
+      "kind": "culture",
+      "bodyMd": [
+        "同一个东西叫法不同：电脑 `ordenador`（西班牙）/ `computadora`（拉美）。",
+        "公共交通也不同：`autobús` / `colectivo`（阿根廷）/ `camión`（墨西哥）。",
+        "发音差异：西班牙 `c/z` 读 /θ/，拉美普遍 seseo 读 /s/。"
+      ],
+      "examples": [
+        {
+          "es": "En México se dice «computadora», pero en España «ordenador».",
+          "zh": "墨西哥叫 computadora，西班牙叫 ordenador。"
+        }
+      ],
+      "pitfalls": [
+        "别假定全西语世界用同一套词汇；写作时根据读者选变体。"
+      ],
+      "source": "ai-original"
+    }
+  ]
+}

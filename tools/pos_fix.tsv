@@ -1,0 +1,83 @@
+# 词性乱码映射表：raw<TAB>clean<TAB>kind<TAB>note
+# GLOSARIO 的词性标签约 25% 被 OCR 打乱。build_words.py 先查这张表，
+# 查不到再走启发式，仍失败则 pos=null 并写进报告（绝不静默猜测）。
+#
+# 精确匹配优先（大小写不敏感、连续点折叠后比对）。
+
+# ── OCR 字母混淆 ─────────────────────────────────────────
+loc.adc.	loc. adv.	adv	OCR: v→c
+loc. adc.	loc. adv.	adv	OCR: v→c
+loc.couj.	loc. conj.	conj	OCR: n→u
+loc.couj	loc. conj.	conj	OCR: n→u + 缺尾点
+couj.	conj.	conj	OCR: n→u
+couj	conj.	conj	OCR: n→u + 缺尾点
+adc.	adv.	adv	OCR: v→c
+adc	adv.	adv	OCR: v→c
+acle.	adv.	adv	OCR: dv→cl
+acle	adv.	adv	OCR: dv→cl
+adu.	adv.	adv	OCR: v→u
+adu	adv.	adv	OCR: v→u
+adÜ.	adv.	adv	OCR: v→Ü
+Ir.	tr.	tr	OCR: t→大写I + 尾点
+Ir	tr.	tr	OCR: t→大写I
+tv.	tr.	tr	OCR: tr→tv
+tv	tr.	tr	OCR: tr→tv
+iv.	intr.	intr	OCR: intr→iv
+iv	intr.	intr	OCR: intr→iv
+ad.	adj.	adj	OCR: 缺 j
+ad	adj.	adj	OCR: 缺 j
+
+# ── 分隔符混乱 ──────────────────────────────────────────
+m..fl	m./f.	n	OCR: /→. + f→fl
+m..fi	m./f.	n	OCR: /→. + f→fi
+m.fl	m./f.	n	OCR: / 丢失
+m.fi	m./f.	n	OCR: / 丢失
+m.,f.	m./f.	n	OCR: /→,
+m., fl	m./f.	n	OCR: /→, + 空格
+m..f.	m./f.	n	OCR: /→.
+m./fl	m./f.	n	OCR: f→fl
+f./m.	m./f.	n	倒序
+m.f.	m./f.	n	OCR: / 丢失
+m , f.	m./f.	n	OCR: /→,
+m./f	m./f.	n	缺尾点
+m..fl.	m./f.	n	OCR: /→. + f→fl
+tr.:prnl.	tr. + prnl.	prnl	OCR: ;→:
+tr.;prnl.	tr. + prnl.	prnl	分号分隔
+tr.; prnl.	tr. + prnl.	prnl	分号 + 空格
+tr.,prnl.	tr. + prnl.	prnl	逗号分隔
+tr:prnl.	tr. + prnl.	prnl	缺尾点
+m.pl.	m. pl.	m	复数阳性
+m.pl	m. pl.	m	复数阳性 + 缺尾点
+f.pl.	f. pl.	f	复数阴性
+adj.-s.	adj. + s.	adj	形容词兼名词
+adj.-s	adj. + s.	adj	形容词兼名词 + 缺尾点
+adj.-m.	adj. + m.	adj	形容词兼阳性名词
+adj.-f.	adj. + f.	adj	形容词兼阴性名词
+
+# ── 标准形（原样，供精确匹配命中）─────────────────────────
+m.	m.	m	原样
+f.	f.	f	原样
+n.	n.	n	原样
+tr.	tr.	tr	原样
+intr.	intr.	intr	原样
+prnl.	prnl.	prnl	原样
+adj.	adj.	adj	原样
+adv.	adv.	adv	原样
+conj.	conj.	conj	原样
+prep.	prep.	prep	原样
+pron.	pron.	pron	原样
+interj.	interj.	interj	原样
+p.p.	p.p.	p	过去分词
+inf.	inf.	inf	原形
+loc.adv.	loc. adv.	adv	原样
+loc.adj.	loc. adj.	adj	原样
+loc.conj.	loc. conj.	conj	原样
+loc. adv.	loc. adv.	adv	原样
+loc. adj.	loc. adj.	adj	原样
+loc. conj.	loc. conj.	conj	原样
+m./f.	m./f.	n	双性
+m/f	m./f.	n	缺尾点
+v.cop.	v. cop.	cop	系动词
+v. imp.	v. imp.	imp	无人称动词
+cop.	v. cop.	cop	缺 v.
+imp.	v. imp.	imp	缺 v.

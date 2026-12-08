@@ -1,0 +1,254 @@
+{
+  "unit": 15,
+  "items": [
+    {
+      "id": "p_u15_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "表示欢迎",
+      "titleEs": "Dar la bienvenida",
+      "kind": "comm",
+      "bodyMd": [
+        "欢迎场合常用 `bienvenido/a/os/as`、`te doy la bienvenida`、`qué gusto verte`。",
+        "- 到家：¡Pasa, pasa! / ¡Pásate!",
+        "- 到岗：Te doy la bienvenida al equipo.",
+        "回应：Muchas gracias por la bienvenida.",
+        "注意：形容词要性数一致，*bienvenidas* 女性复数。"
+      ],
+      "examples": [
+        { "es": "¡Bienvenidos a mi casa!", "zh": "欢迎来我家！" },
+        { "es": "Te doy la bienvenida a la ciudad.", "zh": "欢迎你来到这座城市。" }
+      ],
+      "pitfalls": ["*bienvenido* 要跟被欢迎者的性数变：对一群女士说 ~~bienvenidos~~ 不准，应说 *bienvenidas*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_v_0",
+      "sec": "vocabulario",
+      "itemIndex": 0,
+      "title": "deber",
+      "titleEs": "deber",
+      "kind": "vocab",
+      "bodyMd": [
+        "`deber` 两义：**应该**（义务/建议）和 **欠**（债务）。",
+        "- 应该：Debes descansar más.（你该多休息。）",
+        "- 欠：Te debo veinte euros.（我欠你二十欧。）",
+        "deber + 原形 = 应该做；deber de + 原形 = 大概、想必（推测）。",
+        "例：Debe de estar enfermo.（他大概是病了。）"
+      ],
+      "examples": [
+        { "es": "Debes llegar a tiempo.", "zh": "你应该准时到。" },
+        { "es": "Debe de ser muy tarde ya.", "zh": "现在一定很晚了。" }
+      ],
+      "pitfalls": ["推测要用 *deber de*，只写 *deber* 变成「应该/必须」：~~Debe estar cansado~~ 表「他应该累了」是建议或义务，猜语气要加 *de*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_v_1",
+      "sec": "vocabulario",
+      "itemIndex": 1,
+      "title": "encargar(se)",
+      "titleEs": "encargar / encargarse",
+      "kind": "vocab",
+      "bodyMd": [
+        "`encargar` = 订货、委托：Voy a encargar una pizza.（我订个比萨。）",
+        "`encargarse de` = 负责、经手：Me encargo de las reservas.（预订的事我负责。）",
+        "o→ue 变位：encargo, encargas, encarga, encargamos, encargáis, encargan。",
+        "近义：encargarse = ocuparse de = hacerse cargo de。"
+      ],
+      "examples": [
+        { "es": "¿Puedes encargar el pastel para la fiesta?", "zh": "你能订派对的蛋糕吗？" },
+        { "es": "Me encargo yo de la comida.", "zh": "吃的我来搞定。" }
+      ],
+      "pitfalls": ["「负责某事」是 *encargarse de*，不能漏 `de`：~~Me encargo las reservas~~ → Me encargo de las reservas."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_v_2",
+      "sec": "vocabulario",
+      "itemIndex": 2,
+      "title": "encontrar",
+      "titleEs": "encontrar / encontrarse",
+      "kind": "vocab",
+      "bodyMd": [
+        "`encontrar` = 找到：No encuentro mis llaves.（我找不到钥匙。）",
+        "`encontrarse` = 觉得（身体/情绪）、位于：¿Cómo te encuentras hoy?（你今天感觉怎样？）",
+        "o→ue 变位：encuentro, encuentras, encuentra, encontramos, encontráis, encuentran。",
+        "搭配：encontrarse con alguien = 与某人碰面。"
+      ],
+      "examples": [
+        { "es": "No encuentro el camino.", "zh": "我找不到路。" },
+        { "es": "Me encuentro mucho mejor.", "zh": "我感觉好多了。" }
+      ],
+      "pitfalls": ["问「你好吗」可说 *¿Cómo estás?*，但 *¿Cómo te encuentras?* 更强调「身体感觉」，别跟 *encontrar*（找到）混。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_v_3",
+      "sec": "vocabulario",
+      "itemIndex": 3,
+      "title": "escuchar",
+      "titleEs": "escuchar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`escuchar` = 主动听、倾听。Escucho música mientras trabajo.（我边工作边听音乐。）",
+        "命令式：¡Escúchame!（听我说！）",
+        "与 *oír* 区别：escuchar 是「有意去听」，oír 是「听见、听到」。",
+        "搭配：escuchar una canción / escuchar a alguien。"
+      ],
+      "examples": [
+        { "es": "Escucho la radio por la mañana.", "zh": "我早上听广播。" },
+        { "es": "Escúchame un momento, por favor.", "zh": "请听我说一下。" }
+      ],
+      "pitfalls": ["「听见门响」是 *oír*，不是 ~~escuchar~~；*escuchar* 要有主动意图。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_v_4",
+      "sec": "vocabulario",
+      "itemIndex": 4,
+      "title": "oír",
+      "titleEs": "oír",
+      "kind": "vocab",
+      "bodyMd": [
+        "`oír` = 听见、听到（感官结果）。No te oigo bien.（我听不清你说话。）",
+        "变位不规则：oigo, oyes, oye, oímos, oís, oyen。",
+        "命令式 tú：oye（嘿、听着，口语招呼）。",
+        "对比：escuchar 主动听，oír 被动听见。"
+      ],
+      "examples": [
+        { "es": "Oigo un ruido extraño.", "zh": "我听到一个奇怪的声音。" },
+        { "es": "¿Me oyes? Estoy contigo.", "zh": "听得见吗？我在跟你讲话。" }
+      ],
+      "pitfalls": ["yo 形式是 *oigo*，不是 ~~oío~~；命令式 *oye* 也别写成 ~~oíe~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "虚拟式现在时的用法 (II)",
+      "titleEs": "Usos del presente de subjuntivo (II)",
+      "kind": "grammar",
+      "bodyMd": [
+        "第二组触发点：**命令、影响、目的、否定条件、未发生的时间**。",
+        "## 典型连接",
+        "- 影响：pedir, recomendar, mandar, sugerir que…；目的：para que, sin que + 虚拟",
+        "- 让步：aunque + 虚拟（未实现）；时间：cuando / en cuanto + 将来事件 → 虚拟",
+        "判据：从句动作**尚未发生**或**说话人无法控制**。"
+      ],
+      "examples": [
+        { "es": "Te pido que me ayudes.", "zh": "我请你帮帮我。" },
+        { "es": "Te espero cuando termine el trabajo.", "zh": "我等你，等我工作做完。" }
+      ],
+      "pitfalls": ["*cuando* 表「每次、习惯」用陈述式：~~Cuando vengas a mi casa siempre hay comida~~ 若是重复习惯，应 *Cuando vienes…*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "自复被动句",
+      "titleEs": "Pasiva refleja",
+      "kind": "grammar",
+      "bodyMd": [
+        "`se` + 动词第三人称，表达「被……、人们……」，主语是**物**。",
+        "## 要点",
+        "- 单数主语 → 三人单：Se vende este piso.（此房出售。）",
+        "- 复数主语 → 三人复：Se venden frutas frescas.",
+        "- 强调动作本身不关心谁做。",
+        "对比：La película se vio en todo el país."
+      ],
+      "examples": [
+        { "es": "Se habla español en esta oficina.", "zh": "这间办公室说西班牙语。" },
+        { "es": "Aquí se hacen las mejores tapas.", "zh": "这里做最好的塔帕斯。" }
+      ],
+      "pitfalls": ["主谓一致别忘：~~Se vende frutas~~ → Se **venden** frutas，因为 frutas 是复数。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "无人称句",
+      "titleEs": "Oraciones impersonales",
+      "kind": "grammar",
+      "bodyMd": [
+        "无人称句表达「人们、大家」或不指定主语，用 `se` + **单数动词**。",
+        "## 常见类型",
+        "- se + 三人单：Se vive bien aquí.（这儿生活不错。）",
+        "- 单一人称：Hay que estudiar / Hace falta tiempo.",
+        "自复被动看**物**当主语；无人称句没有明确主语。",
+        "口语：¿Se puede?（可以进来吗？）"
+      ],
+      "examples": [
+        { "es": "Se trabaja mucho en esta empresa.", "zh": "这家公司工作很多。" },
+        { "es": "¿Cómo se dice esto en español?", "zh": "这个用西语怎么说？" }
+      ],
+      "pitfalls": ["无人称句动词保持**单数**：~~Se trabajan mucho aquí~~ → Se trabaja mucho aquí。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "动词短语 LLEVAR + GERUNDIO",
+      "titleEs": "Perífrasis LLEVAR + GERUNDIO",
+      "kind": "grammar",
+      "bodyMd": [
+        "`llevar` + 副动词 = **已经做某事多久了**，强调持续时间。",
+        "结构：llevar + 时间 + 副动词（或 llevar + 副动词 + 时间）。",
+        "副动词构成：-ar → -ando；-er/-ir → -iendo/-yendo。",
+        "近义：llevo dos años estudiando = estudio español desde hace dos años."
+      ],
+      "examples": [
+        { "es": "Llevo dos años estudiando español.", "zh": "我学西语两年了。" },
+        { "es": "Lleva toda la mañana trabajando.", "zh": "他干了一上午活。" }
+      ],
+      "pitfalls": ["别跟 *estar + 副动词* 混：estar 强调「此刻正在」，llevar 强调「至今已持续」：~~Llevo comiendo ahora~~ 应 *Estoy comiendo ahora*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "形容词的位置",
+      "titleEs": "Posición del adjetivo",
+      "kind": "grammar",
+      "bodyMd": [
+        "多数形容词**后置**：una casa blanca、un coche rojo。",
+        "## 常前置（限定）",
+        "bueno/a, malo/a, joven, viejo, gran, primer, último, propio, mismo。",
+        "位置变意思：un hombre **pobre**（穷） vs un **pobre** hombre（可怜）。",
+        "多个形容词：性质形容词放后，限定形容词放前。"
+      ],
+      "examples": [
+        { "es": "Es un gran amigo.", "zh": "他是个很棒的朋友。" },
+        { "es": "Busco el primer tren de la mañana.", "zh": "我在找早上的第一班火车。" }
+      ],
+      "pitfalls": ["*gran* 是 *grande* 的前置缩短形，只在名词前用 *gran*：~~un gran edificio grande~~ 冗余；后置仍用 grande。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u15_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语国家的歌舞",
+      "titleEs": "Danzas y música de los países hispanohablantes",
+      "kind": "culture",
+      "bodyMd": [
+        "## 西班牙",
+        "Flamenco（弗拉门戈，安达卢西亚）、jota、sardana、pasodoble。",
+        "## 拉美",
+        "tango（阿根廷）、salsa（古巴/加勒比）、cumbia（哥伦比亚）、mariachi（墨西哥）、reguetón（波多黎各）。",
+        "关键词：ritmo, bailar, cantar, guitarra, compás。"
+      ],
+      "examples": [
+        { "es": "El flamenco nació en Andalucía.", "zh": "弗拉门戈诞生于安达卢西亚。" },
+        { "es": "Bailamos tango toda la noche.", "zh": "我们跳了一晚上探戈。" }
+      ],
+      "pitfalls": ["flamenco 是「弗拉门戈舞/艺术」，不是 ~~flamenco~~ 意大利面（那是 *pasta*）；也不要误写成 *Flamengo*。"],
+      "source": "ai-original"
+    }
+  ]
+}

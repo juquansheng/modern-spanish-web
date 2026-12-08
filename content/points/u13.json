@@ -1,0 +1,277 @@
+{
+  "unit": 13,
+  "items": [
+    {
+      "id": "p_u13_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "如何引用他人说过的话",
+      "titleEs": "Cómo reproducir lo que dijo otra persona",
+      "kind": "comm",
+      "bodyMd": [
+        "转述别人的话有两条路：**直接引语**原话照搬，**间接引语**改成从句。口头最常用 `decir`、`contar`、`afirmar`、`explicar` 这几个引出动词。",
+        "- 直接：Dice: «Voy a llegar tarde».",
+        "- 间接：Dice que va a llegar tarde.",
+        "## 转述小套路",
+        "引出句用现在时，从句时态基本不变；引出句是过去时，从句常往后退一格。人称要随说话人变。"
+      ],
+      "examples": [
+        { "es": "Me dijo que no podía venir.", "zh": "他跟我说他来不了。" },
+        { "es": "Ana contó que había perdido el tren.", "zh": "安娜说她没赶上火车。" }
+      ],
+      "pitfalls": ["间接引语从句用 `que` 连接，不要漏：~~Dijo no podía venir~~ → Dijo que no podía venir."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_v_0",
+      "sec": "vocabulario",
+      "itemIndex": 0,
+      "title": "acercar(se)",
+      "titleEs": "acercar / acercarse",
+      "kind": "vocab",
+      "bodyMd": [
+        "`acercar` = 把某物挪近：Acerca la silla a la mesa.（把椅子挪到桌边。）",
+        "`acercarse` = 走近、凑近，**代词式**更常用：Me acerqué a la ventana.（我走近窗户。）",
+        "搭 `a` + 人/地点：acercarse a alguien / a un sitio。",
+        "口诀：物 *acercar* 人 *acercarse*，走过去用后者。"
+      ],
+      "examples": [
+        { "es": "Se acercó al mostrador para preguntar.", "zh": "他走到柜台前询问。" },
+        { "es": "No te acerques al borde.", "zh": "别靠近边缘。" }
+      ],
+      "pitfalls": ["`acercar` 是及物动词，后面直接跟物；跟人/地点时必须用 *acercarse a*：~~Acercó a su hermana~~ → Se acercó a su hermana."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_v_1",
+      "sec": "vocabulario",
+      "itemIndex": 1,
+      "title": "acompañar",
+      "titleEs": "acompañar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`acompañar` = 陪同、陪伴：Acompañé a mi madre al médico.（我陪妈妈去看病。）",
+        "也可以表示「和……一起喝/吃」：¿Me acompañas un café?（陪我喝杯咖啡？）",
+        "礼貌用语：Le acompaño en el sentimiento.（请节哀。）",
+        "结构：acompañar **a** + 人 + **a** + 地点/动作。"
+      ],
+      "examples": [
+        { "es": "¿Me acompañas al cine esta noche?", "zh": "今晚陪我看电影好吗？" },
+        { "es": "Te acompaño hasta la puerta.", "zh": "我送你到门口。" }
+      ],
+      "pitfalls": ["陪某人去某地要说 *acompañar a alguien a…*，不要漏介词 `a`：~~Acompañé mi hermana la estación~~ → Acompañé a mi hermana a la estación."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_v_2",
+      "sec": "vocabulario",
+      "itemIndex": 2,
+      "title": "hacer",
+      "titleEs": "hacer",
+      "kind": "vocab",
+      "bodyMd": [
+        "`hacer` 是万能动词：做、干、弄。Voy a hacer la cena.（我去做晚饭。）",
+        "## 高频搭配",
+        "- 天气：hacer sol / frío / calor / viento（出太阳 / 冷 / 热 / 刮风）",
+        "- 做事：hacer una pregunta、hacer la compra、hacer ejercicio",
+        "- 口语：¿Qué haces?（你在干嘛？）¡Hazme el favor!（行行好！）"
+      ],
+      "examples": [
+        { "es": "Hace mucho sol hoy.", "zh": "今天太阳很大。" },
+        { "es": "Voy a hacer la compra en el mercado.", "zh": "我要去市场买菜。" }
+      ],
+      "pitfalls": ["天气只能用 *hacer* 的第三人称单数：~~Tengo calor de hoy~~ → Hace calor hoy；说「我热」才用 Tengo calor."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_v_3",
+      "sec": "vocabulario",
+      "itemIndex": 3,
+      "title": "quedar por",
+      "titleEs": "quedar por",
+      "kind": "vocab",
+      "bodyMd": [
+        "`quedar por` + 动词原形 = 还有待做：Me queda por estudiar dos lecciones.（还剩两课没学。）",
+        "注意：单独的 `quedar` 是「约定见面」：Quedamos a las ocho.（我们约在八点。）",
+        "`quedar en` + 地点 = 在某地碰头：Quedamos en la plaza.",
+        "记忆：*quedar por hacer* 是「欠着没做」，*quedar con alguien* 是「和某人约」。"
+      ],
+      "examples": [
+        { "es": "Me queda por terminar el informe.", "zh": "我还差报告没写完。" },
+        { "es": "¿Quedamos por el centro?", "zh": "我们在市中心碰头？" }
+      ],
+      "pitfalls": ["*quedar por* 里 `por` 后接原形，不要接名词混用：~~Me queda por el trabajo~~ 说「工作还没做」要说 Me queda por hacer el trabajo."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_v_4",
+      "sec": "vocabulario",
+      "itemIndex": 4,
+      "title": "saber",
+      "titleEs": "saber",
+      "kind": "vocab",
+      "bodyMd": [
+        "`saber` = 知道、会（知识/技能）。No sé la respuesta.（我不知道答案。）",
+        "会一门语言/技能：saber + 原形。Sabe hablar francés.（他会说法语。）",
+        "变位很不规则：sé, sabes, sabe, sabimos, sabéis, saben。",
+        "## 和 conocer 别混",
+        "saber 是「知道内容/技能」，conocer 是「认识人/熟悉地方」。"
+      ],
+      "examples": [
+        { "es": "No sé qué hacer.", "zh": "我不知道该怎么办。" },
+        { "es": "Ella sabe tocar el piano.", "zh": "她会弹钢琴。" }
+      ],
+      "pitfalls": ["说「我会游泳」用 *saber nadar*，不说 ~~puedo nadar~~（那是「我能游泳」，意思不同）；「我认识他」是 *conocer* 不是 saber."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "虚拟式现在时",
+      "titleEs": "Presente de subjuntivo",
+      "kind": "grammar",
+      "bodyMd": [
+        "虚拟式表达**愿望、怀疑、命令、情感、非事实**。构成：去掉陈述式现在时第一人称的 *-o*，加词尾。",
+        "## 词尾表",
+        "- -ar 动词：*-e, -es, -e, -emos, -éis, -en*",
+        "- -er/-ir 动词：*-a, -as, -a, -amos, -áis, -an*",
+        "例：hablar → hable, hables…；comer → coma, comas…",
+        "不规则词干只有几个核心词：*sea, vaya, haya, sepa, dé, esté*，其余按第一人称推。"
+      ],
+      "examples": [
+        { "es": "Espero que estés bien.", "zh": "希望你一切都好。" },
+        { "es": "Es importante que hables con ella.", "zh": "你和她谈谈很重要。" }
+      ],
+      "pitfalls": ["虚拟式不能用于陈述事实：~~Creo que llueve~~ 表「我认为在下雨」是事实判断，用陈述式。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "直接引语与间接引语 (I)",
+      "titleEs": "Estilo directo y estilo indirecto (I)",
+      "kind": "grammar",
+      "bodyMd": [
+        "**直接引语**用引号或«»原样引用；**间接引语**把话嵌进 `que` 从句。",
+        "## 转换三步",
+        "1. 引出动词（decir / contar / afirmar）",
+        "2. 加 `que` 引导从句",
+        "3. 人称与时态按需要后退一格",
+        "直接：María dijo: «Llegaré mañana». → 间接：María dijo que llegaría al día siguiente."
+      ],
+      "examples": [
+        { "es": "Dijo: «Estoy cansado».", "zh": "他说：「我累了。」" },
+        { "es": "Dijo que estaba cansado.", "zh": "他说他累了。" }
+      ],
+      "pitfalls": ["间接引语从句要加 `que`，漏掉就不合语法：~~Dijo no sabía~~ → Dijo que no sabía."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "形容词比较级 (I)",
+      "titleEs": "Grados de comparación de los adjetivos (I)",
+      "kind": "grammar",
+      "bodyMd": [
+        "西语比较级靠 **más / menos + 形容词 + que**，不用词尾变形。",
+        "- 更…：más … que（Mi piso es más grande que el tuyo.）",
+        "- 没那么…：menos … que（Este café es menos caro.）",
+        "- 和…一样：tan … como（Es tan alto como su hermano.）",
+        "注意性数一致：más barata / más baratos。"
+      ],
+      "examples": [
+        { "es": "Esta película es más interesante que la otra.", "zh": "这部电影比另一部更有意思。" },
+        { "es": "Hoy no hace tanto frío como ayer.", "zh": "今天不像昨天那么冷。" }
+      ],
+      "pitfalls": ["同级比较用 *tan…como*，不要写成 ~~tan…que~~（那是「如此…以至于」）：~~Es tan rico que su hermano~~ → Es tan rico como su hermano."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "连接词 Y/E, O/U 和 NI",
+      "titleEs": "Conjunciones y/e, o/u y ni",
+      "kind": "grammar",
+      "bodyMd": [
+        "`y` 在以 *i-* 或 *hi-* 开头的词前变成 **e**：Madre e hija；padre e hijo。",
+        "`o` 在以 *o-* 或 *ho-* 开头的词前变成 **u**：siete u ocho；ahora u hoy。",
+        "`ni` = 也不、既不…也不：No tengo ni tiempo ni ganas.",
+        "叠用 ni…ni… 就是「既不…也不…」。"
+      ],
+      "examples": [
+        { "es": "Estudió derecho e historia.", "zh": "他学了法律和历史。" },
+        { "es": "No viene ni Juan ni Luis.", "zh": "胡安和路易斯都不来。" }
+      ],
+      "pitfalls": ["变体只看后面那个词的发音：~~padre e hermano~~ 要用 *y*，因为 hermano 不是以 i 开头；~~o hora~~ 要用 *u*."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "不定代词 NADIE",
+      "titleEs": "Pronombre indefinido NADIE",
+      "kind": "grammar",
+      "bodyMd": [
+        "`nadie` = 没有人、谁也不。本身含否定意味。",
+        "句中位置：动词后配 `no`（No conozco a nadie.）；放句首就不再加 `no`（Nadie lo sabe.）。",
+        "回答否定疑问句要「双重否定」：¿Hay alguien? —No, no hay nadie.",
+        "和 `alguien`（有人）对举记：alguien / nadie。"
+      ],
+      "examples": [
+        { "es": "No hay nadie en la sala.", "zh": "大厅里没人。" },
+        { "es": "Nadie quería ir al cine.", "zh": "没人想去看电影。" }
+      ],
+      "pitfalls": ["*nadie* 放句首时不要再加 `no`：~~Nadie no lo sabe~~ → Nadie lo sabe."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_g_5",
+      "sec": "gramatica",
+      "itemIndex": 5,
+      "title": "动词 INCLUIR 的陈述式现在时和虚拟式现在时变位及副动词形式",
+      "titleEs": "Conjugación de INCLUIR: indicativo, subjuntivo y gerundio",
+      "kind": "grammar",
+      "bodyMd": [
+        "`incluir` 属于 **-uir** 类：词干加 *y* 再加词尾。",
+        "## 陈述式现在时",
+        "- inclu**yo**, inclu**yes**, inclu**ye**, inclu**imos**, inclu**ís**, inclu**yen**",
+        "## 虚拟式现在时",
+        "- inclu**ya**, inclu**yas**, inclu**ya**, inclu**yamos**, inclu**yáis**, inclu**yan**",
+        "副动词：inclu**yendo**。同类词：concluir、huir、construir。"
+      ],
+      "examples": [
+        { "es": "El precio incluye el desayuno.", "zh": "价格含早餐。" },
+        { "es": "Espero que incluyas todos los datos.", "zh": "希望你把所有数据都算进去。" }
+      ],
+      "pitfalls": ["陈述式 nosotros/vosotros 保持原样：incluimos / incluís，不要写 ~~incluyamos~~（那是虚拟式）或 ~~incluímos~~."],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u13_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语中的亲属名称",
+      "titleEs": "Nombres de parentesco en español",
+      "kind": "culture",
+      "bodyMd": [
+        "## 直系与旁系",
+        "- 直系：abuelo/a 祖父母、padre/madre 父母、hijo/a 子女、nieto/a 孙辈",
+        "- 旁系：tío/a 叔伯姑姨、primo/a 堂表兄弟姐妹、sobrino/a 侄甥",
+        "## 姻亲",
+        "suegro/a 公婆岳父母、cuñado/a 姑嫂叔嫂、yerno 女婿、nuera 儿媳。",
+        "注意：西语区分 **materno**（母系）和 **paterno**（父系）；*consuegros* 指「亲家」。"
+      ],
+      "examples": [
+        { "es": "Mi tía materna vive en Sevilla.", "zh": "我姨妈住在塞维利亚。" },
+        { "es": "Este domingo vamos a ver a los abuelos.", "zh": "这周日我们去看祖父母。" }
+      ],
+      "pitfalls": ["西语 *tío* 比中文「叔叔」用得广，口语可泛指「老兄」；不要一律按字面译成叔叔。"],
+      "source": "ai-original"
+    }
+  ]
+}

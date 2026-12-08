@@ -1,0 +1,355 @@
+{
+  "unit": 8,
+  "items": [
+    {
+      "id": "p_u08_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "用感叹句表示同意、祝贺、感慨、遗憾等",
+      "titleEs": "Exclamaciones para expresar acuerdo, felicitación, emoción o pesar",
+      "kind": "comm",
+      "bodyMd": [
+        "同意：`¡Exacto!` / `¡Claro que sí!` / `¡Totalmente de acuerdo!`",
+        "祝贺或感慨：`¡Qué bien!` / `¡Felicidades!` / `¡Vaya!`",
+        "遗憾：`¡Qué lástima!` / `¡Lástima!` / `¡Lo siento mucho!`"
+      ],
+      "examples": [
+        {
+          "es": "¡Qué lástima que no puedas venir! — Sí, lo siento mucho.",
+          "zh": "太遗憾你不能来！——是啊，我也很遗憾。"
+        }
+      ],
+      "pitfalls": [
+        "`¡Vaya!` 可表惊讶也可表遗憾，靠语调和上下文区分。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "重读词与非重读词",
+      "titleEs": "Palabras tónicas y átonas",
+      "kind": "phonetics",
+      "bodyMd": [
+        "**重读词**（tónicas）承载信息：名词、动词、形容词、疑问词，要读得清楚。",
+        "**非重读词**（átonas）短而轻：冠词、介词、连词、人称代词。",
+        "句子节奏靠重读词串起来：`Voy a la casa` 里突出 `voy` 和 `casa`。"
+      ],
+      "examples": [
+        {
+          "es": "María lee libros interesantes.",
+          "zh": "玛丽亚读有意思的书。（重读落在 María, lee, libros, interesantes）"
+        }
+      ],
+      "pitfalls": [
+        "别把每个词都重读；非重读词一带而过，语流才自然。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "语调群",
+      "titleEs": "Grupos de entonación / grupos fónicos",
+      "kind": "phonetics",
+      "bodyMd": [
+        "语调群 = 一口气说出的意义单位，中间不拆散。",
+        "陈述句语调群末尾降调，疑问句末尾升调。",
+        "长句按意群停顿：`Cuando llegues a casa, / llámame.`"
+      ],
+      "examples": [
+        {
+          "es": "Cuando llegas a casa, llámame.",
+          "zh": "你到家后给我打电话。（两个语调群）"
+        }
+      ],
+      "pitfalls": [
+        "停顿跟意群走，别在 `a/de` 这类介词后面硬断开。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_f_2",
+      "sec": "fonetica",
+      "itemIndex": 2,
+      "title": "连读",
+      "titleEs": "Enlace",
+      "kind": "phonetics",
+      "bodyMd": [
+        "连读 = 前词末尾与后词开头顺畅衔接，尤其元音相接：`Es_un_amigo`。",
+        "辅音 + 元音也连：`los_amigos`, `todo_el_día`。",
+        "连读让语流自然，朗读时不必每个词都断开。"
+      ],
+      "examples": [
+        {
+          "es": "Ella es estudiante de español.",
+          "zh": "她是西班牙语学生。（连读：es_estudiante / de_español）"
+        }
+      ],
+      "pitfalls": [
+        "连读只是不断开，不是吞音；`de` 的元音仍要发清楚。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "重读物主形容词和物主代词",
+      "titleEs": "Adjetivos posesivos tónicos y pronombres posesivos",
+      "kind": "grammar",
+      "bodyMd": [
+        "重读物主：`mío, tuyo, suyo, nuestro, vuestro, suyo`，放在名词**后**并性数一致：`el libro mío`。",
+        "物主代词 = 冠词 + 重读物主：`el mío, la tuya, los nuestros`。",
+        "对比非重读物主（放名词前）：`mi casa` vs `la casa mía`。"
+      ],
+      "examples": [
+        {
+          "es": "Este cuaderno es mío, no tuyo.",
+          "zh": "这个本子是我的，不是你的。"
+        },
+        {
+          "es": "La idea suya me parece muy buena.",
+          "zh": "我觉得他/她的主意很好。"
+        }
+      ],
+      "pitfalls": [
+        "重读物主不能放名词前：不能写 ~~mío libro~~，要用 `mi libro` 或 `el libro mío`。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "疑问代词 CUÁL 的用法",
+      "titleEs": "Uso del interrogante CUÁL",
+      "kind": "grammar",
+      "bodyMd": [
+        "`¿Cuál?` 问「哪一个」，复数 `¿cuáles?`，常跟 `es/son` 或代指名词。",
+        "`¿Qué?` 问「什么」+ 名词：`¿Qué libro lees?`；`¿Cuál?` 问选择：`¿Cuál prefieres?`",
+        "问姓名、号码用 `¿Cuál es...?`：`¿Cuál es tu nombre?`"
+      ],
+      "examples": [
+        {
+          "es": "¿Cuál es tu color favorito? — El azul.",
+          "zh": "你最喜欢什么颜色？——蓝色。"
+        },
+        {
+          "es": "¿Cuáles de estos coches te gustan? — Los dos rojos.",
+          "zh": "这些车里你喜欢哪几辆？——那两辆红色的。"
+        }
+      ],
+      "pitfalls": [
+        "选「哪个」用 `cuál`；问「什么类别」用 `qué`。别写 ~~cuál libro~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "感叹句 (II)",
+      "titleEs": "Oraciones exclamativas (II)",
+      "kind": "grammar",
+      "bodyMd": [
+        "常用 `¡Qué + 形容词/名词!`：`¡Qué bonito!` / `¡Qué día tan lindo!`",
+        "`¡Cómo + 动词!` 表惊叹：`¡Cómo canta!`（唱得真好）",
+        "感叹句前后用倒感叹号 `¡...!`，口语靠语调上扬强调。"
+      ],
+      "examples": [
+        {
+          "es": "¡Qué frío hace hoy! — ¡Sí, muchísimo!",
+          "zh": "今天真冷！——是啊，冷极了！"
+        },
+        {
+          "es": "¡Cómo me gusta este café!",
+          "zh": "我真喜欢这杯咖啡！"
+        }
+      ],
+      "pitfalls": [
+        "别漏写开倒感叹号；`¡Qué...!` 与 `¡Cómo...!` 不能混：不能写 ~~¡Qué canta!~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "如何回答否定形式的一般疑问句",
+      "titleEs": "Cómo responder a preguntas generales negativas",
+      "kind": "grammar",
+      "bodyMd": [
+        "西语的 `sí / no` 回应的是**事实**，不是顺着对方的句式。",
+        "问 `¿No vienes?` 若你不来：`No, no vengo.`；若你要来：`Sí, voy.`",
+        "英文的「Yes, I don't」在西语不存在，一律用 `No, no...`。"
+      ],
+      "examples": [
+        {
+          "es": "¿No vas a la fiesta? — No, no voy.",
+          "zh": "你不参加派对吗？——是的，我不去。"
+        },
+        {
+          "es": "¿No hablas francés? — Sí, un poco.",
+          "zh": "你不会说法语吗？——不，我会一点。"
+        }
+      ],
+      "pitfalls": [
+        "别被中文「是的/不」的迁移带偏；先判断事实，再选 `sí` 或 `no`。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "动词短语 PODER + INF.",
+      "titleEs": "Perífrasis PODER + INF.",
+      "kind": "grammar",
+      "bodyMd": [
+        "`poder + inf.` 表能力或许可：`Puedo hablar español.`",
+        "否定 `no poder + inf.` 表不能：`No puedo venir hoy.`",
+        "征求许可：`¿Puedo pasar?`；礼貌式 `¿Puede ayudarme?`（usted）"
+      ],
+      "examples": [
+        {
+          "es": "¿Puedo usar tu teléfono? — Claro, aquí tienes.",
+          "zh": "我可以用一下你的电话吗？——当然，给你。"
+        },
+        {
+          "es": "Mañana no puedo trabajar, tengo clase.",
+          "zh": "明天我不能上班，我有课。"
+        }
+      ],
+      "pitfalls": [
+        "`poder` 后只接原形动词，不能写 ~~puedo yendo~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_g_5",
+      "sec": "gramatica",
+      "itemIndex": 5,
+      "title": "基数词 101–1000",
+      "titleEs": "Números cardinales del 101 al 1000",
+      "kind": "grammar",
+      "bodyMd": [
+        "101–199：`ciento` + 后面的数：`ciento uno, ciento veinte, ciento noventa y nueve`。",
+        "整百：`doscientos, trescientos, cuatrocientos, quinientos, seiscientos, setecientos, ochocientos, novecientos`。",
+        "1000 是 `mil`（前面不加 `un`）：`mil doscientos`。"
+      ],
+      "examples": [
+        {
+          "es": "Hay mil estudiantes en la universidad.",
+          "zh": "这所大学有一千名学生。"
+        },
+        {
+          "es": "El edificio tiene quinientos metros.",
+          "zh": "这栋楼高五百米。"
+        }
+      ],
+      "pitfalls": [
+        "`quinientos / setecientos / novecientos` 词形特殊，不能写 ~~cinco cientos~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_g_6",
+      "sec": "gramatica",
+      "itemIndex": 6,
+      "title": "不规则动词 DAR, OÍR 和 SABER 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo de los verbos irregulares DAR, OÍR y SABER",
+      "kind": "grammar",
+      "bodyMd": [
+        "`dar`：`doy, das, da, damos, dais, dan`，yo 是 `doy`。",
+        "`oír`：`oigo, oyes, oye, oímos, oís, oyen`，含 `oy` 与双元音。",
+        "`saber`：`sé, sabes, sabe, sabemos, sabéis, saben`，yo 是 `sé`。"
+      ],
+      "examples": [
+        {
+          "es": "No sé la respuesta.",
+          "zh": "我不知道答案。"
+        },
+        {
+          "es": "¿Me oyes bien? — Sí, te oigo perfecto.",
+          "zh": "你听得清我吗？——听得清，非常清楚。"
+        }
+      ],
+      "pitfalls": [
+        "`sé` 是 `saber` 的 yo 形式；`dar` 的 yo 是 `doy`，不能写 ~~dago~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "姓名规则",
+      "titleEs": "Reglas de nombres y apellidos",
+      "kind": "culture",
+      "bodyMd": [
+        "西语姓名结构：`名 + 父姓 + 母姓`，如 `María García López`（García 是父姓）。",
+        "口语中常只用父姓称呼：`Señora García`。",
+        "女性婚后可加 `de + 夫姓`，现代用法已越来越少。"
+      ],
+      "examples": [
+        {
+          "es": "Me llamo Carlos Ruiz Martínez. Ruiz es el apellido de mi padre.",
+          "zh": "我叫卡洛斯·鲁伊斯·马丁内斯。鲁伊斯是我父亲的姓。"
+        }
+      ],
+      "pitfalls": [
+        "母姓不是「中间名」；正式场合按 `apellido paterno + apellido materno` 排列。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_x_1",
+      "sec": "cultura",
+      "itemIndex": 1,
+      "title": "昵称",
+      "titleEs": "Apodos y diminutivos",
+      "kind": "culture",
+      "bodyMd": [
+        "昵称常用指小词：`Juan → Juanito`, `María → Mari / Marita`。",
+        "有些名字的昵称完全变形：`José → Pepe`, `Francisco → Paco`。",
+        "好友家人之间用绰号很随意，对长辈或陌生人则不宜。"
+      ],
+      "examples": [
+        {
+          "es": "En casa me dicen Pepe, pero me llamo José.",
+          "zh": "在家里人们叫我佩佩，但我叫何塞。"
+        }
+      ],
+      "pitfalls": [
+        "指小词带感情色彩；对不熟的人使用可能显得轻佻。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u08_x_2",
+      "sec": "cultura",
+      "itemIndex": 2,
+      "title": "颜色的象征意义",
+      "titleEs": "Significado simbólico de los colores",
+      "kind": "culture",
+      "bodyMd": [
+        "红色常象征热情、爱情，也有警示意味：`rojo`。",
+        "白色多与纯洁、和平相关；黑色常与哀悼联系。",
+        "拉美一些国旗用黄蓝红（哥伦比亚、委内瑞拉），常被解读为资源、海洋、鲜血。"
+      ],
+      "examples": [
+        {
+          "es": "El blanco simboliza la paz en muchas culturas.",
+          "zh": "在许多文化中白色象征和平。"
+        }
+      ],
+      "pitfalls": [
+        "颜色的象征随国家和场合不同，别把一种解释硬套到所有地区。"
+      ],
+      "source": "ai-original"
+    }
+  ]
+}

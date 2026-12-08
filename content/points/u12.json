@@ -1,0 +1,225 @@
+{
+  "unit": 12,
+  "items": [
+    {
+      "id": "p_u12_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "如何表示否定命令",
+      "titleEs": "Expresar prohibición y mandato negativo",
+      "kind": "comm",
+      "bodyMd": [
+        "否定命令 = `No + 虚拟式`：`No toques eso`（你别碰那个）、`No toque eso`（您别碰）、`No toquen eso`（你们别碰）。",
+        "更强硬的禁止用 `Prohibido + inf.`（禁止……）或警示语 `No fumar`（禁止吸烟）、`No pasar`（禁止通行）。",
+        "委婉的否定请求：`Sería mejor que no...`（最好别……）、`¿Puedes no...?`（能不能别……）。",
+        "对孩子常用叠加否定：`No, no, no toques eso`（不不不，别碰那个）。"
+      ],
+      "examples": [
+        { "es": "No corras por las escaleras.", "zh": "别在楼梯上跑。" },
+        { "es": "No se asusten, es solo un trueno.", "zh": "各位别害怕，只是打雷。" }
+      ],
+      "pitfalls": ["警示牌上的 `No fumar` 是名词化表达；对人开口要说 `No fumes`（你别抽烟）。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_v_0",
+      "sec": "vocabulario",
+      "itemIndex": 0,
+      "title": "agradecer",
+      "titleEs": "Agradecer",
+      "kind": "vocab",
+      "bodyMd": [
+        "`agradecer`（感谢）是 -cer 结尾动词，yo 形拼写变 z：`agradezco`。",
+        "用法：`agradecer algo a alguien`（感谢某人某事）：`Le agradezco su ayuda`（谢谢您的帮助）。",
+        "相关词：名词 `agradecimiento`（谢意）、形容词 `agradecido/a`（感激的）。",
+        "比 `gracias` 更正式的说法：`Se lo agradezco mucho`（非常感谢您）。"
+      ],
+      "examples": [
+        { "es": "Le agradezco que haya venido hoy.", "zh": "感谢您今天能来。" },
+        { "es": "No sé cómo agradecerte todo lo que has hecho.", "zh": "不知道该怎么感谢你做的一切。" }
+      ],
+      "pitfalls": ["`agradecer` 的直接宾语是“事”，涉及的人用介词 **a** 引出：`agradecer a Juan`。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_v_1",
+      "sec": "vocabulario",
+      "itemIndex": 1,
+      "title": "de ninguna manera",
+      "titleEs": "De ninguna manera",
+      "kind": "vocab",
+      "bodyMd": [
+        "`de ninguna manera` = 绝不、一点也不，语气强烈，用于断然否定。",
+        "近义短语：`en absoluto`（绝不）、`ni hablar`（门儿都没有）、`para nada`（一点也不）。",
+        "作答语时表示“不介意/当然不”：`¿Te molesta si abro la ventana?` — `De ninguna manera`（介意我开窗吗？——一点也不）。",
+        "句中位置灵活：`No voy a aceptar eso, de ninguna manera`（我绝不接受）。"
+      ],
+      "examples": [
+        { "es": "¿Te importa si me siento aquí? — De ninguna manera.", "zh": "介意我坐这儿吗？——不介意。" },
+        { "es": "No voy a mentir, de ninguna manera.", "zh": "我绝不撒谎。" }
+      ],
+      "pitfalls": ["作答语时它是“不介意/绝不”，别误解成“没办法”——那是 `no hay manera`。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_v_2",
+      "sec": "vocabulario",
+      "itemIndex": 2,
+      "title": "de vez en cuando",
+      "titleEs": "De vez en cuando",
+      "kind": "vocab",
+      "bodyMd": [
+        "`de vez en cuando` = 偶尔、有时，表频率不高但反复发生。",
+        "近义表达：`a veces`（有时）、`de tanto en tanto`（时不时）、`cada cierto tiempo`（隔一阵）。",
+        "位置灵活：`De vez en cuando voy al cine` ≈ `Voy al cine de vez en cuando`。",
+        "描述生活习惯好用：`De vez en cuando llamamos a la abuela`（我们偶尔给奶奶打电话）。"
+      ],
+      "examples": [
+        { "es": "De vez en cuando como en restaurantes.", "zh": "我偶尔去餐馆吃饭。" },
+        { "es": "Solo veo la tele de vez en cuando.", "zh": "我只是偶尔看看电视。" }
+      ],
+      "pitfalls": ["这是固定短语，别改字：写成 ~~de vez en veces~~ 或 ~~de vez cuando~~ 都不对。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_v_3",
+      "sec": "vocabulario",
+      "itemIndex": 3,
+      "title": "en vez de",
+      "titleEs": "En vez de",
+      "kind": "vocab",
+      "bodyMd": [
+        "`en vez de` = 而不是、代替，后接**名词**（`Voy en bus en vez de taxi`）或**原形动词**（`Prefiero caminar en vez de esperar`）。",
+        "近义 `en lugar de` 用法几乎完全相同，可以互换。",
+        "表“与其……不如……”：`En vez de quejarte, busca una solución`（与其抱怨，不如找办法）。",
+        "饮食场景：`Tomé té en vez de café`（我要了茶而不是咖啡）。"
+      ],
+      "examples": [
+        { "es": "Fui a pie en vez de tomar el autobús.", "zh": "我走路去的，没坐公交。" },
+        { "es": "Estudia en vez de perder el tiempo.", "zh": "学习吧，别浪费时间。" }
+      ],
+      "pitfalls": ["`en vez de` 后接动词必须用**原形**，~~en vez de que voy~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_v_4",
+      "sec": "vocabulario",
+      "itemIndex": 4,
+      "title": "limitarse",
+      "titleEs": "Limitarse",
+      "kind": "vocab",
+      "bodyMd": [
+        "`limitarse a + inf.` = 仅仅做某事、只限于：`Se limitó a sonreír`（他只是笑了笑）。",
+        "是自复动词，介词 **a** 不能省：`limitarse a decir la verdad`（只说真话）。",
+        "不带 se 的 `limitar` = 限制：`limitar el gasto`（限制开支）、`limitar el acceso`（限制进入）。",
+        "描述人“只顾工作”：`Se limita a trabajar`（他只顾干活）。"
+      ],
+      "examples": [
+        { "es": "No discutí, me limité a escuchar.", "zh": "我没争辩，只是听着。" },
+        { "es": "Se limita a trabajar y nada más.", "zh": "他只顾工作，别的都不管。" }
+      ],
+      "pitfalls": ["`limitarse` 必须接 **a + 原形动词**，写成 ~~limitarse haciendo~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "否定命令式 (II)",
+      "titleEs": "Imperativo negativo (II)",
+      "kind": "grammar",
+      "bodyMd": [
+        "否定命令式的代词一律放在 **no 之后、动词之前**：`No lo hagas`（别做这事）、`No te vayas`（别走）。",
+        "多代词连用依旧与格在前、宾格在后：`No se lo digas`（别把这事告诉他）。",
+        "各人称全用虚拟式现在时：`no hables / no hable / no hablemos / no habléis / no hablen`。",
+        "集体劝阻常用 nosotros 形：`No nos preocupemos`（咱们别担心）、`No perdamos el tiempo`（别浪费时间）。"
+      ],
+      "examples": [
+        { "es": "No me toques, por favor.", "zh": "请别碰我。" },
+        { "es": "No se lo cuenten a nadie.", "zh": "这事你们别告诉任何人。" }
+      ],
+      "pitfalls": ["否定命令式代词绝不与动词连写：`No me toques` 正确，~~No tócame~~ 是肯定式的写法。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "副词表示方式",
+      "titleEs": "Adverbios de modo",
+      "kind": "grammar",
+      "bodyMd": [
+        "方式副词回答“怎样”（`¿Cómo?`），最能产的构词法是形容词 + `-mente`：`rápido → rápidamente`（快地）。",
+        "阴性形形容词加 mente 保留词尾：`clara → claramente`（清楚地）、`fácil → fácilmente`（容易地）。",
+        "不加 -mente 的常用方式副词：`bien`（好）、`mal`（糟）、`así`（这样）、`despacio`（慢）。",
+        "程度词 `muy`、`bastante`、`tan` 直接放在 -mente 副词前：`muy claramente`（非常清楚地）。"
+      ],
+      "examples": [
+        { "es": "Trabaja rápidamente pero con cuidado.", "zh": "他干得快，但很仔细。" },
+        { "es": "Lo explicó muy claramente.", "zh": "他解释得非常清楚。" }
+      ],
+      "pitfalls": ["-mente 副词本身不随性数变化，写成 ~~muy rápida mente~~ 或 ~~rápidosamente~~ 都是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "动词短语 QUERER + INF.",
+      "titleEs": "Querer + infinitivo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`querer + inf.` = 想要做某事：`Quiero viajar`（我想旅行）、`No quiero ir`（我不想去）。",
+        "礼貌点餐/请求用 `Quisiera + inf.`（我想要……），比 `Quiero` 客气得多：`Quisiera un café`。",
+        "`querer que + 虚拟式` = 想让某人做某事：`Quiero que vengas`（我想让你来）。",
+        "邀请常用问句：`¿Quieres acompañarme?`（你想陪我吗？）。"
+      ],
+      "examples": [
+        { "es": "Quisiera reservar una habitación, por favor.", "zh": "我想订一个房间，麻烦了。" },
+        { "es": "No quiero discutir contigo.", "zh": "我不想跟你吵。" }
+      ],
+      "pitfalls": ["时态变意思：`No quiero` 是“我现在不想”，`No quise` 是“我当时拒绝/不肯做”。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "不规则动词 AGRADECER 和 CONOCER 的陈述式现在时变位",
+      "titleEs": "Conjugación de agradecer y conocer en presente de indicativo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`agradecer`、`conocer` 属 **-cer 类**动词，yo 形在词根加 z：`agradezco`、`conozco`（拼 zc 保持 /θ/ 或 /s/ 音）。",
+        "其余人称规则变位：`agradeces / agradece / agradecemos / agradecéis / agradecen`。",
+        "`conocer` 同理：`conoces / conoce / conocemos / conocéis / conocen`。",
+        "同类动词：`parecer`（parezco）、`ofrecer`（ofrezco）、`crecer`（crezco）。"
+      ],
+      "examples": [
+        { "es": "No conozco a tu primo, ¿es alto?", "zh": "我不认识你表哥，他高吗？" },
+        { "es": "Te agradezco mucho tu ayuda.", "zh": "非常感谢你的帮助。" }
+      ],
+      "pitfalls": ["`conocer`（认识、熟悉）≠ `saber`（知道、会）：说“熟悉这座城市”用 `Conozco esa ciudad`，不是 ~~Sabo~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u12_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "缩略语",
+      "titleEs": "Abreviaturas",
+      "kind": "culture",
+      "bodyMd": [
+        "西语缩略语多取首字母：`EE. UU.`（Estados Unidos 美国）、`RR. HH.`（Recursos Humanos 人力资源）。",
+        "重复字母表复数：`pp.`（páginas 页）、`ss.`（siguientes 以下）、`aa.`（años 年）。",
+        "书信常见：`Att.`（Atentamente 此致敬礼）、`Fdo.`（Firmado 签名）、`adj.`（adjunto 附件）。",
+        "地名缩写：`Bs. As.`（Buenos Aires 布宜诺斯艾利斯）、`CDMX`（Ciudad de México 墨西哥城）。"
+      ],
+      "examples": [
+        { "es": "Vive en EE. UU. desde hace cinco años.", "zh": "他住在美国已经五年了。" },
+        { "es": "Lee la página 5 y ss.", "zh": "请读第 5 页及以下。" }
+      ],
+      "pitfalls": ["复数缩略语每个字母后都要加点并留空格：`EE. UU.`，写成 ~~EEUU~~ 只限网络非正式文体。"],
+      "source": "ai-original"
+    }
+  ]
+}

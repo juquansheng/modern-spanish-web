@@ -1,0 +1,383 @@
+# 人工修复表：lemma<TAB>action<TAB>value<TAB>note
+# build_words.py 在全部词条（GLOSARIO 合并 + index-only）都生成之后，统一做最后一遍。
+# 所以 drop 对 index-only 词条同样生效。行首 # 为注释。
+#
+# action 取值：
+#   drop   整条删除（OCR 垃圾、字母卡片残渣）
+#   pos    改写词性，value=新词性（空值表示置为 null）
+#   zh     改写释义，value=释义（覆盖 senses）
+#   note   加备注，value=备注文本（显示在详情页）
+#
+# 用法：跑完 python tools/build_words.py 后看 tools/_report_words.md
+# 里「无词性」「无释义」两节，把需要人工处理的条目补到这里。
+#
+# ⚠️ 不要为了凑数编造释义。宁可留空并让详情页标「释义待补」。
+
+# ── GLOSARIO 双栏串栏修复（2026-12-06 实测发现）──────────────
+# 现象：OCR 把左右两栏的释义粘连，或把页码/下一条的残片拼进本条释义。
+# 这里只写**正确释义**，下次跑 build_words.py 会固化。
+aprender	zh	学，学会	串栏：原「学，学会矿泉水」，"矿泉水"是下一条残片
+bibliotecario	zh	图书管理员	串栏：原「图书管理员结婚」，"结婚"属 casarse
+campus	zh	大学校园	串栏：原「大学校园克人」，"克人"是 azteca 释义残尾
+celular	zh	手机（拉美）	串栏：原「手机(拉美)玻利维亚人」，"玻利维亚人"属 boliviano
+cacharro	zh	锅碗瓢盆	串栏：原「锅碗瓢盆舒服的每个人」
+cafetería	zh	咖啡馆	串栏：原「咖啡馆城市」，"城市"属 ciudad
+calcetines	zh	袜子	串栏：原「袜子清楚；明亮」，"清楚；明亮"属 claro
+caracterizarse	zh	特点是；以…为特征	串栏：原「特点是低的，矮的」，"低的，矮的"属 bajo
+chocante	zh	令人奇怪的，让人不舒服的	页码残留：原「让人不12」，12 是印刷页码
+cierto	zh	某个，一个	串栏：原「某个，一个咖啡色的」，"咖啡色的"属 café
+cualquier	zh	任何一个	串栏：原「任何一个放心」，"放心"属 tranquilo
+cuando	zh	当…时；什么时候	整条错位：原「要，愿望」是 querer 的释义
+cómo	zh	怎样，怎么	错位：原「当然可以」是 ¿Cómo no? 的回应
+común	zh	普通的	残缺：原「普通的关系）」括号未闭合
+así que	zh	因此，所以	串栏：原「因此使高兴，高兴」，"使高兴，高兴"属 alegrar
+asignar	zh	指派	串栏：原「指派欢乐，欣喜」，"欢乐，欣喜"属 alegría
+
+# ── 示例（按需取消注释）─────────────────────────────────
+# azteca	zh	阿兹特克的；阿兹特克人	原文跨行断词，人工补全
+# azteca	pos	adj. + s.	形容词兼名词
+# gs	drop		OCR 噪音 token
+
+# ── OCR 碎片 / 音节练习残渣 / 粘连词 / 罗马数字（2026-12-07 清理）──
+ac	drop		OCR 碎片
+adr	drop		OCR 碎片
+adü	drop		OCR 碎片
+ai	drop		OCR 碎片
+áis	drop		动词词尾残片，非独立词
+an	drop		OCR 碎片
+ar	drop		动词词尾残片，非独立词
+art	drop		缩写 art.，非词条
+au	drop		OCR 碎片
+ba	drop		音节练习残渣
+be	drop		音节练习残渣
+bi	drop		音节练习残渣
+bo	drop		音节练习残渣
+bre	drop		音节练习残渣
+bue	drop		音节练习残渣
+ca	drop		音节练习残渣
+chi	drop		音节练习残渣
+ci	drop		音节练习残渣
+cla	drop		音节练习残渣
+co	drop		音节练习残渣
+culi	drop		OCR 碎片
+dian	drop		OCR 碎片（estudian 断词）
+dre	drop		音节练习残渣
+ei	drop		音节练习残渣
+éis	drop		动词词尾残片，非独立词
+er	drop		音节练习残渣
+est	drop		OCR 碎片
+estu	drop		OCR 碎片（estudiantes 断词）
+eu	drop		音节练习残渣
+fo	drop		音节练习残渣
+ga	drop		音节练习残渣
+gar	drop		音节练习残渣
+go	drop		音节练习残渣
+gra	drop		音节练习残渣
+gu	drop		音节练习残渣
+gue	drop		音节练习残渣
+hi	drop		音节练习残渣
+ho	drop		音节练习残渣
+ia	drop		音节练习残渣
+iah	drop		音节练习残渣
+iau	drop		音节练习残渣
+ie	drop		音节练习残渣
+ieh	drop		音节练习残渣
+ien	drop		音节练习残渣
+ii	drop		罗马数字/碎片
+iii	drop		罗马数字/碎片
+il	drop		音节练习残渣
+ilo	drop		音节练习残渣
+imi	drop		音节练习残渣
+in	drop		音节练习残渣
+ino	drop		音节练习残渣
+io	drop		音节练习残渣
+ís	drop		动词词尾残片，非独立词
+iu	drop		音节练习残渣
+iun	drop		音节练习残渣
+ix	drop		音节练习残渣
+ja	drop		音节练习残渣
+ke	drop		音节练习残渣
+ki	drop		音节练习残渣
+li	drop		音节练习残渣
+lla	drop		音节练习残渣
+lle	drop		音节练习残渣
+lu	drop		音节练习残渣
+mu	drop		音节练习残渣
+ne	drop		音节练习残渣
+num	drop		缩写 num.，非词条
+ña	drop		音节练习残渣
+on	drop		音节练习残渣
+ou	drop		音节练习残渣
+oue	drop		音节练习残渣
+pa	drop		音节练习残渣
+pano	drop		OCR 碎片
+pi	drop		音节练习残渣
+po	drop		音节练习残渣
+pre	drop		OCR 碎片
+qui	drop		音节练习残渣
+ra	drop		音节练习残渣
+rema	drop		音节练习残渣
+ria	drop		音节练习残渣
+ro	drop		音节练习残渣
+ru	drop		音节练习残渣
+sa	drop		音节练习残渣
+sores	drop		OCR 碎片
+ta	drop		音节练习残渣
+tar	drop		音节练习残渣
+tel	drop		音节练习残渣
+to	drop		音节练习残渣
+tra	drop		音节练习残渣
+tro	drop		音节练习残渣
+ua	drop		音节练习残渣
+ue	drop		音节练习残渣
+uey	drop		音节练习残渣
+ui	drop		音节练习残渣
+uo	drop		音节练习残渣
+ur	drop		音节练习残渣
+uve	drop		音节练习残渣
+wa	drop		音节练习残渣
+wi	drop		音节练习残渣
+vill	drop		罗马数字残片
+xil	drop		罗马数字残片
+xili	drop		罗马数字残片
+xill	drop		罗马数字残片
+xiv	drop		罗马数字
+vii	drop		罗马数字
+xi	drop		罗马数字
+xii	drop		罗马数字
+ahoramismo	drop		粘连词：ahora mismo
+formeoraciones	drop		粘连词：formé oraciones
+hacerfalta	drop		粘连词：hacer falta
+losverbos	drop		粘连词：los verbos
+porfavor	drop		粘连词：por favor
+presentedel	drop		粘连词：presente del
+rellenelosespacios	drop		粘连词：rellene los espacios
+rellenelosespaciosen	drop		粘连词：rellene los espacios en
+traduzcaalespanol	drop		粘连词：traduzca al español
+verboscon	drop		粘连词：verbos con
+verbosirregulares	drop		粘连词：verbos irregulares
+
+# ── 指示词 / 冠词 / 物主词（因重音区分未并入，需独立释义）────────
+esta	zh	这个（指示形容词，阴性）
+estas	zh	这些（指示形容词，阴性复数）
+esa	zh	那个（指示形容词，阴性）
+tu	zh	你的（物主形容词）
+mía	zh	我的（阴性）
+una	zh	一个（阴性不定冠词）
+unas	zh	一些（阴性复数不定冠词）
+ninguna	zh	没有一个（阴性）
+todo el	zh	整个（todo el + 名词）
+al	zh	到；向（a + el 的缩合形式）
+día	zh	天；日子
+sobre	zh	在……上面；信封
+don	zh	先生（尊称，用于名字前）
+
+# ── 词形（原形未收入词典，直接给变位释义）────────────────────
+anda	zh	走；步行（andar 的第三人称单数）
+anote	zh	记下（anotar 的命令式）
+cantan	zh	唱歌（cantar 的第三人称复数）
+caminando	zh	走路（caminar 的副动词）
+convenga	zh	适合；方便（convenir 的虚拟式）
+exige	zh	要求（exigir 的第三人称单数）
+conjugue	zh	变位（conjugar 的虚拟式）
+gradúe	zh	毕业（graduarse 的虚拟式）
+gradúes	zh	毕业（graduarse 的虚拟式）
+fijándose	zh	注意（fijarse 的副动词）
+infla	zh	充气；膨胀（inflar 的第三人称单数）
+proceda	zh	继续；着手（proceder 的虚拟式）
+resumida	zh	概括的（resumir 的过去分词，阴性）
+sufren	zh	遭受（sufrir 的第三人称复数）
+vende	zh	卖（vender 的第三人称单数）
+tradúzcalas	zh	把它们翻译（traducir 的命令式 + 宾格代词）
+transcríbalos	zh	把它们转写（transcribir 的命令式 + 宾格代词）
+corríjalas	zh	把它们改正（corregir 的命令式 + 宾格代词）
+vistiendo	zh	穿（vestir 的副动词）
+vestirse	zh	穿衣服（自反动词）
+
+icómo	drop		OCR 碎片：¿cómo
+icuánto	drop		OCR 碎片：¿cuánto
+icuidado	drop		OCR 碎片：¿cuidado
+iqué	drop		OCR 碎片：¿qué
+isí	drop		OCR 碎片：¿sí
+
+# ── 真实词汇补释义 ─────────────────────────────────────
+graduarse	zh	毕业（自反动词）
+rellene	zh	填写（rellenar 的命令式）
+tecnócrata	zh	技术官僚
+actos	zh	行为；法案（复数）
+acusativo	zh	宾格（语法）
+arábigas	zh	阿拉伯的（阴性复数）
+arte	zh	艺术
+artículo	zh	文章；冠词
+artículos	zh	文章；冠词（复数）
+blusón	zh	宽松上衣
+bono	zh	债券；优惠券
+caray	zh	哎呀（感叹词）
+celta	zh	凯尔特人；凯尔特语
+chicle	zh	口香糖
+cifras	zh	数字
+climático	zh	气候的
+clonación	zh	克隆
+comunicativa	zh	交际的（阴性）
+conjugacion	zh	动词变位
+conjugaciones	zh	动词变位（复数）
+conjugados	zh	变位了的（复数）
+conjugando	zh	变位（副动词）
+conjunción	zh	连词；结合
+contracta	zh	缩合的（forma contracta 缩合形式）
+contractas	zh	缩合的（复数）
+convenientes	zh	合适的（复数）
+correspondientes	zh	相应的（复数）
+dativo	zh	与格（语法）
+dibujos	zh	图画（复数）
+diurno	zh	白天的
+doble	zh	双的；加倍
+dolores	zh	疼痛（复数）
+dúplex	zh	复式住宅
+eh	zh	哎；嗯（感叹词）
+embarque	zh	登机；装船
+eme	zh	字母 m 的名称
+enclíticos	zh	附著代词（语法）
+etnografia	zh	民族志
+etnógrafo	zh	民族志学者
+extra	zh	额外的
+fonética	zh	语音学
+fónicos	zh	声音的（复数）
+frecuentemente	zh	经常地
+gleba	zh	土地；农奴
+glicina	zh	甘氨酸
+glicol	zh	二醇
+gluglú	zh	咕噜声
+glutinoso	zh	黏性的
+gueto	zh	隔都；贫民区
+hacha	zh	斧头
+humano	zh	人类的
+inclusive	zh	甚至；包括
+infinitivos	zh	不定式（复数）
+jara	zh	岩蔷薇（地中海灌木）
+latina	zh	拉丁的（América Latina 拉丁美洲）
+letras	zh	字母；歌词（复数）
+miura	zh	米乌拉（西班牙斗牛牧场名）
+numerales	zh	数字的；数词（复数）
+oración	zh	句子；祈祷
+paella	zh	西班牙海鲜饭
+pasajeros	zh	乘客（复数）
+pela	zh	剥（pelar 的第三人称单数）
+pesar	zh	重量；a pesar de 尽管
+plano	zh	平面；平的
+poncho	zh	披风；斗篷
+precisamente	zh	正是；恰好
+profesora	zh	女教师
+profesoras	zh	女教师们
+profesores	zh	教师们
+psicópata	zh	精神病患者
+psicopatía	zh	精神病态
+quinto	zh	第五
+regulares	zh	规则的（复数）
+relax	zh	放松
+rubia	zh	金发女子
+signos	zh	符号；迹象（复数）
+siguientes	zh	下列的（复数）
+sílabas	zh	音节（复数）
+sonidos	zh	声音（复数）
+sonoros	zh	浊音的（复数）
+sordos	zh	清音的（复数）
+subordinada	zh	从属的（阴性）
+textil	zh	纺织的
+trullo	zh	特鲁利石屋（意大利圆顶石屋）
+única	zh	唯一的（阴性）
+usuales	zh	常用的（复数）
+vendedora	zh	女售货员
+vocablos	zh	词语（复数）
+vuestra	zh	你们的（阴性）
+vuestro	zh	你们的
+vuestros	zh	你们的（阳性复数）
+xerófilo	zh	耐旱的（植物）
+
+# ── GLOSARIO 缺释义补全 ───────────────────────────────
+acabar de + inf	zh	刚刚做完某事（acabar de + 不定式）
+constantemente	zh	不断地
+esos	zh	那些（阳性复数）
+inicio	zh	开始；开端
+reunirse	zh	聚会；会面
+sencillamente	zh	简单地；干脆
+
+# ── 专有名词 / 地名 / 姓氏 ─────────────────────────────
+alicia	zh	阿莉西亚（女子名）
+américa	zh	美洲
+asia	zh	亚洲
+beatriz	zh	贝阿特丽斯（女子名）
+beijing	zh	北京
+berta	zh	贝尔塔（女子名）
+bogotá	zh	波哥大（哥伦比亚首都）
+césar	zh	塞萨尔（男子名）
+chema	zh	切马（José 的昵称）
+clotilde	zh	克洛蒂尔德（女子名）
+cristina	zh	克里斯蒂娜（女子名）
+daniel	zh	丹尼尔（男子名）
+eduardo	zh	爱德华多（男子名）
+egipto	zh	埃及
+elche	zh	埃尔切（西班牙城市）
+eloísa	zh	埃洛伊萨（女子名）
+emma	zh	埃玛（女子名）
+enrique	zh	恩里克（男子名）
+ernesto	zh	埃内斯托（男子名）
+felipe	zh	费利佩（男子名）
+felisa	zh	费利萨（女子名）
+fernández	zh	费尔南德斯（姓氏）
+francisco	zh	弗朗西斯科（男子名）
+garcía	zh	加西亚（姓氏）
+gonzález	zh	冈萨雷斯（姓氏）
+gonzalo	zh	贡萨洛（男子名）
+gutiérrez	zh	古铁雷斯（姓氏）
+hernández	zh	埃尔南德斯（姓氏）
+inglaterra	zh	英格兰
+inés	zh	伊内斯（女子名）
+isabel	zh	伊莎贝尔（女子名）
+jaime	zh	海梅（男子名）
+javier	zh	哈维尔（男子名）
+jesús	zh	赫苏斯；耶稣
+joaquín	zh	华金（男子名）
+jorge	zh	豪尔赫（男子名）
+josefina	zh	何塞菲娜（女子名）
+juana	zh	胡安娜（女子名）
+lilia	zh	莉莉亚（女子名）
+liu	zh	刘（姓氏）
+llosa	zh	略萨（姓氏）
+lópez	zh	洛佩斯（姓氏）
+lucía	zh	露西亚（女子名）
+luis	zh	路易斯（男子名）
+luisa	zh	路易莎（女子名）
+manuel	zh	曼努埃尔（男子名）
+matilde	zh	玛蒂尔德（女子名）
+méxico	zh	墨西哥
+muñoz	zh	穆尼奥斯（姓氏）
+murcia	zh	穆尔西亚（西班牙城市）
+oaxaca	zh	瓦哈卡（墨西哥州）
+osvaldo	zh	奥斯瓦尔多（男子名）
+pedro	zh	佩德罗（男子名）
+pepe	zh	佩佩（José 的昵称）
+pérez	zh	佩雷斯（姓氏）
+petra	zh	佩特拉（女子名）
+quito	zh	基多（厄瓜多尔首都）
+ramón	zh	拉蒙（男子名）
+raquel	zh	拉克尔（女子名）
+renato	zh	雷纳托（男子名）
+ricardo	zh	里卡多（男子名）
+rita	zh	丽塔（女子名）
+román	zh	罗曼（男子名）
+sancho	zh	桑乔（男子名）
+sandra	zh	桑德拉（女子名）
+santiago	zh	圣地亚哥（智利首都；也指圣地亚哥·德·孔波斯特拉）
+shanghai	zh	上海
+silva	zh	席尔瓦（姓氏）
+teresa	zh	特蕾莎（女子名）
+uruguay	zh	乌拉圭
+vanesa	zh	瓦内萨（女子名）
+venezuela	zh	委内瑞拉
+verónica	zh	韦罗妮卡（女子名）
+víctor	zh	维克托（男子名）
+wang	zh	王（姓氏）
+wilfredo	zh	威尔弗雷多（男子名）
+zhang	zh	张（姓氏）
+zhao	zh	赵（姓氏）

@@ -1,0 +1,252 @@
+{
+  "unit": 3,
+  "items": [
+    {
+      "id": "p_u03_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "介绍家庭成员",
+      "titleEs": "Presentar a la familia",
+      "kind": "comm",
+      "bodyMd": [
+        "介绍家人：*Este es mi padre / madre / hermano / hermana*。",
+        "扩展称呼：*abuelo/a*（祖父母）、*tío/a*（叔伯/姑姨）、*primo/a*（堂表兄弟姐妹）。",
+        "说明关系：*Es el hijo de mi tío* / *Es mi cuñada*（嫂嫂/弟媳）。"
+      ],
+      "examples": [
+        { "es": "Mi madre es profesora y mi padre es médico.", "zh": "我母亲是老师，父亲是医生。" },
+        { "es": "Ella es mi prima de Madrid.", "zh": "她是我马德里的表姐。" }
+      ],
+      "pitfalls": ["*hermano* 不分哥哥弟弟，要加 *mayor/menor*：*hermano mayor*（哥哥）。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "叙述日常活动",
+      "titleEs": "Narrar actividades diarias",
+      "kind": "comm",
+      "bodyMd": [
+        "叙述日常多用第一人称现在时：*Me levanto a las siete.*",
+        "顺序词：*primero, luego, después*；时段：*por la mañana / tarde / noche*。",
+        "高频动词：*despertarse, lavarse, desayunar, trabajar, estudiar, cenar*。"
+      ],
+      "examples": [
+        { "es": "Por la mañana estudio y por la tarde trabajo.", "zh": "我上午学习，下午工作。" },
+        { "es": "Primero desayuno y luego voy al instituto.", "zh": "我先吃早饭，然后去学校。" }
+      ],
+      "pitfalls": ["欧洲西语多用 *por la mañana*；~~en la mañana~~ 在拉美较常见，初学先记 *por*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "音素",
+      "titleEs": "Fonemas (II)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "本课音素重点：*/θ~s/*（*c/z*）与 */x~h/*（*j/g*）。",
+        "字母与读音不一一对应：*g* 在 *a/o/u* 与 *e/i* 前读音不同（*gato / gente*）。",
+        "练习顺序：听对立对 → 跟读 → 脱稿造句。"
+      ],
+      "examples": [
+        { "es": "casa / caza", "zh": "k 与 θ/s 的书写对立" },
+        { "es": "gato / gente", "zh": "g 的两个读音" }
+      ],
+      "pitfalls": ["美洲多数地区 *seseo*：*caza* 与 *casa* 听感相同，都读 /s/。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "辅音 z, c (e, i), f, j, g, ñ, h",
+      "titleEs": "Consonantes z, c (e, i), f, j, g, ñ, h",
+      "kind": "phonetics",
+      "bodyMd": [
+        "*z* 与 *c*（*e/i* 前）：西班牙读 /θ/，美洲读 /s/：*zapato, cena*。",
+        "*f* 唇齿擦音 *foto*；*j* 及 *g*（*e/i* 前）读 /x/ 或近 /h/：*julio, gente*。",
+        "*ñ* 硬腭鼻音近“尼”：*año, niño*；*h* 永远不发音：*hola, ahora*。"
+      ],
+      "examples": [
+        { "es": "zapato, cena, foto, julio, año, hola", "zh": "z/c/f/j/ñ/h 各一例" },
+        { "es": "El gato grande.", "zh": "g 在 a 前为浊软腭塞音" }
+      ],
+      "pitfalls": ["*h* 不发音：*ahora* 读作近 a-o-ra，不要念出 h。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_f_2",
+      "sec": "fonetica",
+      "itemIndex": 2,
+      "title": "二重元音 ai, io, iu",
+      "titleEs": "Diptongos ai, io, iu",
+      "kind": "phonetics",
+      "bodyMd": [
+        "*ai*：弱 i + 强 a，*aire, hay*（*hay* 是 *haber* 的形式）。",
+        "*io, iu*：弱 i 在前：*ciudad, viuda*；重音在 i 则分音节：*rí-o*。",
+        "二重元音占一节：*ai-re* 两节，*ciu-dad* 两节。"
+      ],
+      "examples": [
+        { "es": "aire, hay, ciudad, viuda", "zh": "ai / io / iu 组合" },
+        { "es": "La ciudad es bonita.", "zh": "这座城市很漂亮。" }
+      ],
+      "pitfalls": ["*río*（河）重音在 i，分 rí-o，不能读成一个音节。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_f_3",
+      "sec": "fonetica",
+      "itemIndex": 3,
+      "title": "位于词首或介于两个元音之间的相邻辅音的发音 (I)",
+      "titleEs": "Consonantes adyacentes (I)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "词首相邻辅音 *pr, pl, br, bl, tr, dr, gr, gl, cr, cl, fr, fl* 快速连读、各自到位：*prisa, plato*。",
+        "元音间的相邻辅音要完整过渡：*a-mi-go* 中 m、g 都清楚。",
+        "重音仍在词的重读音节，不在连缀上。"
+      ],
+      "examples": [
+        { "es": "prisa, plato, libro, blanco", "zh": "词首辅音连缀" },
+        { "es": "somos dos", "zh": "m/s 邻接处自然过渡" }
+      ],
+      "pitfalls": ["连缀中不插元音：*plato* 不是 *pulato*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_f_4",
+      "sec": "fonetica",
+      "itemIndex": 4,
+      "title": "陈述句和疑问句的语调",
+      "titleEs": "Entonación de enunciados y preguntas",
+      "kind": "phonetics",
+      "bodyMd": [
+        "陈述句语调末尾下降：*Ana es profesora.*（↘）",
+        "一般疑问句末尾上升：*¿Es Ana profesora?*（↗）",
+        "带疑问词的特殊疑问句常末尾下降：*¿Dónde está Ana?*（↘）——与英语相反。"
+      ],
+      "examples": [
+        { "es": "Es de Madrid.", "zh": "陈述句（降调）" },
+        { "es": "¿Es de Madrid? / ¿De dónde es?", "zh": "一般问升调、特殊问降调" }
+      ],
+      "pitfalls": ["*¿Qué…? ¿Dónde…?* 不要习惯性升调，多数为降调。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "形容词的性、数及其与名词的性、数一致关系",
+      "titleEs": "Concordancia de género y número del adjetivo",
+      "kind": "grammar",
+      "bodyMd": [
+        "形容词随名词变性数：*-o/-a*，*-os/-as*：*niño contento, niña contenta*。",
+        "*-e* 或辅音结尾不变性，只变数：*coche verde, coches verdes*；*hombre feliz, mujer feliz*。",
+        "描述性形容词一般放名词后：*casa blanca*。"
+      ],
+      "examples": [
+        { "es": "Las casas blancas son nuevas.", "zh": "白色的房子是新的。" },
+        { "es": "un hombre feliz / una mujer feliz", "zh": "feliz 不变性" }
+      ],
+      "pitfalls": ["*grande* 放名词前常缩成 *gran*：*un gran hombre*（伟人）。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "非重读物主形容词",
+      "titleEs": "Adjetivos posesivos átonos",
+      "kind": "grammar",
+      "bodyMd": [
+        "非重读物主形容词：*mi, tu, su, nuestro/a, vuestro/a, su*，放在名词前。",
+        "*mi/tu/su* 不变性，复数名词前加 *s*：*mi amigo, mis amigos*。",
+        "*nuestro/vuestro* 有性数：*nuestra casa, nuestros libros*。"
+      ],
+      "examples": [
+        { "es": "Mi hermana es muy amable.", "zh": "我姐姐很和气。" },
+        { "es": "Nuestro coche es nuevo.", "zh": "我们的车是新的。" }
+      ],
+      "pitfalls": ["*su* 可表“他的/她的/您的/他们的”，靠上下文判断。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "不规则动词 IR 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo del verbo IR",
+      "kind": "grammar",
+      "bodyMd": [
+        "*ir*（去）高度不规则：**voy · vas · va · vamos · vais · van**。",
+        "去某地：*ir a + 地点*：*Voy a la escuela.*；与某人：*ir con*。",
+        "*ir a + 原形* 可表将来（后续课展开）。"
+      ],
+      "examples": [
+        { "es": "Voy al cine con Ana.", "zh": "我和 Ana 去电影院。" },
+        { "es": "Ellos van a la playa.", "zh": "他们去海滩。" }
+      ],
+      "pitfalls": ["*voy* 不是 ~~voi~~；*vamos / vais* 与其他人称形式差异大，需整行记。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "介词 A 的用法",
+      "titleEs": "Usos de la preposición A",
+      "kind": "grammar",
+      "bodyMd": [
+        "表方向/目的地：*Voy a Madrid.*；表时间点：*a las ocho*。",
+        "指人宾语前用“人称 a”：*Veo a mi madre.*（宾格课再展开）。",
+        "缩合：*a + el = al*：*Voy al banco*。"
+      ],
+      "examples": [
+        { "es": "Vamos al parque a las cinco.", "zh": "我们五点去公园。" },
+        { "es": "Saludo a mi profesora.", "zh": "我向老师问好。" }
+      ],
+      "pitfalls": ["“去某地”用 *ir a*，不说 ~~voy en Madrid~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "移行规则",
+      "titleEs": "Partición de palabras al final de línea",
+      "kind": "grammar",
+      "bodyMd": [
+        "移行按音节断开，加连字符 *-*：*es-tu-dian-te*。",
+        "单音节词不拆；二重元音不拆：*bue-no*，不是 *bu-e-no*。",
+        "重音符号不能单独留行首；排版时把符号随音节走。"
+      ],
+      "examples": [
+        { "es": "compu-ta-dora", "zh": "按音节移行" },
+        { "es": "a-mi-go", "zh": "三音节正常拆分" }
+      ],
+      "pitfalls": ["*ch, ll, rr* 是单一字母组合，不拆开：*chi-co*，不是 *c-hico*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u03_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "社交礼仪规则",
+      "titleEs": "Normas de cortesía social",
+      "kind": "culture",
+      "bodyMd": [
+        "称呼：不熟的人用 *usted*；朋友同龄用 *tú*；拉美对长辈也常用 *usted*。",
+        "见面行 *beso*（贴面）或 *apretón de manos*（握手）；商务场合握手更稳妥。",
+        "必备礼貌语：*por favor, gracias, de nada, con permiso, perdón*。"
+      ],
+      "examples": [
+        { "es": "¿Puede ayudarme, por favor?", "zh": "您能帮我一下吗？（礼貌式）" },
+        { "es": "Con permiso, paso por aquí.", "zh": "劳驾，我过一下。" }
+      ],
+      "pitfalls": ["别人道谢回 *De nada* 或 *No hay de qué*，不必长篇客套。"],
+      "source": "ai-original"
+    }
+  ]
+}

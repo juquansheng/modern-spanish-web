@@ -1,0 +1,348 @@
+{
+  "unit": 5,
+  "items": [
+    {
+      "id": "p_u05_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "发出邀请",
+      "titleEs": "Invitar a alguien",
+      "kind": "comm",
+      "bodyMd": [
+        "邀请别人做某事，常用 `¿Quieres...?`、`¿Te gustaría...?` 或 `¿Por qué no...?`，后面接**原形动词**。",
+        "随意场合：`¿Vamos al cine esta noche?`；礼貌场合：`¿Le gustaría tomar un café conmigo?`",
+        "接受：`¡Claro!` / `Con mucho gusto`；婉拒：`Lo siento, no puedo.` 或 `Otra vez será.`"
+      ],
+      "examples": [
+        {
+          "es": "¿Quieres tomar un café conmigo esta tarde? — Sí, con mucho gusto.",
+          "zh": "今天下午想和我一起喝咖啡吗？——好啊，非常乐意。"
+        }
+      ],
+      "pitfalls": [
+        "对方婉拒后不必追问原因，`Otra vez será` 就是礼貌收场。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "表示祝贺",
+      "titleEs": "Felicitar",
+      "kind": "comm",
+      "bodyMd": [
+        "生日用 `¡Feliz cumpleaños!`，节日用 `¡Feliz Navidad!` / `¡Feliz Año Nuevo!`",
+        "通用祝贺：`¡Felicidades!` / `¡Enhorabuena!`，回应通常是 `¡Gracias!`",
+        "夸别人做得好：`¡Muy bien!` / `¡Qué bien!` / `¡Lo hiciste genial!`"
+      ],
+      "examples": [
+        {
+          "es": "¡Felicidades por el examen! — ¡Muchas gracias!",
+          "zh": "恭喜你考试通过！——非常感谢！"
+        }
+      ],
+      "pitfalls": [
+        "`Felicidades` 男女通用；`Enhorabuena` 更偏西班牙本土用法。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "辅音 x, k, w",
+      "titleEs": "Consonantes x, k, w",
+      "kind": "phonetics",
+      "bodyMd": [
+        "`k` 与 `w` 主要出现在外来词里：`kilo`、`wáter`、`web`，发音接近国际音标 /k/、/w/。",
+        "字母 `x` 在普通西语词中读作 **/ks/**：`texto`、`examen`、`éxito`。",
+        "在墨西哥地名中 `x` 保留古音读法：`México`、`Oaxaca`，不读 /ks/。"
+      ],
+      "examples": [
+        {
+          "es": "Necesito un kilo de pan.",
+          "zh": "我需要一公斤面包。"
+        },
+        {
+          "es": "El texto tiene dos páginas.",
+          "zh": "这篇课文有两页。"
+        }
+      ],
+      "pitfalls": [
+        "别按英语习惯把 `x` 读成 /z/；西语单词里固定是 /ks/。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "以 n 结尾的音节的发音：an, en, in, on, un",
+      "titleEs": "Pronunciación de sílabas terminadas en n: an, en, in, on, un",
+      "kind": "phonetics",
+      "bodyMd": [
+        "这些音节里的 `n` 是齿龈鼻音，舌尖抵上齿龈，气流从鼻腔出来。",
+        "元音要发完整再收鼻音：`canción` 的 `-ción`、`también` 的 `-bien`。",
+        "后接元音时常连读：`un amigo` 读作 u-na-mi-go，`n` 归入下一音节。"
+      ],
+      "examples": [
+        {
+          "es": "Mi hermano canta muy bien.",
+          "zh": "我哥哥唱歌很好听。"
+        },
+        {
+          "es": "Tengo un examen el lunes.",
+          "zh": "我周一有一场考试。"
+        }
+      ],
+      "pitfalls": [
+        "别把 `on` 读成英语的 -ong；西语 n 收尾时舌位更靠前，不带软腭鼻音。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_f_2",
+      "sec": "fonetica",
+      "itemIndex": 2,
+      "title": "位于词首或介于两个元音之间的相邻辅音的发音 (III)",
+      "titleEs": "Pronunciación de consonantes adyacentes al inicio de palabra o entre vocales (III)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "词首辅音群要连贯但**不吞音**：`grupo`、`plato`、`frío`。",
+        "元音之间的单辅音多读擦音，轻而弱：`casa` 的 `s`、`vaca` 的 `c`。",
+        "`-rl-`、`-tl-` 这类相邻辅音各出各的音，不能像英语那样弱化掉。"
+      ],
+      "examples": [
+        {
+          "es": "El plato de frutas está en la mesa.",
+          "zh": "水果盘在桌子上。"
+        },
+        {
+          "es": "Mi abuela vive en un pueblo grande.",
+          "zh": "我奶奶住在一个大村子里。"
+        }
+      ],
+      "pitfalls": [
+        "词首 `pr/tr/br` 里的 `r` 是单击颤音，不读英语的卷舌 r。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "直接宾语与宾格人称代词",
+      "titleEs": "Complemento directo y pronombres de acusativo",
+      "kind": "grammar",
+      "bodyMd": [
+        "直接宾语是动词直接涉及的对象，回答「什么/谁」。宾格代词用来替代它：`lo / la / los / las`。",
+        "代词放在**变位动词前**；跟原形动词或副动词时可连写在词尾：`voy a hacerlo`。",
+        "代词要与所指名词**性数一致**，且不与名词同时出现在同一位置。"
+      ],
+      "examples": [
+        {
+          "es": "¿Ves mis llaves? — Sí, las veo aquí.",
+          "zh": "你看到我的钥匙了吗？——看到了，就在这里。"
+        },
+        {
+          "es": "Voy a leer el libro. → Voy a leerlo.",
+          "zh": "我要去读那本书。→ 我要去读它。"
+        }
+      ],
+      "pitfalls": [
+        "不能说 ~~lo libro~~；代词和名词不能并列出现。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "钟点表示法",
+      "titleEs": "Cómo se dice la hora",
+      "kind": "grammar",
+      "bodyMd": [
+        "问时间：`¿Qué hora es?`；回答用 `Es la una` 或 `Son las dos, las tres...`",
+        "半点用 `y media`，一刻用 `y cuarto`；过半点常说 `menos cuarto` / `menos quince`。",
+        "钟点前用介词 `a`：`a las ocho`、`a la una y media`。"
+      ],
+      "examples": [
+        {
+          "es": "¿Qué hora es? — Son las siete y media de la mañana.",
+          "zh": "几点了？——早上七点半。"
+        },
+        {
+          "es": "La clase empieza a las nueve menos cuarto.",
+          "zh": "课八点四十五开始。"
+        }
+      ],
+      "pitfalls": [
+        "一点整用阴性单数 `Es la una`，别写成 ~~Son las una~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "动词短语 IR A + INF. 和 TENER QUE + INF.",
+      "titleEs": "Perífrasis IR A + INF. y TENER QUE + INF.",
+      "kind": "grammar",
+      "bodyMd": [
+        "`ir a + inf.` 表示**打算做某事**或即将发生：`Voy a estudiar esta noche.`",
+        "`tener que + inf.` 表示**义务或需要**：`Tengo que trabajar mañana.`",
+        "两个短语后一律接**原形动词**，变位只发生在 `ir` / `tener` 上。"
+      ],
+      "examples": [
+        {
+          "es": "Mañana voy a visitar a mis abuelos.",
+          "zh": "明天我打算去看望爷爷奶奶。"
+        },
+        {
+          "es": "Tengo que comprar pan y leche.",
+          "zh": "我得买面包和牛奶。"
+        }
+      ],
+      "pitfalls": [
+        "别把后接动词变位：~~tengo que compro~~；必须保持原形 `comprar`。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "无人称动词 HABER 的用法",
+      "titleEs": "Uso del verbo impersonal HABER",
+      "kind": "grammar",
+      "bodyMd": [
+        "无人称 `haber` 表示「有」，现在时只有第三人称单数形式 `hay`。",
+        "后接名词表示存在：`Hay un problema.` / `No hay leche.`",
+        "其他时态：过去 `hubo`，将来 `habrá`，条件 `habría`，都不变复数。"
+      ],
+      "examples": [
+        {
+          "es": "Hay mucha gente en la plaza.",
+          "zh": "广场上有很多人。"
+        },
+        {
+          "es": "¿Hay un banco cerca de aquí? — Sí, hay uno en la esquina.",
+          "zh": "附近有银行吗？——有，拐角有一家。"
+        }
+      ],
+      "pitfalls": [
+        "`haber` 表「有」永远用单数形式，别写成 ~~han muchos libros~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "介词 A, CON, DE, PARA 和 POR 的用法",
+      "titleEs": "Uso de las preposiciones A, CON, DE, PARA y POR",
+      "kind": "grammar",
+      "bodyMd": [
+        "`a` 表方向或对象：`Voy a Madrid`；`de` 表所属或来源：`El libro de Ana`、`Soy de China`。",
+        "`con` 表伴随，第一、二人称用 `conmigo / contigo`：`Vengo contigo.`",
+        "`para` 表目的、给谁；`por` 表原因、交换或经过：`Gracias por tu ayuda.`"
+      ],
+      "examples": [
+        {
+          "es": "Este libro es para Marta. Gracias por la ayuda.",
+          "zh": "这本书是给玛尔塔的。谢谢你的帮助。"
+        },
+        {
+          "es": "Voy al cine con mis amigos.",
+          "zh": "我和朋友们去电影院。"
+        }
+      ],
+      "pitfalls": [
+        "`para` 讲「为了/给谁」，`por` 讲「因为/以…换」；别写成 ~~gracias para tu ayuda~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_g_5",
+      "sec": "gramatica",
+      "itemIndex": 5,
+      "title": "基数词 11–20",
+      "titleEs": "Números cardinales del 11 al 20",
+      "kind": "grammar",
+      "bodyMd": [
+        "11–15 是固定形式：`once, doce, trece, catorce, quince`。",
+        "16–19 常写合成词：`dieciséis, diecisiete, dieciocho, diecinueve`。",
+        "20 是 `veinte`；`dieciséis` 的重音落在 `séis` 上。"
+      ],
+      "examples": [
+        {
+          "es": "Tengo dieciocho años.",
+          "zh": "我十八岁。"
+        },
+        {
+          "es": "La reunión es a las quince horas.",
+          "zh": "会议在十五点开。"
+        }
+      ],
+      "pitfalls": [
+        "`once` 到 `quince` 不可拆写成 ~~diez y uno~~ 这类数数表达（11–15 有专门词形）。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_g_6",
+      "sec": "gramatica",
+      "itemIndex": 6,
+      "title": "不规则动词 CERRAR, EMPEZAR, PEDIR, PODER, QUERER, RECOMENDAR 和 SENTARSE 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo de CERRAR, EMPEZAR, PEDIR, PODER, QUERER, RECOMENDAR y SENTARSE",
+      "kind": "grammar",
+      "bodyMd": [
+        "`cerrar / empezar / recomendar / poder / querer` 是 e→ie 花摇：`cierro, empiezo, recomiendo, puedo, quiero`。",
+        "`pedir / sentarse` 是 e→i：`pido, sientes`。",
+        "花摇只出现在**重读音节**，`nosotros/vosotros` 保持原元音：`cerramos, pedimos`。"
+      ],
+      "examples": [
+        {
+          "es": "Quiero un café, por favor.",
+          "zh": "我想要一杯咖啡，谢谢。"
+        },
+        {
+          "es": "Nos sentamos cerca de la ventana.",
+          "zh": "我们坐在窗户附近。"
+        }
+      ],
+      "pitfalls": [
+        "`cerramos / pedimos` 无花摇，别写成 ~~cierramos~~、~~pidimos~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u05_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "餐饮礼仪和习惯",
+      "titleEs": "Normas y costumbres en la mesa",
+      "kind": "culture",
+      "bodyMd": [
+        "西班牙用餐时间偏晚：午餐约 14:00，晚餐常在 21:00 以后。",
+        "餐桌常用祝语 `¡Buen provecho!`，回应 `¡Igualmente!`。",
+        "拉美不少国家也说 `Que te aproveche`；阿根廷、墨西哥的晚餐时间又比西班牙略早。"
+      ],
+      "examples": [
+        {
+          "es": "¡Buen provecho! — ¡Igualmente!",
+          "zh": "祝好胃口！——你也一样！"
+        },
+        {
+          "es": "La cena en Madrid suele ser a las nueve y media.",
+          "zh": "马德里的晚餐一般九点半吃。"
+        }
+      ],
+      "pitfalls": [
+        "西语国家用餐时间差异大，别用单一时间表套所有地区。"
+      ],
+      "source": "ai-original"
+    }
+  ]
+}

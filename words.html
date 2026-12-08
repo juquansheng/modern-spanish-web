@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>现代西班牙语 1 · 单词查询</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lex.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn sidebar-toggle" id="sidebarToggle" title="筛选">☰</button>
+
+  <div class="brand">
+    <div class="brand-mark">Ñ</div>
+    <div class="brand-text">
+      <strong>单词查询</strong>
+      <span>ESPAÑOL MODERNO · LÉXICO</span>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <span class="search-ico">⌕</span>
+    <input id="search" type="search" placeholder="查西语单词或中文释义…  ( / )" autocomplete="off" spellcheck="false">
+    <div id="searchResults" class="search-results" hidden></div>
+  </div>
+
+  <div class="top-actions">
+    <a class="btn ghost nav-link" href="index.html" title="图文阅读">图文版</a>
+    <a class="btn ghost nav-link" href="text.html" title="OCR 文字版">文字版</a>
+    <a class="btn ghost nav-link" href="words.html" title="单词查询">单词</a>
+    <a class="btn ghost nav-link" href="points.html" title="知识点讲解">知识点</a>
+    <button class="icon-btn" id="themeBtn" title="切换主题">◐</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="lex-side">
+      <button class="btn lx-add-word" id="addWordBtn" type="button">＋ 添加单词</button>
+      <div class="lex-side-title">字母 · ÍNDICE</div>
+      <div class="alpha-grid" id="alphaGrid"></div>
+
+      <div class="lex-side-title">筛选 · FILTROS</div>
+      <div class="lex-field">
+        <label>词性</label>
+        <select id="fPos"><option value="">全部</option></select>
+      </div>
+      <div class="lex-field">
+        <label>课次</label>
+        <select id="fUnit"><option value="">全部</option></select>
+      </div>
+      <div class="lex-field">
+        <label>来源</label>
+        <select id="fSrc">
+          <option value="">全部</option>
+          <option value="glosario">词汇表（有释义）</option>
+          <option value="index-only">仅索引（词形/补充词）</option>
+          <option value="custom">我添加的单词</option>
+        </select>
+      </div>
+      <label class="lex-check">
+        <input type="checkbox" id="fNogloss">
+        <span>显示仅索引词条</span>
+      </label>
+
+      <div class="lex-stat" id="lexStat"></div>
+    </div>
+    <div class="side-foot">释义取自书后总词汇表 · 出现页由全书 OCR 反查</div>
+  </aside>
+
+  <main class="main" id="main">
+    <div id="view" class="lex-main"></div>
+  </main>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/words.js"></script>
+<script src="js/words_defs.js"></script>
+<script src="js/word_index.js"></script>
+<script src="js/points_data.js"></script>
+<script src="js/lex_core.js"></script>
+<script src="js/lex_edit.js"></script>
+<script src="js/words_app.js"></script>
+</body>
+</html>

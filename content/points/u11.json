@@ -1,0 +1,245 @@
+{
+  "unit": 11,
+  "items": [
+    {
+      "id": "p_u11_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "征询意见",
+      "titleEs": "Pedir opinión",
+      "kind": "comm",
+      "bodyMd": [
+        "征询意见常用：`¿Qué opinas?`（你怎么看？）、`¿Qué te parece?`（你觉得怎么样？）。",
+        "正式场合可用 `¿Cuál es su opinión?`（您有何高见？）或 `¿Está de acuerdo?`（您同意吗？）。",
+        "回应套话：`Estoy de acuerdo`（我同意）、`No estoy muy seguro`（我不太确定）、`Depende`（看情况）。",
+        "想听具体建议就问 `¿Qué me aconsejas?`（你建议我怎么做？）。"
+      ],
+      "examples": [
+        { "es": "¿Qué te parece este plan?", "zh": "你觉得这个计划怎么样？" },
+        { "es": "¿Estás de acuerdo conmigo?", "zh": "你同意我的看法吗？" }
+      ],
+      "pitfalls": ["别生硬地说 ~~Dime tu opinión~~，用疑问句式 `¿Qué opinas?` 才自然。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "发表评论",
+      "titleEs": "Hacer comentarios",
+      "kind": "comm",
+      "bodyMd": [
+        "开口前常加缓冲词：`Bueno...`、`Pues...`、`La verdad es que...`（说实话……）。",
+        "表示赞同：`Tienes razón`（你说得对）、`Exacto`（没错）、`Totalmente de acuerdo`（完全同意）。",
+        "委婉反对：`No estoy del todo de acuerdo`（我不完全同意）、`Yo diría que...`（我会说……）。",
+        "插话评论用 `Por cierto`（对了）、`A propósito de eso`（说到这个）。"
+      ],
+      "examples": [
+        { "es": "Creo que tienes razón, es una buena idea.", "zh": "我觉得你说得对，这主意不错。" },
+        { "es": "La verdad es que la película no es tan buena.", "zh": "说实话这电影没那么好。" }
+      ],
+      "pitfalls": ["`opinión` 是阴性名词，固定说 `en mi opinión`，不说 ~~en la mi opinión~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_v_0",
+      "sec": "vocabulario",
+      "itemIndex": 0,
+      "title": "dejar",
+      "titleEs": "Dejar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`dejar` 一词多义：“放下、留下”（`Deja las llaves aquí` 钥匙放这儿）、“停止”（`Dejó de llover` 雨停了）、“允许”（`Déjame entrar` 让我进去）。",
+        "`dejar + inf.` = 让某人做某事：`Me dejó conducir`（他让我开车）。",
+        "`dejar de + inf.` = 不再做某事：`Dejé de fumar`（我戒烟了）。",
+        "口语万能句 `Déjame en paz`（让我清静会儿）、`Vamos, déjalo`（算了，别管了）。"
+      ],
+      "examples": [
+        { "es": "Deja de molestar a tu hermana.", "zh": "别再打扰你妹妹了。" },
+        { "es": "¿Me dejas tu número de teléfono?", "zh": "能把你的电话号码留给我吗？" }
+      ],
+      "pitfalls": ["`dejar de + inf.` 是“停止”，`dejar + inf.` 是“让做”，多一个 de 意思大不同。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_v_1",
+      "sec": "vocabulario",
+      "itemIndex": 1,
+      "title": "hablar",
+      "titleEs": "Hablar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`hablar` = 说、讲：`hablar español`（说西语）、`hablar por teléfono`（打电话）、`hablar con alguien`（跟某人说话）。",
+        "固定搭配：`hablar de`（谈论……）、`hablar en broma`（开玩笑说）、`hablar en serio`（认真说）。",
+        "与 `decir` 的分工：`hablar` 强调“说”这个动作或语言能力，`decir` 强调“说的内容”。",
+        "常用句：`Habla tres idiomas`（他会三种语言）、`No quiero hablar de eso`（我不想谈这个）。"
+      ],
+      "examples": [
+        { "es": "Habla español, inglés y un poco de francés.", "zh": "他会西班牙语、英语和一点法语。" },
+        { "es": "Hablamos de política toda la noche.", "zh": "我们聊了一晚上政治。" }
+      ],
+      "pitfalls": ["说“会说某语言”直接 `hablar español`，加 en 的 `hablar en español` 意思是“用西语说”。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_v_2",
+      "sec": "vocabulario",
+      "itemIndex": 2,
+      "title": "pensar",
+      "titleEs": "Pensar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`pensar` 两义：“思考”（`Pienso, luego existo` 我思故我在）和“打算”（`Pienso viajar en julio` 我打算七月旅行）。",
+        "音变 **e→ie**：`pienso`、`piensas`、`piensa`、`pensamos`、`pensáis`、`piensan`。",
+        "搭配分工：`pensar en`（想着某人某事）、`pensar de`（对……的看法）、`pensar + inf.`（打算做）。",
+        "提问看法：`¿Qué piensas de este tema?`（你怎么看这个问题？）。"
+      ],
+      "examples": [
+        { "es": "¿En qué piensas? Estás muy callado.", "zh": "你在想什么？这么安静。" },
+        { "es": "Pienso comprar un coche el año que viene.", "zh": "我打算明年买辆车。" }
+      ],
+      "pitfalls": ["`pensar + inf.` 表打算，`pensar que + 陈述式` 表看法，别混用结构。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_v_3",
+      "sec": "vocabulario",
+      "itemIndex": 3,
+      "title": "poner",
+      "titleEs": "Poner",
+      "kind": "vocab",
+      "bodyMd": [
+        "`poner` 基本义“放置”：`Pon el libro en la mesa`（把书放在桌上）。",
+        "自复 `ponerse` = 穿上（`Ponte el abrigo` 穿上外套）、变得（`Se puso contento` 他高兴起来）。",
+        "`ponerse a + inf.` = 开始做某事：`Se puso a llorar`（他哭了起来）。",
+        "餐桌用语：`Pon la mesa`（摆桌子）；电器用语：`Pon la música`（放音乐）。"
+      ],
+      "examples": [
+        { "es": "Ponte los zapatos, vamos a salir.", "zh": "穿上鞋，我们要出门了。" },
+        { "es": "Cuando lo escuchó, se puso muy nervioso.", "zh": "听到这话他变得很紧张。" }
+      ],
+      "pitfalls": ["表“变得/穿上”必须带自复代词 se：`Se puso contento`，漏了 se 的 `Puso contento` 意思就变了。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_v_4",
+      "sec": "vocabulario",
+      "itemIndex": 4,
+      "title": "quedar(se)",
+      "titleEs": "Quedar(se)",
+      "kind": "vocab",
+      "bodyMd": [
+        "`quedar`（不带 se）多义：“剩下”（`Queda poco tiempo` 时间不多了）、“约定”（`Quedamos a las ocho` 约了八点）、“位于”（`El museo queda cerca` 博物馆就在附近）。",
+        "`quedar(se)` = 留下、停留：`Me quedo en casa`（我待在家里）。",
+        "约会高频句：`¿Dónde quedamos?`（我们在哪儿碰头？）、`Quedamos en la plaza`（广场见）。",
+        "点餐也用得上：`Me quedo con este plato`（我就要这个菜）。"
+      ],
+      "examples": [
+        { "es": "¿Quedamos a las siete en la plaza?", "zh": "我们七点在广场见好吗？" },
+        { "es": "Hoy me quedo en casa a descansar.", "zh": "今天我待在家休息。" }
+      ],
+      "pitfalls": ["`quedar`（约定/剩下/位于）和 `quedar(se)`（停留）词义不同，自复与否不能互换。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "否定命令式 (I)",
+      "titleEs": "Imperativo negativo (I)",
+      "kind": "grammar",
+      "bodyMd": [
+        "否定命令式 = **no + 虚拟式现在时**，所有人称通用：`no hables`、`no hable`、`no hablemos`、`no habléis`、`no hablen`。",
+        "与肯定式的差异集中在 tú 形：肯定 `habla`，否定 `no hables`，词尾正好对调。",
+        "代词放在 **no 之后、动词之前**：`No te vayas`（别走）、`No lo toques`（别碰它）。",
+        "否定命令式没有不规则短形：`no digas`、`no hagas`、`no vayas` 全靠虚拟式。"
+      ],
+      "examples": [
+        { "es": "No abras la ventana, hace frío.", "zh": "别开窗，很冷。" },
+        { "es": "No se preocupen, todo va bien.", "zh": "各位别担心，一切顺利。" }
+      ],
+      "pitfalls": ["肯定式的短形（di、haz、ve…）只用于肯定；否定一律回虚拟式：`no digas`，不是 ~~no di~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "关系代词 QUE 与定语从句",
+      "titleEs": "El pronombre relativo que y las oraciones de relativo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`que` 引导定语从句修饰名词，可代人或物，作主语或宾语：`El libro que leí`（我读的那本书）。",
+        "从句紧跟被修饰的名词，限定性从句中间不加逗号。",
+        "修饰人且作介词宾语时用 `con quien`、`de quien` 等结构：`La chica con quien hablé`（跟我说话的那个女孩）。",
+        "先行词前有最高级、`único`、`todo` 等词时也用 que 从句：`Es la mejor idea que he oído`（这是我听过最好的主意）。"
+      ],
+      "examples": [
+        { "es": "La casa que compramos es muy grande.", "zh": "我们买的房子很大。" },
+        { "es": "El profesor que nos enseña español es de Chile.", "zh": "教我们西语的老师是智利人。" }
+      ],
+      "pitfalls": ["从句动词要与先行词性数一致：`las cosas que me gustan`，写成 ~~que me gusta~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "副动词与动词短语 ESTAR + GERUNDIO",
+      "titleEs": "El gerundio y la perífrasis estar + gerundio",
+      "kind": "grammar",
+      "bodyMd": [
+        "副动词规则形：`-ar → -ando`（hablando）、`-er/-ir → -iendo`（comiendo、viviendo）。",
+        "`estar + gerundio` 构成进行体，表示**此刻正在进行**：`Estoy comiendo`（我正在吃饭）。",
+        "不规则副动词：`ir → yendo`、`leer → leyendo`、`oír → oyendo`、`poder → pudiendo`、`decir → diciendo`。",
+        "过去进行体：`Estaban cenando cuando llegué`（我到的时候他们正在吃晚饭）。"
+      ],
+      "examples": [
+        { "es": "Ahora mismo estoy estudiando para el examen.", "zh": "我这会儿正在复习备考。" },
+        { "es": "¿Qué estás haciendo?", "zh": "你在干嘛？" }
+      ],
+      "pitfalls": ["副动词不随人称或性数变化：写成 ~~estoy hablanda~~、~~estamos comiendos~~ 都是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "不规则动词 JUGAR 的陈述式现在时变位",
+      "titleEs": "Conjugación de jugar en presente de indicativo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`jugar`（玩、进行体育活动）是唯一 **u→ue** 的音变动词。",
+        "变位：`juego`、`juegas`、`juega`、`jugamos`、`jugáis`、`juegan`。",
+        "接球类运动用 `jugar a + 冠词`：`jugar al fútbol`（踢足球）、`jugar a las cartas`（打牌）。",
+        "泛指玩耍：`Los niños juegan en el parque`（孩子们在公园玩）。"
+      ],
+      "examples": [
+        { "es": "Los fines de semana juego al baloncesto.", "zh": "周末我打篮球。" },
+        { "es": "Mi hermana juega muy bien al ajedrez.", "zh": "我姐姐国际象棋下得很好。" }
+      ],
+      "pitfalls": ["`jugar` 后必须带介词 a：`jugar al fútbol`，写成 ~~jugar fútbol~~ 是英语直译。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u11_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "世界上有几个美洲",
+      "titleEs": "¿Cuántas Américas hay en el mundo?",
+      "kind": "culture",
+      "bodyMd": [
+        "地理上，**北美洲**（Norteamérica）与**南美洲**（Sudamérica）以巴拿马地峡为界，合称 `América`。",
+        "政治文化概念 **América Latina**（拉丁美洲）指美国以南的美洲地区，范围与地理划分不完全一致。",
+        "西语里说 `América` 是一整块大陆；英语的 “the Americas” 强调多块大陆。",
+        "中间还有 **Centroamérica**（中美洲）和 **el Caribe**（加勒比地区）两大板块。"
+      ],
+      "examples": [
+        { "es": "México está en Norteamérica, pero es parte de América Latina.", "zh": "墨西哥在北美洲，但属于拉丁美洲。" },
+        { "es": "En español decimos América, no las Américas.", "zh": "西语说 América，不说 las Américas。" }
+      ],
+      "pitfalls": ["`americano` 泛指美洲人（含北美），指美国人才用 `estadounidense`，别混用。"],
+      "source": "ai-original"
+    }
+  ]
+}

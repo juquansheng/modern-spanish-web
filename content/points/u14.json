@@ -1,0 +1,323 @@
+{
+  "unit": 14,
+  "items": [
+    {
+      "id": "p_u14_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "如何表示愿望和情感",
+      "titleEs": "Cómo expresar deseos y sentimientos",
+      "kind": "comm",
+      "bodyMd": [
+        "表达愿望常用 `ojalá`、`esperar que`、`desear que`；表达情感用 `alegrarse de que`、`sentir que`、`temer que`。",
+        "这些表达后面从句几乎都要接**虚拟式**。",
+        "- 愿望：¡Ojalá llueva mañana!",
+        "- 喜悦：Me alegro de que estés aquí.",
+        "- 遗憾：Siento mucho que no puedas venir."
+      ],
+      "examples": [
+        {
+          "es": "¡Ojalá tengas un buen viaje!",
+          "zh": "祝你一路平安！"
+        },
+        {
+          "es": "Me alegra que hayas aprobado el examen.",
+          "zh": "很高兴你考试通过了。"
+        }
+      ],
+      "pitfalls": [
+        "*alegrarse* / *alegrar* 后面用 `de que` + 虚拟式，别用陈述式：~~Me alegro que vienes~~ → Me alegro de que vengas."
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_v_0",
+      "sec": "vocabulario",
+      "itemIndex": 0,
+      "title": "conocer",
+      "titleEs": "conocer",
+      "kind": "vocab",
+      "bodyMd": [
+        "`conocer` = 认识、熟悉（人或地方）。Conozco muy bien Madrid.（我很熟马德里。）",
+        "认识某人用 `conocer a` + 人：Conocí a Ana en la universidad.",
+        "「认识」过去式常带 a：Lo conocí hace tres años.（我三年前认识他。）",
+        "变位不规则在 yo：conozco，其余规则。"
+      ],
+      "examples": [
+        {
+          "es": "Conozco a tu hermana.",
+          "zh": "我认识你妹妹。"
+        },
+        {
+          "es": "¿Conoces este barrio?",
+          "zh": "你熟悉这个街区吗？"
+        }
+      ],
+      "pitfalls": [
+        "认识人/熟悉地点用 *conocer*，知道答案/会技能用 *saber*：~~Sabe a mi jefe~~ → Conoce a mi jefe."
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_v_1",
+      "sec": "vocabulario",
+      "itemIndex": 1,
+      "title": "contar",
+      "titleEs": "contar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`contar` 两个核心义：**数数** 和 **讲述**。",
+        "- 数：Cuenta hasta diez.（数到十。）",
+        "- 讲：Cuéntame qué pasó.（告诉我出了什么事。）",
+        "o→ue 变位：cuento, cuentas, cuenta, contamos, contáis, cuentan。",
+        "搭配：contar con = 依靠/拥有：Cuento con tu ayuda."
+      ],
+      "examples": [
+        {
+          "es": "Cuéntame tu historia.",
+          "zh": "给我讲讲你的故事。"
+        },
+        {
+          "es": "El equipo cuenta con diez jugadores.",
+          "zh": "队伍有十名队员。"
+        }
+      ],
+      "pitfalls": [
+        "「告诉你一件事」是 *contar algo*，别用 *decir* 原形乱接名词：~~Dime la historia~~ 也对，但 *cuéntame la historia* 更自然。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_v_2",
+      "sec": "vocabulario",
+      "itemIndex": 2,
+      "title": "ir(se)",
+      "titleEs": "ir / irse",
+      "kind": "vocab",
+      "bodyMd": [
+        "`ir` = 去（某处）：Voy al trabajo en metro.（我坐地铁上班。）",
+        "`irse` = 离开、走人：Ya me voy. ¡Hasta luego!（我走了，回见！）",
+        "ir 变位不规则：voy, vas, va, vamos, vais, van。",
+        "口语高频：¡Venga, me voy!；¿A dónde vas?；Vamos allá."
+      ],
+      "examples": [
+        {
+          "es": "Mañana voy a Barcelona.",
+          "zh": "我明天去巴塞罗那。"
+        },
+        {
+          "es": "No te vayas todavía.",
+          "zh": "你先别走。"
+        }
+      ],
+      "pitfalls": [
+        "*irse* 强调「离开现场」，*ir* 只说「去某处」：~~Voy aquí~~ 不通，要说 *Me voy de aquí* 或 *Voy allí*."
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_v_3",
+      "sec": "vocabulario",
+      "itemIndex": 3,
+      "title": "pasar",
+      "titleEs": "pasar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`pasar` 多义：经过、度过、发生、递。",
+        "- 发生：¿Qué te pasa?（你怎么了？）",
+        "- 度过：Pasamos el verano en la playa.（我们在海边过的夏天。）",
+        "- 递：Pásame la sal.（把盐递给我。）",
+        "自复：pasarse = 有点过分、过头。"
+      ],
+      "examples": [
+        {
+          "es": "¿Qué pasa, estás bien?",
+          "zh": "怎么了，你没事吧？"
+        },
+        {
+          "es": "Pásame tu número de teléfono.",
+          "zh": "把你的电话号码给我。"
+        }
+      ],
+      "pitfalls": [
+        "问「出什么事了」是 *¿Qué pasa?*，别写 ~~Qué pasó~~ 那是「刚才出什么了」，时态不同。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_v_4",
+      "sec": "vocabulario",
+      "itemIndex": 4,
+      "title": "terminar",
+      "titleEs": "terminar",
+      "kind": "vocab",
+      "bodyMd": [
+        "`terminar` = 结束、做完。Terminé el proyecto ayer.（我昨天做完了项目。）",
+        "搭 `de` + 原形 = 刚刚做完某事：Acabo de terminar.（我刚结束。）",
+        "搭 `por` + 原形 = 最终还是……：Terminó por ceder.（他最后还是让步了。）",
+        "近义：acabar de / concluir / finalizar。"
+      ],
+      "examples": [
+        {
+          "es": "Voy a terminar la cena pronto.",
+          "zh": "我马上把晚饭弄完。"
+        },
+        {
+          "es": "Termina la frase, por favor.",
+          "zh": "请把句子说完。"
+        }
+      ],
+      "pitfalls": [
+        "*terminar de + 原形* 才是「做完某事」：~~Terminé comer~~ → Terminé de comer."
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "虚拟式现在时的用法 (I)",
+      "titleEs": "Usos del presente de subjuntivo (I)",
+      "kind": "grammar",
+      "bodyMd": [
+        "虚拟式用在**主观内容**里：愿望、情感、怀疑、评价、命令。",
+        "## 触发点",
+        "- 愿望：querer, esperar, desear que…；情感：alegrarse, sentir, temer que…",
+        "- 怀疑/否定：dudar, no creer que…；评价：es bueno / importante / necesario que…",
+        "从句主语变化是触发虚拟的常见信号：Quiero que **tú** vengas."
+      ],
+      "examples": [
+        {
+          "es": "Quiero que vengas conmigo.",
+          "zh": "我想让你跟我一起来。"
+        },
+        {
+          "es": "Dudo que sea verdad.",
+          "zh": "我怀疑这是真的。"
+        }
+      ],
+      "pitfalls": [
+        "主句是 `creo que` 这类肯定事实判断时用陈述式：~~Creo que sea verdad~~ → Creo que es verdad。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "夺格人称代词",
+      "titleEs": "Pronombres tónicos (caso tónico / preposicional)",
+      "kind": "grammar",
+      "bodyMd": [
+        "介词后面用**重读/夺格人称代词**：mí, ti, él, ella, usted, nosotros/as, vosotros/as, ellos, ellas, ustedes。",
+        "## 例外",
+        "`con` 后面有专形：conmigo, contigo, consigo（无人称/反身义）。",
+        "结构：para mí、sin ti、de él、con ella。",
+        "注意 `ti` 前不加 *a*：para ti（不是 ~~para a ti~~）。"
+      ],
+      "examples": [
+        {
+          "es": "La invitacion es para mi, no para ti.",
+          "zh": "邀请是给我的，不是给你的。"
+        },
+        {
+          "es": "Fui al cine con ella.",
+          "zh": "我和她去看电影了。"
+        }
+      ],
+      "pitfalls": [
+        "不要写 ~~con mi~~ / ~~con ti~~：介词后必须用 *conmigo / contigo*。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "介词 A, CON, DE, DESDE, EN, HACIA, PARA, POR, SIN 和 SOBRE 的用法",
+      "titleEs": "Uso de las preposiciones a, con, de, desde, en, hacia, para, por, sin y sobre",
+      "kind": "grammar",
+      "bodyMd": [
+        "## 核心分工",
+        "- `a` 方向/人：Voy a Madrid；`de` 从属来源：el libro de María；`en` 处所/方式：en la mesa",
+        "- `con` 一起/工具：con mi hermana；`sin` 没有：sin ti；`hacia` 朝向：hacia el centro",
+        "- `desde` 从…起：desde ayer；`sobre` 关于/在上：sobre el proyecto",
+        "## 易混对",
+        "`por` 偏原因/经过/交换，`para` 偏目的/方向：por la mañana / para ti。"
+      ],
+      "examples": [
+        {
+          "es": "Voy hacia el centro desde mi casa.",
+          "zh": "我从家往市中心走。"
+        },
+        {
+          "es": "La carta es para el profesor, sin falta.",
+          "zh": "这封信是给老师的，绝不会错。"
+        }
+      ],
+      "pitfalls": [
+        "*por* 偏原因经过，*para* 偏目的方向：~~Trabajo por ti~~（为你干活）和 *trabajo para ti*（为你工作）含义不同，别混。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "动词 DIVERTIRSE 和 GRADUARSE 的陈述式现在时和虚拟式现在时变位",
+      "titleEs": "Conjugación de DIVERTIRSE y GRADUARSE: presente de indicativo y subjuntivo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`divertirse`（玩得开心）：**e→ie** 在重读音节，代词位置在变位动词前。",
+        "陈述：me divierto, te diviertes, se divierte, nos divertimos, os divertís, se divierten。",
+        "虚拟：me divierta, te diviertas, se divierta, nos divirtamos, os divirtáis, se diviertan。",
+        "`graduarse`：**u→ú** 加重音，毕业。",
+        "陈述：me gradúo, te gradúas, se gradúa, nos graduamos, os graduáis, se gradúan。",
+        "虚拟：me gradúe, te gradúes, se gradúe, nos graduemos, os graduéis, se gradúen。"
+      ],
+      "examples": [
+        {
+          "es": "Me divierto mucho contigo.",
+          "zh": "和你在一起我很开心。"
+        },
+        {
+          "es": "Se gradúa en junio.",
+          "zh": "他六月毕业。"
+        }
+      ],
+      "pitfalls": [
+        "nosotros/vosotros 不变音：*nos divertimos* / *os divertís*，不是 ~~nos divirtamos~~（那是虚拟式）或 ~~nos divertímos~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u14_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语国家的节日",
+      "titleEs": "Fiestas de los países hispanohablantes",
+      "kind": "culture",
+      "bodyMd": [
+        "## 西班牙",
+        "Día de Reyes（1月6日）、Semana Santa（圣周）、Las Fallas（瓦伦西亚）、San Fermín（奔牛节）。",
+        "## 拉美",
+        "Día de Muertos（墨西哥亡灵节）、Inti Raymi（秘鲁太阳祭）、Carnaval（里约、玻利维亚）、Fiestas Patrias（智利九月）。",
+        "节日关键词：fiesta, celebrar, desfile, traje típico, feria。"
+      ],
+      "examples": [
+        {
+          "es": "El Día de Reyes se celebra el seis de enero.",
+          "zh": "三王节在 1 月 6 日庆祝。"
+        },
+        {
+          "es": "En México, el Día de Muertos es muy colorido.",
+          "zh": "在墨西哥，亡灵节非常五彩缤纷。"
+        }
+      ],
+      "pitfalls": [
+        "Día de Muertos 是**复数** *muertos*（亡灵们），不要写 ~~Día de Muerto~~；也别跟万圣节 Halloween 混为一谈。"
+      ],
+      "source": "ai-original"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "unit": 7,
+  "items": [
+    {
+      "id": "p_u07_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "接待来访",
+      "titleEs": "Recibir visitas",
+      "kind": "comm",
+      "bodyMd": [
+        "开门迎客：`¡Pasa, por favor!` / `¡Bienvenido/a!`，接着问候 `¿Cómo estás?`",
+        "招待：`¿Quieres café o té?` / `Siéntate donde quieras.`",
+        "告别：`Gracias por venir.` / `Vuelve cuando quieras.`"
+      ],
+      "examples": [
+        {
+          "es": "¡Pasa, pasa! ¿Quieres un café? — Sí, gracias.",
+          "zh": "快请进！要喝咖啡吗？——好的，谢谢。"
+        }
+      ],
+      "pitfalls": [
+        "朋友间 `¡Pasa!` 很自然；正式场合用 `Adelante, por favor.` 更稳妥。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "寒暄",
+      "titleEs": "Hacer plática / conversación informal",
+      "kind": "comm",
+      "bodyMd": [
+        "打开话题：`¿Qué tal el trabajo?` / `¿Cómo va todo?`",
+        "聊周末、近况：`¿Qué hiciste el fin de semana?`",
+        "表示在听：`¡Qué bien!` / `¡No me digas!`（真的吗）/ `¡Vaya!`"
+      ],
+      "examples": [
+        {
+          "es": "¿Qué tal tu viaje? — Muy bien, gracias. ¿Y tú?",
+          "zh": "旅行怎么样？——很好，谢谢。你呢？"
+        }
+      ],
+      "pitfalls": [
+        "`¡No me digas!` 不是命令「别告诉我」，而是「不会吧」的感叹。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "位于词首或介于两个元音之间的相邻辅音的发音 (V)",
+      "titleEs": "Pronunciación de consonantes adyacentes al inicio de palabra o entre vocales (V)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "词首 `s` + 辅音很常见：`silla`, `sopa`, `sueño`，`s` 要读清楚。",
+        "元音间的 `-tl-` 两个辅音都读出：`atlántico` 不吞掉 `t`。",
+        "元音间的 `-np-`、`-mn-` 各归各的音节：`en parte`, `columna`。"
+      ],
+      "examples": [
+        {
+          "es": "El océano Atlántico es muy grande.",
+          "zh": "大西洋非常辽阔。"
+        },
+        {
+          "es": "La sopa está caliente.",
+          "zh": "汤很烫。"
+        }
+      ],
+      "pitfalls": [
+        "英语母语者常把 `sp/st` 读成送气音；西语词首塞音不送气。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "单词的重音 (II)",
+      "titleEs": "Acentuación de palabras (II)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "以元音、`n`、`s` 结尾的词，重音默认落在**倒数第二音节**：`casa`, `hablan`, `mesas`。",
+        "以其他辅音结尾的词，重音在**最后音节**：`reloj`, `papel`。",
+        "不符合规则的要写重音符号：`árbol`, `difícil`, `lección`。"
+      ],
+      "examples": [
+        {
+          "es": "La mesa está junto a la ventana.",
+          "zh": "桌子在窗户旁边。"
+        },
+        {
+          "es": "Mi reloj marca las once.",
+          "zh": "我的表显示十一点。"
+        }
+      ],
+      "pitfalls": [
+        "有符号的以符号为准：`médico`（医生）不能写成 ~~medico~~（那是「我医治」）。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "第三变位规则动词陈述式现在时的变位",
+      "titleEs": "Presente de indicativo de los verbos regulares de la tercera conjugación",
+      "kind": "grammar",
+      "bodyMd": [
+        "第三变位以 `-ir` 结尾，词尾：`-o, -es, -e, -imos, -ís, -en`。",
+        "例：`vivir` → `vivo, vives, vive, vivimos, vivís, viven`。",
+        "与 `-er` 的差别只在 `nosotros/vosotros`：`vivimos/vivís` 对 `comemos/coméis`。"
+      ],
+      "examples": [
+        {
+          "es": "Yo vivo en un piso pequeño.",
+          "zh": "我住在一间小公寓里。"
+        },
+        {
+          "es": "Ellas escriben cartas todos los meses.",
+          "zh": "她们每个月写信。"
+        }
+      ],
+      "pitfalls": [
+        "`vosotros` 的词尾是 `-ís`：`vivís`，不是 ~~vives~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "不规则动词 ADQUIRIR, DEVOLVER, OFRECER, PENSAR, PERDER, PODER, SOLER 和 TRAER 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo de ADQUIRIR, DEVOLVER, OFRECER, PENSAR, PERDER, PODER, SOLER y TRAER",
+      "kind": "grammar",
+      "bodyMd": [
+        "`pensar / perder / poder / devolver / soler` 都是 e→ie 或 o→ue：`pienso, pierdo, puedo, devuelvo, suelo`。",
+        "`adquirir` 既花摇又换字：`adquiero, adquieres, adquiere...`，但 `nosotros` 保持 `adquirimos`。",
+        "`ofrecer` 的 yo 是 `ofrezco`；`traer` 的 yo 是 `traigo`。"
+      ],
+      "examples": [
+        {
+          "es": "Pienso ir al mercado esta tarde.",
+          "zh": "我打算今天下午去市场。"
+        },
+        {
+          "es": "Siempre traigo mi propia comida.",
+          "zh": "我总是自带食物。"
+        }
+      ],
+      "pitfalls": [
+        "`adquirimos` 无花摇，别写成 ~~adquieremos~~（那是将来时）。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "间接宾语与与格人称代词",
+      "titleEs": "Complemento indirecto y pronombres de dativo",
+      "kind": "grammar",
+      "bodyMd": [
+        "间接宾语回答「给谁/对谁」，常用 `a + 人` 标记：`Doy el libro a Ana.`",
+        "与格代词：`me, te, le, nos, os, les`，放在**变位动词前**。",
+        "为避免歧义，可叠加强调结构：`A ella le gusta el té.`"
+      ],
+      "examples": [
+        {
+          "es": "¿Le das las llaves a Juan? — Sí, se las doy.",
+          "zh": "你把钥匙给胡安吗？——给，我给他。"
+        },
+        {
+          "es": "A mí me gusta la música clásica.",
+          "zh": "我喜欢古典音乐。"
+        }
+      ],
+      "pitfalls": [
+        "`a ella` 只是强调，动词前仍要放 `le`：不能写 ~~A ella gusta el té~~。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "连接词 PORQUE 及原因从句",
+      "titleEs": "La conjunción PORQUE y las oraciones causales",
+      "kind": "grammar",
+      "bodyMd": [
+        "`porque` 引导原因从句，回答 `¿Por qué?`：`No salgo porque llueve.`",
+        "原因从句可在主句后，也可提到句首：`Porque estoy cansado, me quedo en casa.`",
+        "与疑问形式 `por qué` 写法不同：一个连写，一个分写。"
+      ],
+      "examples": [
+        {
+          "es": "No puedo ir porque tengo mucho trabajo.",
+          "zh": "我不能去，因为工作太多。"
+        },
+        {
+          "es": "Estudio español porque me gusta viajar.",
+          "zh": "我学西班牙语，因为我喜欢旅行。"
+        }
+      ],
+      "pitfalls": [
+        "陈述「因为」连写 `porque`；疑问「为什么」分写 `¿Por qué?`，别互换。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "疑问副词 POR QUÉ",
+      "titleEs": "El interrogante POR QUÉ",
+      "kind": "grammar",
+      "bodyMd": [
+        "`¿Por qué...?` 专门问原因，回答用 `porque...`。",
+        "也可嵌入句中：`No entiendo por qué no vienes.`（此处仍是分写）。",
+        "名词「原因」写作 `el porqué`，连写且带重音。"
+      ],
+      "examples": [
+        {
+          "es": "¿Por qué estudias español? — Porque quiero trabajar en Madrid.",
+          "zh": "你为什么学西语？——因为我想去马德里工作。"
+        }
+      ],
+      "pitfalls": [
+        "别写 ~~¿Porque...?~~ 来问原因；问「为什么」必须分写 `por qué`。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_g_5",
+      "sec": "gramatica",
+      "itemIndex": 5,
+      "title": "动词短语 VENIR A + INF.",
+      "titleEs": "Perífrasis VENIR A + INF.",
+      "kind": "grammar",
+      "bodyMd": [
+        "`venir a + inf.` 表「来做某事」，动作朝说话人方向：`Vengo a entregarte el paquete.`",
+        "与 `ir a + inf.` 相对：`venir` 来，`ir` 去。",
+        "后接原形动词，时态只变在 `venir` 上：`vengo / vino a...`"
+      ],
+      "examples": [
+        {
+          "es": "Vengo a devolverte el libro.",
+          "zh": "我是来还你书的。"
+        },
+        {
+          "es": "¿Vienes a cenar con nosotros? — Sí, vengo a las ocho.",
+          "zh": "你来和我们一起吃晚饭吗？——来，我八点到。"
+        }
+      ],
+      "pitfalls": [
+        "「来做」是 `venir a + inf.`；`venir de + inf.` 是「刚做完」，别混。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_g_6",
+      "sec": "gramatica",
+      "itemIndex": 6,
+      "title": "基数词 51–100",
+      "titleEs": "Números cardinales del 51 al 100",
+      "kind": "grammar",
+      "bodyMd": [
+        "十位：`cincuenta, sesenta, setenta, ochenta, noventa`。",
+        "合成用 `y`：`cincuenta y uno, sesenta y dos...`。",
+        "100 是 `cien`（整百），`ciento` 只用于后面还有数的情况：`ciento veinte`。"
+      ],
+      "examples": [
+        {
+          "es": "Mi abuelo tiene setenta y cinco años.",
+          "zh": "我爷爷七十五岁。"
+        },
+        {
+          "es": "El libro cuesta ochenta y tres euros.",
+          "zh": "这本书卖八十三欧元。"
+        }
+      ],
+      "pitfalls": [
+        "整百写 `cien`，别写 ~~ciento~~ 单独表示 100。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u07_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语国家及其国旗与首都",
+      "titleEs": "Países hispanohablantes, sus banderas y capitales",
+      "kind": "culture",
+      "bodyMd": [
+        "西班牙首都马德里；墨西哥首都是墨西哥城。",
+        "阿根廷首都布宜诺斯艾利斯；哥伦比亚首都波哥大；秘鲁首都利马。",
+        "国旗常有历史寓意：墨西哥国旗是绿白红三色加国徽。"
+      ],
+      "examples": [
+        {
+          "es": "La capital de España es Madrid.",
+          "zh": "西班牙的首都是马德里。"
+        },
+        {
+          "es": "Bogotá es la capital de Colombia.",
+          "zh": "波哥大是哥伦比亚的首都。"
+        }
+      ],
+      "pitfalls": [
+        "国名与首都别对调：`Perú` 的首都是利马，不是 ~~Cuzco~~。"
+      ],
+      "source": "ai-original"
+    }
+  ]
+}

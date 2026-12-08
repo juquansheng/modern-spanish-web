@@ -1,6 +1,4 @@
-# ══ 版权内容：原书扫描 PDF ════════════════════════════════════
-# 外研社版权材料；且 191 MB 超 GitHub 单文件 100 MB 硬上限。
-# 只留本地 / 网盘备份，不入仓库。
+# ══ 原书扫描 PDF（191 MB，超 GitHub 单文件 100 MB 上限，不入库）══
 *.pdf
 
 # ══ 生成的重复文件 ════════════════════════════════════════════
@@ -25,3 +23,11 @@ Desktop.ini
 # 想瘦身就把下面两行取消注释：
 # tools/_ocr_es.tsv
 # tools/_ocr_rapid.jsonl
+
+# ══ 构建产物（可由脚本重新生成）══════════════════════════════
+tools/_report_words.md
+tools/_report_points.md
+tools/_point_manifest.json
+# fetch_defs.py 的请求缓存（重跑可续传，不入库）
+tools/_defs_cache.json
+tools/_defs_cache.json.tmp

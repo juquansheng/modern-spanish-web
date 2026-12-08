@@ -1,0 +1,329 @@
+{
+  "unit": 2,
+  "items": [
+    {
+      "id": "p_u02_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "问候",
+      "titleEs": "Saludos (formas de contacto)",
+      "kind": "comm",
+      "bodyMd": [
+        "问候扩展：*¿Qué tal?*（怎么样）、*¿Cómo estás?*（你好吗）、*¿Cómo anda?*（南美常用）。",
+        "标准应答链：*Bien, gracias. ¿Y tú?*（很好，谢谢，你呢？）。",
+        "电话开场各地不同：西班牙 *¿Diga?*，墨西哥常 *¡Bueno!*。"
+      ],
+      "examples": [
+        { "es": "—¿Qué tal? —Muy bien, ¿y tú?", "zh": "“最近怎么样？”“很好，你呢？”" },
+        { "es": "Hola otra vez, ¿cómo andas?", "zh": "又见面了，近来可好？" }
+      ],
+      "pitfalls": ["问候多是客套，答一句 *bien* 即可，不必展开长篇。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "个人信息：国籍、职业",
+      "titleEs": "Datos personales: nacionalidad y profesión",
+      "kind": "comm",
+      "bodyMd": [
+        "问国籍：*¿De dónde eres?* / *¿Eres chino?*；答 *Soy de China* 或 *Soy chino/a*。",
+        "问职业：*¿A qué te dedicas?* / *¿En qué trabajas?*；答 *Soy ingeniero*。",
+        "国籍形容词随性别变：*chino / china*，*español / española*。"
+      ],
+      "examples": [
+        { "es": "Soy coreana y soy abogada.", "zh": "我是韩国人，是律师。" },
+        { "es": "¿De dónde es usted? Soy de Argentina.", "zh": "您是哪里人？我是阿根廷人。" }
+      ],
+      "pitfalls": ["国籍作表语不加冠词：*Soy chino*，不说 ~~soy un chino~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_c_2",
+      "sec": "comunicacion",
+      "itemIndex": 2,
+      "title": "评论",
+      "titleEs": "Comentarios",
+      "kind": "comm",
+      "bodyMd": [
+        "评论常用 *Es + 形容词*：*Es interesante.* / *Es muy bonito.*",
+        "发表看法：*Creo que…*（我认为）、*Pienso que…*、*Para mí…*（在我看来）。",
+        "赞同与反对：*Tienes razón.*（你说得对） / *No estoy de acuerdo.*（我不同意）。"
+      ],
+      "examples": [
+        { "es": "Creo que la idea es buena.", "zh": "我觉得这个主意不错。" },
+        { "es": "Es una película muy interesante.", "zh": "这是一部很有意思的电影。" }
+      ],
+      "pitfalls": ["*creo* 是 *creer* 第一人称现在时；~~creó~~ 是过去时，意思不同。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "清音和浊音",
+      "titleEs": "Consonantes sordas y sonoras",
+      "kind": "phonetics",
+      "bodyMd": [
+        "清音声带不振动：*p, t, k, f, s*；浊音声带振动：*b, d, g, m, n, l, r*。",
+        "成对对比：*p/b*（*pesa / besa*）、*t/d*（*tomo / domo*）、*k/g*（*casa / gasa*）。",
+        "摸喉咙练习：*s* 无振动，浊音有明显振动。"
+      ],
+      "examples": [
+        { "es": "pesa / besa", "zh": "重量 / 吻（清浊对立）" },
+        { "es": "tomo / domo", "zh": "我喝 / 圆顶（清浊对立）" }
+      ],
+      "pitfalls": ["词首 *b* 爆破比英语弱，不要读成 big 那种重爆破。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "塞音和擦音",
+      "titleEs": "Oclusivas y fricativas",
+      "kind": "phonetics",
+      "bodyMd": [
+        "塞音（爆破音）：*p, b, t, d, k, g*，气流先完全阻塞再释放。",
+        "擦音：*f, s, j* 等，气流从窄缝挤出。",
+        "*b/v* 在元音间常弱化为擦性：*cabo, uva*。"
+      ],
+      "examples": [
+        { "es": "foto, seda, gente", "zh": "f / s / j 均为擦音" },
+        { "es": "casa 的 k 是塞音，s 是擦音", "zh": "同一词里塞音与擦音并存" }
+      ],
+      "pitfalls": ["*s* 不要读成 sh；西语 *s* 是清晰的齿龈擦音。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_f_2",
+      "sec": "fonetica",
+      "itemIndex": 2,
+      "title": "音素",
+      "titleEs": "Fonemas",
+      "kind": "phonetics",
+      "bodyMd": [
+        "*音素*（*fonema*）是能区别意义的最小语音单位：/p/ 与 /b/ 区分 *pesa* 和 *besa*。",
+        "一个字母可能对应不同音素（*c* 在 *casa* / *cena*），一个音素也可能多种写法（*b/v*）。",
+        "学语音先抓最小对立对，再记字母与读音的对应规则。"
+      ],
+      "examples": [
+        { "es": "/p/ en pata, /b/ en bata", "zh": "/p/ 与 /b/ 是两个音素" },
+        { "es": "pero / perro", "zh": "单颤与多颤 r 是不同音素" }
+      ],
+      "pitfalls": ["音素不等于字母；*b* 与 *v* 字母不同，但常读同一音素。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_f_3",
+      "sec": "fonetica",
+      "itemIndex": 3,
+      "title": "辅音 c, q, ch, d, b, v, r",
+      "titleEs": "Consonantes c, q, ch, d, b, v, r",
+      "kind": "phonetics",
+      "bodyMd": [
+        "*c* 在 *a/o/u* 前读 /k/（*casa*），在 *e/i* 前读 /θ/ 或 /s/（*cena*）；*q* 只与 *u* 连用读 /k/（*queso*）。",
+        "*ch* 是破擦音 /tʃ/：*chico*，近中文“吃”但更轻。",
+        "*d* 词首或 *n/l* 后爆破（*dos*），元音间弱化（*nada*）。",
+        "*b/v* 同音；*r* 单颤 *pero*，*rr* 与词首 *r* 多颤 *rosa*。"
+      ],
+      "examples": [
+        { "es": "casa, cena, queso, chico", "zh": "c / q / ch 的发音分工" },
+        { "es": "nada, pero, rosa", "zh": "d 弱化 / r 单颤与多颤" }
+      ],
+      "pitfalls": ["*v* 不要读英语唇齿音；西语 *b/v* 都是双唇音。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_f_4",
+      "sec": "fonetica",
+      "itemIndex": 4,
+      "title": "二重元音 ia, ie, ue",
+      "titleEs": "Diptongos ia, ie, ue",
+      "kind": "phonetics",
+      "bodyMd": [
+        "二重元音 = 强元音 *a/e/o* + 弱元音 *i/u*，合成一个音节：*pie-dra*、*bue-no*、*cia-ga*。",
+        "弱元音在前同样成立：*ia, ie, ue*：*a-mi-go*、*tie-mpo*。",
+        "弱元音若带重音符号，就打破二重元音：*rí-o*、*ba-úl*。"
+      ],
+      "examples": [
+        { "es": "bueno, tiempo, familia", "zh": "ue / ie / ia 都是二重元音" },
+        { "es": "piano → pia-no", "zh": "ia 合成一个音节" }
+      ],
+      "pitfalls": ["两个强元音（*ae, ea*）不是二重元音：*caer* 分 ca-er。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_f_5",
+      "sec": "fonetica",
+      "itemIndex": 5,
+      "title": "分音节规则 (II)",
+      "titleEs": "División silábica (II)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "三个辅音连在一起时，通常前两个属前一音节，后一个跟后一元音：*ins-ti-tu-to*。",
+        "辅音连缀仍不拆：*pr, pl, br…* 整体跟后一元音。",
+        "二重元音算一个音节核心：*bue-no* 两音节，*ca-rro* 两音节。"
+      ],
+      "examples": [
+        { "es": "instituto → ins-ti-tu-to", "zh": "四个音节" },
+        { "es": "estudiante → es-tu-dian-te", "zh": "ian 二重元音占一节" }
+      ],
+      "pitfalls": ["*-ble, -cle* 不可拆成 b-le / c-le：*no-ble* 是 no-ble。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_f_6",
+      "sec": "fonetica",
+      "itemIndex": 6,
+      "title": "单词的重音 (I)",
+      "titleEs": "Acentuación (I)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "以元音、*n*、*s* 结尾的词，重音一般在倒数第二音节：*casa, cantan, lunes*。",
+        "以其他辅音结尾，重音一般在最后音节：*comer, reloj, papel*。",
+        "不符合以上规则就写重音符号：*canción, fácil, mamá*。"
+      ],
+      "examples": [
+        { "es": "mesa, cantan, comer, canción", "zh": "四类重音位置对照" },
+        { "es": "la casa roja", "zh": "casa 重音落在 ca" }
+      ],
+      "pitfalls": ["规则与符号要一起看：*camión* 词尾是 *n* 却带符号，因为重音在最后。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "第一变位规则动词陈述式现在时的变位",
+      "titleEs": "Presente de indicativo de los verbos regulares de la primera conjugación",
+      "kind": "grammar",
+      "bodyMd": [
+        "第一变位动词以 *-ar* 结尾，去 *-ar* 加词尾：**-o · -as · -a · -amos · -áis · -an**。",
+        "*hablar*：*hablo, hablas, habla, hablamos, habláis, hablan*。",
+        "*estudiar, trabajar, escuchar* 完全同模式。"
+      ],
+      "examples": [
+        { "es": "Yo trabajo en una oficina.", "zh": "我在办公室工作。" },
+        { "es": "Ellos estudian español.", "zh": "他们学西班牙语。" }
+      ],
+      "pitfalls": ["*nosotros* 的 *-amos* 无符号；*vosotros* 的 *-áis* 有符号。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "不规则动词 ESTAR 和 TENER 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo de ESTAR y TENER",
+      "kind": "grammar",
+      "bodyMd": [
+        "*estar*（在、处于）：**estoy · estás · está · estamos · estáis · están**。",
+        "*tener*（有）：**tengo · tienes · tiene · tenemos · tenéis · tienen**。",
+        "*tener* 还表年龄：*Tengo veinte años.*；*estar* 表位置与临时状态。"
+      ],
+      "examples": [
+        { "es": "Estoy en casa.", "zh": "我在家。" },
+        { "es": "Ella tiene dos hermanos.", "zh": "她有两个兄弟。" }
+      ],
+      "pitfalls": ["*tengo* 不是 ~~teno~~；*tiene* 的 *ie* 只出现在重读音节。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "名词的数 (II)",
+      "titleEs": "El número de los sustantivos (II)",
+      "kind": "grammar",
+      "bodyMd": [
+        "元音结尾加 *-s*：*casa → casas*；辅音结尾加 *-es*：*árbol → árboles*。",
+        "*-z* 结尾变 *-ces*：*luz → luces*，重音可能随之移动。",
+        "保符号特例：*papá → papás*；*carácter → caracteres*。"
+      ],
+      "examples": [
+        { "es": "libro / libros；flor / flores", "zh": "两类复数变化" },
+        { "es": "luz / luces", "zh": "z → c + es" }
+      ],
+      "pitfalls": ["*clase → clases* 只加 *-s*，不能写 ~~clasees~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "定冠词",
+      "titleEs": "Artículos determinados",
+      "kind": "grammar",
+      "bodyMd": [
+        "阳性单 *el*，阴性单 *la*，复数 *los / las*；中性 *lo* 常 + 形容词表抽象（*lo bueno*）。",
+        "阴性名词若重读在 *a*，单数为发音改用 *el*：*el agua, el aula*；复数回 *las aguas, las aulas*。",
+        "指上文已提或双方共知的人事物：*Tengo un libro. El libro es nuevo.*"
+      ],
+      "examples": [
+        { "es": "El coche es rojo.", "zh": "车是红色的。" },
+        { "es": "Las casas son grandes.", "zh": "这些房子很大。" }
+      ],
+      "pitfalls": ["*el agua* 仍是阴性，复数 *las aguas*；只是单数为发音方便用 *el*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "介词 DE 和 EN 的用法",
+      "titleEs": "Usos de las preposiciones DE y EN",
+      "kind": "grammar",
+      "bodyMd": [
+        "*de* 表来源、所属、内容：*Soy de España* / *el libro de Ana* / *una taza de café*。",
+        "*en* 表位置、语言、状态：*Estoy en casa* / *Hablo en español* / *Estoy en clase*。",
+        "缩合：*de + el = del*，*en + el = en el*（无 en+el 缩合）。"
+      ],
+      "examples": [
+        { "es": "El libro de María está en la mesa.", "zh": "María 的书在桌子上。" },
+        { "es": "Soy de Colombia.", "zh": "我来自哥伦比亚。" }
+      ],
+      "pitfalls": ["所属用 *de*，与 *el* 缩成 *del*：*el coche del profesor*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_o_0",
+      "sec": "ortografia",
+      "itemIndex": 0,
+      "title": "重音符号的书写",
+      "titleEs": "La tilde",
+      "kind": "spelling",
+      "bodyMd": [
+        "违反默认重音规则才写符号：*canción, fácil, café, mamá*。",
+        "疑问词在问句中写符号：*qué, quién, dónde*；陈述句里不写：*No sé qué dices.*",
+        "二重元音弱元音带符号时分音节：*baúl, río*。"
+      ],
+      "examples": [
+        { "es": "¿Cómo estás?", "zh": "你怎么样？（cómo 带符号）" },
+        { "es": "El café está aquí.", "zh": "咖啡在这里。" }
+      ],
+      "pitfalls": ["同形异义靠符号区分：*él*（他）/ *el*（冠词）；*sí*（是）/ *si*（如果）。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u02_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语的日常问候及相关表达",
+      "titleEs": "Saludos cotidianos y expresiones afines",
+      "kind": "culture",
+      "bodyMd": [
+        "西班牙常见一天多次问好：进店说 *hola / buenos días*，离开说 *hasta luego*，哪怕只待几分钟。",
+        "拉美多用 *usted* 表尊敬；阿根廷等地 *vos* 取代 *tú*（*vos querés*）。",
+        "配套礼貌语：*por favor, gracias, de nada, perdón, con permiso*。"
+      ],
+      "examples": [
+        { "es": "Hasta luego, que tengas un buen día.", "zh": "回见，祝你今天愉快。" },
+        { "es": "Perdón, ¿dónde está la salida?", "zh": "打扰了，出口在哪里？" }
+      ],
+      "pitfalls": ["*que tengas un buen día* 用虚拟式现时，是固定祝福句式，不要改成 ~~tienes~~。"],
+      "source": "ai-original"
+    }
+  ]
+}

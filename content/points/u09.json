@@ -1,0 +1,165 @@
+{
+  "unit": 9,
+  "items": [
+    {
+      "id": "p_u09_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "如何表示命令 / 祈使",
+      "titleEs": "Pedir y dar órdenes",
+      "kind": "comm",
+      "bodyMd": [
+        "表示命令、请求、建议最直接的工具是**命令式**（imperativo）：`habla`、`hable`、`hablemos`。",
+        "日常口语里更爱用委婉说法：`¿Puedes cerrar la ventana?`（你能关下窗吗？）比 `Cierra la ventana` 客气得多。",
+        "加 `por favor` 软化语气；熟人之间还能用 `vamos a + inf.`（咱们……吧）表示提议，如 `Vamos a comer`。",
+        "语气轻重主要靠**语调**调节：同一个 `Ven aquí`（过来），说快了像命令，拖长音像撒娇。"
+      ],
+      "examples": [
+        { "es": "Ten cuidado, hay hielo en la calle.", "zh": "小心，路上有冰。" },
+        { "es": "¿Me ayudas con la maleta, por favor?", "zh": "能帮我提一下行李箱吗？" }
+      ],
+      "pitfalls": ["命令不等于无礼：对陌生人或长辈优先用 usted 命令式或疑问句请求，别一上来就用 tú 命令式。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u09_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "宾格、与格人称代词同时使用",
+      "titleEs": "Uso simultáneo de pronombres de OD y OI",
+      "kind": "grammar",
+      "bodyMd": [
+        "宾格代词（`lo/la/los/las`）回答“什么/谁”，与格代词（`le/les`）回答“给谁/对谁”，两者可以同现：`Te lo doy`（我把它给你）。",
+        "双代词并列时顺序固定：**与格在前，宾格在后**，如 `Se lo presto`（我把它借给他）。",
+        "两个代词都以 l 开头时，与格 `le/les` 必须改成 `se`，避免拗口：~~le lo digo~~ → `se lo digo`。",
+        "代词放动词**后面连写**时要加重音：`dámelo`（把它给我）、`explícaselo`（跟他解释一下这事）。"
+      ],
+      "examples": [
+        { "es": "¿El diccionario? Ya te lo traigo.", "zh": "那本词典？我这就给你拿来。" },
+        { "es": "Se lo conté ayer, pero no me creyó.", "zh": "这事我昨天告诉他了，但他不信。" }
+      ],
+      "pitfalls": ["否定时 no 放在代词前面：`No se lo digas`（别把这事告诉他），代词不能贴在动词后。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u09_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "命令式第二人称亲昵式单数及礼貌式的单复数",
+      "titleEs": "Imperativo afirmativo de tú, usted y ustedes",
+      "kind": "grammar",
+      "bodyMd": [
+        "命令式表示命令、请求、建议。`tú` 的肯定命令式多数是**第三人称单数现在时**：`habla`、`come`、`escribe`。",
+        "`usted / ustedes` 的命令式用**虚拟式现在时**：`hable` / `hablen`，词尾与 tú 形刚好错开。",
+        "骨架：`-ar` 动词 tú → `-a`、usted → `-e`；`-er/-ir` 动词 tú → `-e`、usted → `-a`。",
+        "易错：tú 命令式的不规则形要单独记（`di`、`haz`、`ve`、`pon`、`sal`、`ten`、`ven`）。"
+      ],
+      "examples": [
+        { "es": "Habla más despacio, por favor.", "zh": "请说慢一点。" },
+        { "es": "No corran en el pasillo.", "zh": "别在走廊上跑。" }
+      ],
+      "pitfalls": ["否定命令式一律用虚拟式：`no hables` / `no hable` / `no hablen`，别照搬肯定形。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u09_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "不规则动词 DECIR, HACER, IR, PONER, SALIR, TENER 和 VENIR 的命令式第二人称亲昵式单数 (tú) 及礼貌式单复数 (usted, ustedes) 变位",
+      "titleEs": "Imperativo irregular de decir, hacer, ir, poner, salir, tener y venir",
+      "kind": "grammar",
+      "bodyMd": [
+        "七个高频不规则 tú 命令式要死记：`di`（decir）、`haz`（hacer）、`ve`（ir）、`pon`（poner）、`sal`（salir）、`ten`（tener）、`ven`（venir）。",
+        "口诀：**Di, haz, ve, pon, sal, ten, ven**——都是短促的单音节形，和原形毫无相似之处。",
+        "`usted/ustedes` 仍走虚拟式：`diga/digan`、`haga/hagan`、`vaya/vayan`、`ponga/pongan`、`salga/salgan`、`tenga/tengan`、`venga/vengan`。",
+        "常用组合：`ten paciencia`（耐心点）、`ven aquí`（过来）、`hazlo ahora`（现在就做）。"
+      ],
+      "examples": [
+        { "es": "Dime la verdad, por favor.", "zh": "请跟我说实话。" },
+        { "es": "No te vayas, espera un momento.", "zh": "别走，等一下。" }
+      ],
+      "pitfalls": ["照抄原形或现在时是典型错误：~~dec~~、~~haces~~、~~ir~~ 都不行，tú 命令式只有 di、haz、ve 这类短形。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u09_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "连接词 SI 和条件从句",
+      "titleEs": "La conjunción si y las oraciones condicionales",
+      "kind": "grammar",
+      "bodyMd": [
+        "连接词 `si` 引导条件从句，意为“如果”，主从句之间常用逗号隔开：`Si llueve, no salimos`（如果下雨，我们就不出门）。",
+        "条件从句**不用将来时**：想说将来就用现在时，`Si mañana tengo tiempo, te llamo`（明天有空我就打给你）。",
+        "高频组合：`si + 现在时，命令式`——`Si tienes frío, ponte el abrigo`（冷的话就把外套穿上）。",
+        "`si`（如果）与 `sí`（是的）只差一个重音符号：`¿Vienes?` — `Sí, voy.`（你来吗？——来。）"
+      ],
+      "examples": [
+        { "es": "Si tienes tiempo, ayúdame con los platos.", "zh": "有时间的话，帮我洗下碗。" },
+        { "es": "No sé si puedo ir contigo.", "zh": "我不知道能不能跟你一起去。" }
+      ],
+      "pitfalls": ["条件从句里写将来时是常见错误：~~Si lloverá mañana~~ 应为 `Si llueve mañana`。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u09_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "动词短语 VOLVER A + INF.",
+      "titleEs": "Volver a + infinitivo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`volver a + inf.` 表示“**再次、重新**做某事”，是表达重复动作的语法化结构。",
+        "`volver` 按人称变位，后面的动词保持原形：`Vuelvo a llamar`（我再打一次电话）、`Volvió a nevar`（又下雪了）。",
+        "与 `otra vez` 相比，`volver a` 更紧凑，书面口语都好用：`Vuelve a intentarlo`（再试一次）。",
+        "注意 `volver a` 与 `volver de`（从……回来）不同：`Vuelvo de la oficina`（我从办公室回来）。"
+      ],
+      "examples": [
+        { "es": "No te entendí. ¿Puedes volver a decirlo, por favor?", "zh": "我没听懂，能再说一遍吗？" },
+        { "es": "El año que viene vuelvo a visitar Chile.", "zh": "明年我再去一趟智利。" }
+      ],
+      "pitfalls": ["`volver a` 后面永远接**原形动词**，~~vuelvo a escribiendo~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u09_g_5",
+      "sec": "gramatica",
+      "itemIndex": 5,
+      "title": "不规则动词 ENCENDER 的陈述式现在时变位",
+      "titleEs": "Conjugación de encender en presente de indicativo",
+      "kind": "grammar",
+      "bodyMd": [
+        "`encender`（点燃、开灯）是 **e→ie** 型音变动词：重音落在词根元音上时 e 变 ie。",
+        "变位：`enciendo`、`enciendes`、`enciende`、`encendemos`、`encendéis`、`encienden`。",
+        "`nosotros/vosotros` 的重音落在词尾，保持 e 不变：`encendemos`，不写 ~~enciendemos~~。",
+        "同类动词：`comenzar`、`empezar`、`pensar`、`perder`、`sentir`，都按同一规律推。"
+      ],
+      "examples": [
+        { "es": "¿Puedes encender la lámpara? No veo nada.", "zh": "能把台灯打开吗？我什么也看不见。" },
+        { "es": "Siempre encendemos la calefacción en diciembre.", "zh": "我们总是十二月开暖气。" }
+      ],
+      "pitfalls": ["音变只发生在重读音节：`encendemos`、`encendéis` 不变音，写成 ~~enciendemos~~ 是错的。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u09_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "西班牙语国家的特产",
+      "titleEs": "Productos típicos de los países hispanohablantes",
+      "kind": "culture",
+      "bodyMd": [
+        "墨西哥的**牛油果**（aguacate）和哥伦比亚的**咖啡**（café）都是世界级名片。",
+        "秘鲁的**马铃薯**（papa）原产安第斯山区，品种上千，是当地餐桌的主角。",
+        "西班牙的**橄榄油**（aceite de oliva）产量世界第一，安达卢西亚是核心产区。",
+        "智利的**车厘子**（cereza）、阿根廷的**牛肉**（carne de res）也是大宗出口特产。"
+      ],
+      "examples": [
+        { "es": "El café colombiano se exporta a todo el mundo.", "zh": "哥伦比亚咖啡出口到全世界。" },
+        { "es": "En México se come aguacate casi todos los días.", "zh": "在墨西哥人们几乎天天吃牛油果。" }
+      ],
+      "pitfalls": ["`papa` 在西班牙多说 `patata`，在拉美说 `papa`，同一事物两地用词不同。"],
+      "source": "ai-original"
+    }
+  ]
+}

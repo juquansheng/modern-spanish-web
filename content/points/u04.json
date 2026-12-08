@@ -1,0 +1,270 @@
+{
+  "unit": 4,
+  "items": [
+    {
+      "id": "p_u04_c_0",
+      "sec": "comunicacion",
+      "itemIndex": 0,
+      "title": "谈论日常活动",
+      "titleEs": "Hablar de actividades cotidianas",
+      "kind": "comm",
+      "bodyMd": [
+        "谈日常用现在时：*Todos los días estudio por la mañana.*",
+        "频率副词：*siempre, generalmente, a veces, nunca*，多放在变位动词前。",
+        "搭配时间表达：*los lunes, por la tarde, los fines de semana*。"
+      ],
+      "examples": [
+        { "es": "Los fines de semana descanso con mi familia.", "zh": "周末我和家人休息。" },
+        { "es": "Siempre me acuesto tarde los viernes.", "zh": "我周五总是睡得晚。" }
+      ],
+      "pitfalls": ["频率副词一般在动词前：*Siempre llego a tiempo*；放句尾多为强调。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_c_1",
+      "sec": "comunicacion",
+      "itemIndex": 1,
+      "title": "评论",
+      "titleEs": "Emitir comentarios (valoraciones)",
+      "kind": "comm",
+      "bodyMd": [
+        "好评：*Me gusta mucho* / *Es estupendo* / *¡Qué bien!*",
+        "差评：*No me gusta* / *Es aburrido* / *Qué lástima*（真遗憾）。",
+        "中性：*Normal* / *Así así*（马马虎虎）。"
+      ],
+      "examples": [
+        { "es": "La película es interesante, pero larga.", "zh": "电影有意思，但太长。" },
+        { "es": "¡Qué bien! Me alegro por ti.", "zh": "太好了！我为你高兴。" }
+      ],
+      "pitfalls": ["*gustar* 的主语是物：*Me gusta la película*，不说 ~~me gusto la película~~。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_f_0",
+      "sec": "fonetica",
+      "itemIndex": 0,
+      "title": "音素",
+      "titleEs": "Fonemas (III)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "本课音素焦点：*g* 的两读、颤音 *r/rr* 与半元音 *y*。",
+        "*/r/*（单颤 *pero*）与 */rr/*（多颤 *perro, rosa*）是不同音位。",
+        "*y* 作辅音读 /ʝ/ 类音（*yo, ya*），作元音读 /i/（*rey, hoy*）。"
+      ],
+      "examples": [
+        { "es": "pero / perro", "zh": "单颤 vs 多颤" },
+        { "es": "yo, ya, rey, hoy", "zh": "y 的辅音与元音用法" }
+      ],
+      "pitfalls": ["不必每个 *r* 都夸张多颤；词中的轻颤 *pero* 即可。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_f_1",
+      "sec": "fonetica",
+      "itemIndex": 1,
+      "title": "辅音 g, rr, y",
+      "titleEs": "Consonantes g, rr, y",
+      "kind": "phonetics",
+      "bodyMd": [
+        "*g* 在 *a/o/u* 前浊软腭塞音 *gato*；在 *e/i* 前读 /x/ 或 /h/ *gente*；*gu* 组合 *guitarra*。",
+        "*rr* 双颤 *carro*；词首 *r* 同样多颤 *rosa*。",
+        "*y* 在词首作辅音 *yo*；在词尾或元音后常作元音 /i/：*ley, muy*。"
+      ],
+      "examples": [
+        { "es": "gato, gente, guitarra", "zh": "g 的三种面貌" },
+        { "es": "carro, rosa, muy, ley", "zh": "rr / 词首 r / y" }
+      ],
+      "pitfalls": ["*gue, gui* 中 *u* 不发音：*guerra* 读 ge-rra；要让 u 出声须写 *ü*：*pingüino*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_f_2",
+      "sec": "fonetica",
+      "itemIndex": 2,
+      "title": "二重元音 ua, uo, ei, oi, ui",
+      "titleEs": "Diptongos ua, uo, ei, oi, ui",
+      "kind": "phonetics",
+      "bodyMd": [
+        "弱 u + 强：*ua, uo*：*cuatro, cuota, abuelo*。",
+        "*ei, oi, ui*：*rey, hoy, muy, ruido*。",
+        "二重元音一个音节：*cua-tro*、*hoy* 单音节、*rui-do*。"
+      ],
+      "examples": [
+        { "es": "cuatro, cuota, rey, hoy, ruido", "zh": "五种二重元音" },
+        { "es": "El abuelo está en el ruido.", "zh": "爷爷在嘈杂声中。" }
+      ],
+      "pitfalls": ["*cua* 的 *u* 是二重元音一部分；*que/qui* 的 *u* 不发音，规则不同。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_f_3",
+      "sec": "fonetica",
+      "itemIndex": 3,
+      "title": "位于词首或介于两个元音之间的相邻辅音的发音 (II)",
+      "titleEs": "Consonantes adyacentes (II)",
+      "kind": "phonetics",
+      "bodyMd": [
+        "词首 *fl, fr, cl, cr, gl, gr, pl, pr* 保持滑音性质：*flaco, fresco, clave*。",
+        "元音间相邻辅音 *-st-, -ns-, -rd-* 各自到位：*este, entonces, tarde*。",
+        "语速加快时 *d* 易弱化：*todo* 元音间的 d 近英语 the 的音。"
+      ],
+      "examples": [
+        { "es": "flaco, fresco, clave, grande", "zh": "词首连缀" },
+        { "es": "todo, nada, tarde", "zh": "元音间辅音弱化" }
+      ],
+      "pitfalls": ["*gr* 不要读成“哥+日”两个音节重音；是 g+r 流畅连缀。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_f_4",
+      "sec": "fonetica",
+      "itemIndex": 4,
+      "title": "二重元音中的重音和音节",
+      "titleEs": "Acento y sílabas en los diptongos",
+      "kind": "phonetics",
+      "bodyMd": [
+        "二重元音默认一个音节，重音多落在强元音：*pie-dra*、*bue-no*。",
+        "弱元音带重音符号则分两个音节：*rí-o*、*ba-úl*、*pa-ís*。",
+        "*ui* 若重音在 *i* 也可能仍合：*muy* 单音节；写成 *úi* 时分开。"
+      ],
+      "examples": [
+        { "es": "bueno → bue-no；río → rí-o", "zh": "合与分的对照" },
+        { "es": "país → pa-ís", "zh": "í 带符号即分音节" }
+      ],
+      "pitfalls": ["带符号的弱元音是独立音节：*búho* 是 bú-ho。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_g_0",
+      "sec": "gramatica",
+      "itemIndex": 0,
+      "title": "不定冠词",
+      "titleEs": "Artículos indeterminados",
+      "kind": "grammar",
+      "bodyMd": [
+        "*un*（阳性单）、*una*（阴性单）、*unos / unas*（复数，表“一些”）。",
+        "表首次提及或不确定指：*Veo un coche.*（一辆车，首提）。",
+        "复数不定冠词可表模糊数量：*Tengo unos libros interesantes*。"
+      ],
+      "examples": [
+        { "es": "Es una profesora excelente.", "zh": "她是位优秀教师。" },
+        { "es": "Necesito un lápiz y unas hojas.", "zh": "我需要一支铅笔和几张纸。" }
+      ],
+      "pitfalls": ["*un/una* 不强调数字“一”，只是“一个/某一个”：*Tengo un hermano*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_g_1",
+      "sec": "gramatica",
+      "itemIndex": 1,
+      "title": "指示形容词和指示代词",
+      "titleEs": "Adjetivos y pronombres demostrativos",
+      "kind": "grammar",
+      "bodyMd": [
+        "汉语的“这个、那个、这些、那些”在西班牙语里不是四个孤立单词，而是一套按**距离**和**性数**变化的三组指示词。",
+        "## 三组距离",
+        "- 近（靠近说话人）：*este* 这个（阳单）、*esta* 这个（阴单）、*esto* 这个（中性）、*estos* 这些（阳复）、*estas* 这些（阴复）",
+        "- 中（靠近听话人）：*ese* 那个（阳单）、*esa* 那个（阴单）、*eso* 那个（中性）、*esos* 那些（阳复）、*esas* 那些（阴复）",
+        "- 远（离双方都远）：*aquel* 那个（阳单）、*aquella* 那个（阴单）、*aquello* 那个（中性）、*aquellos* 那些（阳复）、*aquellas* 那些（阴复）",
+        "## 放名词前是形容词，单独用是代词",
+        "后面跟名词时，它是指示形容词，必须和名词的性和数一致：*este libro*、*esta mesa*、*estos libros*、*estas mesas*。不跟名词、自己充当主语或宾语时，它就是指示代词：*Este es mi hermano.*（这位是我哥哥）、*Prefiero estos.*（我更喜欢这些）。",
+        "## 中性 esto / eso / aquello 的用法",
+        "中性形式只指代**性别不明或整体概念**，永远不能修饰名词：*¿Qué es esto?*（这是什么？）、*Eso es difícil.*（那很难）。所以不能说 *esto libro*；名词已经出现时，要按它的性数选 *este/esta* 或 *ese/esa*。",
+        "## 和地点副词配对记",
+        "*aquí*（这里）配 *este* 组，*ahí*（你那儿）配 *ese* 组，*allí*（那里）配 *aquel* 组。距离是相对的，说话人心理上觉得“近”也可以用 *este*。"
+      ],
+      "examples": [
+        { "es": "Este libro es mío, ese es tuyo.", "zh": "这本书是我的，那本是你的。" },
+        { "es": "Estos zapatos son nuevos.", "zh": "这些鞋是新的。" },
+        { "es": "¿Qué es esto? — Es una llave.", "zh": "这是什么？——是一把钥匙。" },
+        { "es": "Aquellas montañas son muy altas.", "zh": "那些山非常高。" },
+        { "es": "Esta mesa está libre, esa está ocupada.", "zh": "这张桌子空着，那张有人。" },
+        { "es": "Me gustan estos colores, no aquellos.", "zh": "我喜欢这些颜色，不喜欢那些。" }
+      ],
+      "pitfalls": [
+        "性数要一致：*libro* 是阳性，只能说 *este libro*，不能说 *esta libro*；*mesa* 是阴性，复数用 *estas mesas*。",
+        "中性 *esto/eso/aquello* 后面不能接名词，*esto libro* 不成立；名词明确时用 *este/esta* 等。",
+        "*ese* 指“靠近听话人的那个”，不是“比较近的那个”；比 *ese* 更远才用 *aquel*。",
+        "现行规范不再给指示代词加重音，*éste/ése/aquél* 是旧写法，现在统一写作 *este/ese/aquel*。"
+      ],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_g_2",
+      "sec": "gramatica",
+      "itemIndex": 2,
+      "title": "代词式动词",
+      "titleEs": "Verbos pronominales",
+      "kind": "grammar",
+      "bodyMd": [
+        "带 *-se* 的动词（*levantarse, ducharse, llamarse*）变位时加代词 *me, te, se, nos, os, se*。",
+        "*levantarse*：*me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan*。",
+        "*llamarse*：*Me llamo Ana.*；*sentirse*：*Me siento bien.*"
+      ],
+      "examples": [
+        { "es": "Me ducho por la mañana.", "zh": "我早上淋浴。" },
+        { "es": "Nos vemos mañana.", "zh": "明天见。" }
+      ],
+      "pitfalls": ["代词必须与主语人称一致：*se levanta* 不能写成 ~~me levanta~~（主语不是 yo）。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_g_3",
+      "sec": "gramatica",
+      "itemIndex": 3,
+      "title": "不规则动词 ACOSTARSE, COMENZAR, DECIR, HACER, SALIR, VENIR 和 VOLVER 的陈述式现在时变位",
+      "titleEs": "Presente de indicativo de ACOSTARSE, COMENZAR, DECIR, HACER, SALIR, VENIR y VOLVER",
+      "kind": "grammar",
+      "bodyMd": [
+        "*acostarse*（o→ue，自复）：*me acuesto · te acuestas · se acuesta · nos acostamos · os acostáis · se acuestan*。",
+        "*comenzar*（e→ie）：*comienzo · comienzas · comienza · comenzamos · comenzáis · comienzan*；*volver*（o→ue）：*vuelvo · vuelves · vuelve · volvemos · volvéis · vuelven*。",
+        "*decir*：*digo · dices · dice · decimos · decís · dicen*；*hacer*：*hago · haces · hace · hacemos · hacéis · hacen*。",
+        "*salir*：*salgo · sales · sale · salimos · salís · salen*；*venir*：*vengo · vienes · viene · venimos · venís · vienen*。"
+      ],
+      "examples": [
+        { "es": "Me acuesto a las once.", "zh": "我十一点睡。" },
+        { "es": "Hago los deberes y luego salgo.", "zh": "我做作业，然后出门。" }
+      ],
+      "pitfalls": ["*nosotros/vosotros* 一般不变元音：*comenzamos, volvemos*，只有重读人称变 ie/ue。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_g_4",
+      "sec": "gramatica",
+      "itemIndex": 4,
+      "title": "感叹句 (I)",
+      "titleEs": "Oraciones exclamativas (I)",
+      "kind": "grammar",
+      "bodyMd": [
+        "基本结构 *¡Qué + 形容词/名词！*：*¡Qué bonito!* / *¡Qué día!*（多好的天！）。",
+        "*¡Cómo + 动词/副词！*：*¡Cómo canta!*（唱得多好！）。",
+        "*¡Cuánto + 名词/形容词！*：*¡Cuánto trabajo!*（多少活啊！）"
+      ],
+      "examples": [
+        { "es": "¡Qué bonita casa!", "zh": "多漂亮的房子！" },
+        { "es": "¡Cómo hablas español!", "zh": "你西班牙语说得多好！" }
+      ],
+      "pitfalls": ["感叹句首尾 *¡…!* 都不能少；句中的 *Qué* 不是疑问形，不写 *¿Qué*。"],
+      "source": "ai-original"
+    },
+    {
+      "id": "p_u04_x_0",
+      "sec": "cultura",
+      "itemIndex": 0,
+      "title": "休闲娱乐活动",
+      "titleEs": "Ocio y entretenimiento",
+      "kind": "culture",
+      "bodyMd": [
+        "常见休闲：*ir al cine, ver la tele, leer, salir con amigos, hacer deporte, escuchar música*。",
+        "问爱好：*¿Qué haces en tu tiempo libre?* / *¿Te gusta el fútbol?*",
+        "运动词汇：*fútbol, baloncesto, correr, nadar*；周末 *el fin de semana*。"
+      ],
+      "examples": [
+        { "es": "En mi tiempo libre leo y escucho música.", "zh": "我业余时间读书、听音乐。" },
+        { "es": "¿Te gusta el fútbol?", "zh": "你喜欢足球吗？" }
+      ],
+      "pitfalls": ["做运动说 *hacer deporte*；球类用 *jugar al fútbol*，不说 ~~jugar deporte~~。"],
+      "source": "ai-original"
+    }
+  ]
+}
