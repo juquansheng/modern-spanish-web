@@ -1,0 +1,11 @@
+.git
+.github
+tools
+content
+*.md
+*.pdf
+wrangler.jsonc
+.assetsignore
+.gitignore
+.gitattributes
+.nojekyll
