@@ -232,6 +232,68 @@
     grid.parentNode.insertBefore(a, grid.nextSibling);
   }
 
+  /* ---------- 5. 移动端侧栏遮罩与灯箱触屏缩放（不影响桌面端） ---------- */
+
+  function initMobileBackdrop() {
+    const sb = document.getElementById("sidebar");
+    if (!sb || document.getElementById("sidebarBackdrop")) return;
+    const bd = document.createElement("div");
+    bd.id = "sidebarBackdrop";
+    bd.className = "sidebar-backdrop";
+    bd.addEventListener("click", () => sb.classList.remove("open"));
+    document.body.appendChild(bd);
+    const sync = () => bd.classList.toggle("show", sb.classList.contains("open"));
+    new MutationObserver(sync).observe(sb, { attributes: true, attributeFilter: ["class"] });
+    sync();
+  }
+
+  function initTouchLightbox() {
+    const stage = document.getElementById("lbStage");
+    const img = document.getElementById("lbImg");
+    if (!stage || !img || stage.dataset.touchBound) return;
+    stage.dataset.touchBound = "1";
+
+    const readTf = () => {
+      const m = /translate\(([-\d.]+)px,\s*([-\d.]+)px\)\s*scale\(([-\d.]+)\)/.exec(img.style.transform || "");
+      return m ? { x: parseFloat(m[1]), y: parseFloat(m[2]), s: parseFloat(m[3]) } : { x: 0, y: 0, s: 1 };
+    };
+    const writeTf = (x, y, s) => {
+      img.style.transform = `translate(${x}px, ${y}px) scale(${s})`;
+    };
+    const dist = (t) => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+
+    let mode = null, sx = 0, sy = 0, ox = 0, oy = 0, sd = 1, os = 1;
+    stage.addEventListener("touchstart", (e) => {
+      const cur = readTf();
+      if (e.touches.length === 2) {
+        mode = "pinch";
+        sd = dist(e.touches) || 1;
+        os = cur.s; ox = cur.x; oy = cur.y;
+      } else if (e.touches.length === 1) {
+        mode = "pan";
+        sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+        ox = cur.x; oy = cur.y; os = cur.s;
+      }
+    }, { passive: true });
+
+    stage.addEventListener("touchmove", (e) => {
+      if (!mode) return;
+      if (mode === "pinch" && e.touches.length === 2) {
+        e.preventDefault();
+        const ns = Math.min(4, Math.max(0.5, os * (dist(e.touches) / sd)));
+        writeTf(ox, oy, ns);
+      } else if (mode === "pan" && e.touches.length === 1) {
+        e.preventDefault();
+        const nx = ox + (e.touches[0].clientX - sx);
+        const ny = oy + (e.touches[0].clientY - sy);
+        writeTf(nx, ny, os);
+      }
+    }, { passive: false });
+
+    stage.addEventListener("touchend", () => { mode = null; }, { passive: true });
+    stage.addEventListener("touchcancel", () => { mode = null; }, { passive: true });
+  }
+
   /* ---------- 调度 ---------- */
 
   let ticking = false;
@@ -252,5 +314,7 @@
   window.addEventListener("load", tick);
   const main = document.getElementById("main");
   if (main) main.addEventListener("scroll", onScroll, { passive: true });
+  initMobileBackdrop();
+  initTouchLightbox();
   if (document.readyState !== "loading") tick();
 })();

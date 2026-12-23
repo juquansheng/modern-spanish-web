@@ -34,7 +34,7 @@
   scroll-margin-top: 80px;
 }
 .tx-page:last-child { border-bottom: 0; }
-.tx-page.target { background: color-mix(in srgb, var(--accent) 6%, transparent); border-radius: 10px; }
+.tx-page.target { background: var(--accent-soft); background: color-mix(in srgb, var(--accent) 6%, transparent); border-radius: 10px; }
 
 .tx-phead { display: flex; align-items: center; gap: 9px; font-size: 12px; color: var(--muted); margin-bottom: 9px; }
 .tx-phead .pid { font-weight: 700; color: var(--ink); letter-spacing: .5px; }
@@ -43,7 +43,7 @@
   color: var(--faint); opacity: 0;
   transition: opacity .15s;
 }
-.tx-page.modified .badge { opacity: 1; color: var(--red); border-color: color-mix(in srgb, var(--red) 40%, var(--line)); }
+.tx-page.modified .badge { opacity: 1; color: var(--red); border-color: var(--red); border-color: color-mix(in srgb, var(--red) 40%, var(--line)); }
 .tx-phead .spacer { flex: 1; }
 .tx-phead button {
   border: 1px solid var(--line); background: var(--panel-2); color: var(--muted);
@@ -69,6 +69,7 @@
 
 .tx-text {
   white-space: pre-wrap; tab-size: 8;
+  overflow-wrap: anywhere; word-break: break-word;
   min-height: 74px;
   padding: 14px 16px;
   border: 1px solid var(--line); border-radius: 10px;
@@ -96,4 +97,5 @@ body.hide-thumbs .tx-thumb { display: none; }
   .tx-content { padding: 10px 0 4px; }
   .tx-title { font-size: 26px; }
   .tx-toolbar .hint { display: none; }
+  .tx-phead { flex-wrap: wrap; gap: 6px; }
 }

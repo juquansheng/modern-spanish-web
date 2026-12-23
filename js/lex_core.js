@@ -271,6 +271,26 @@
     });
   }
 
+  /* ---------- 移动端侧栏遮罩（不影响桌面端） ---------- */
+
+  function initMobileBackdrop() {
+    const sb = document.getElementById("sidebar");
+    if (!sb || document.getElementById("sidebarBackdrop")) return;
+    const bd = document.createElement("div");
+    bd.id = "sidebarBackdrop";
+    bd.className = "sidebar-backdrop";
+    bd.addEventListener("click", () => sb.classList.remove("open"));
+    document.body.appendChild(bd);
+    const sync = () => bd.classList.toggle("show", sb.classList.contains("open"));
+    new MutationObserver(sync).observe(sb, { attributes: true, attributeFilter: ["class"] });
+    sync();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initMobileBackdrop);
+  } else {
+    initMobileBackdrop();
+  }
+
   window.LEX = {
     fold, norm, byId,
     labelOf, kindOf, unitOfPdf, unitLabelOfPdf,
