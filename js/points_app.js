@@ -273,9 +273,10 @@
     let inCard = false;
     let inList = false;
     let inQuote = false;
+    let inExGroup = false;
     let tableRows = [];
 
-    const closeList = () => { if (inList) { out.push("</ul>"); inList = false; } };
+    const closeList = () => { if (inList) { out.push("</ul>"); inList = false; } inExGroup = false; };
     const closeCard = () => { closeList(); if (inCard) { out.push("</div>"); inCard = false; } };
     const closeQuote = () => { if (inQuote) { out.push("</blockquote>"); inQuote = false; } };
     const flushTable = () => {
@@ -359,15 +360,27 @@
         if (!inList) { out.push('<ul class="uvn-list">'); inList = true; }
         const content = trim.replace(/^[-*]\s+/, "");
         const isSub = /^\s{2,}[-*]\s+/.test(line);
-        // 例句行自动提取西语句子加朗读按钮
-        const exMatch = /^\*\*例句\*\*[:：]\s*(.+)$/.exec(content);
+        // 例句行（单句或多义项子列表）自动提取西语句子加朗读按钮
+        const exMatch = /^\*\*例句\*\*[:：]\s*(.*)$/.exec(content);
         if (exMatch) {
-          const exRaw = exMatch[1];
-          const esOnly = exRaw.split("（")[0].replace(/\*\*/g, "").trim();
-          out.push(`<li class="uvn-ex-li"><span class="uvn-ex-txt">${uvnInline(content)}</span>` +
+          const exRaw = (exMatch[1] || "").trim();
+          if (!exRaw) {
+            inExGroup = true;
+            out.push(`<li class="uvn-ex-head">${uvnInline(content)}</li>`);
+          } else {
+            inExGroup = false;
+            const esOnly = exRaw.replace(/^【[^】]+】\s*/, "").split("（")[0].replace(/\*\*/g, "").trim();
+            out.push(`<li class="uvn-ex-li"><span class="uvn-ex-txt">${uvnInline(content)}</span>` +
+              (esOnly ? `<button type="button" class="spk-btn" data-speak="${esc(esOnly)}" title="听例句读音">🔊</button>` : "") +
+              `</li>`);
+          }
+        } else if (isSub && inExGroup) {
+          const esOnly = content.replace(/^【[^】]+】\s*/, "").split("（")[0].replace(/\*\*/g, "").trim();
+          out.push(`<li class="uvn-ex-li uvn-ex-sub"><span class="uvn-ex-txt">${uvnInline(content)}</span>` +
             (esOnly ? `<button type="button" class="spk-btn" data-speak="${esc(esOnly)}" title="听例句读音">🔊</button>` : "") +
             `</li>`);
         } else {
+          if (!isSub) inExGroup = false;
           out.push(`<li class="${isSub ? "uvn-sub-li" : ""}">${uvnInline(content)}</li>`);
         }
         continue;
@@ -412,11 +425,11 @@
 
 按页码与左右栏分组（如 \`# 第一部分：P.XX 左栏（1–...）\`），每个词条严格使用：
 ### 序号. 西语词条 | *词性* 中文释义
-- **形态**：（动词写规则/不规则类型，换行缩进列出 \`现在时\` 6 人称与 \`p.p.\`，不规则部分**加粗**；名词写阴阳性与 \`复：\`；形容词写性数变化）
+- **形态**：（**所有动词无论规则还是不规则**，都必须写明规则/不规则类型，换行缩进列出 \`现在时\` 6 人称与 \`p.p.\`，不规则部分**加粗**；名词写阴阳性与 \`复：\`；形容词写完整性数变化；代词写格与性数）
 - **词族**：（西语词用反引号包裹）
-- **例句**：自然地道的西语句子（目标词**加粗**）。（中文翻译。）
+- **例句**：单义词写 1 句；**一词多义必须为每一个义项分别写 1 句**，用子列表 \`  - 【义项】西语句子（目标词**加粗**）。（中文翻译。）\`
 
-最后附本课高频不规则动词速查表（Markdown 表格，列：原形 | 不规则类型 | yo | tú | él/ella/Ud. | nosotros | vosotros | ellos/Uds. | 过去分词）。只输出 Markdown 正文，不要多余寒暄。`;
+最后附**本课全部动词变位速查表（不规则 + 规则，凡本课词汇表出现的动词无论是否规则都要完整收录）**（Markdown 表格，列：原形 | 变位类型 | yo | tú | él/ella/Ud. | nosotros | vosotros | ellos/Uds. | 过去分词）。只输出 Markdown 正文，不要多余寒暄。`;
 
     const parts = [{ text: prompt }];
     for (const p of meta.pages) {

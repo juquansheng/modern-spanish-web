@@ -1142,10 +1142,98 @@ def make_fallback_example(lemma, pos, zh, conj):
     }
 
 
+def all_distinct_senses(w, defs_map):
+    """提取词条的全部主要中文义项（去重，最多保留 4 个）。"""
+    raw_list = []
+    for s in (w.get("senses") or []):
+        z = (s.get("zh") or "").strip() if isinstance(s, dict) else str(s).strip()
+        if z:
+            raw_list.append(z)
+    if not raw_list:
+        d = defs_map.get(w["id"])
+        if d and d.get("senses"):
+            for s in d["senses"]:
+                z = (s.get("zh") or "").strip() if isinstance(s, dict) else str(s).strip()
+                if z:
+                    raw_list.append(z)
+    # 按分号拆出独立义项
+    out = []
+    seen = set()
+    for item in raw_list:
+        for part in re.split(r"[；;]", item):
+            p = clean_zh(part).strip()
+            if p and p not in seen:
+                seen.add(p)
+                out.append(p)
+            if len(out) >= 4:
+                return out
+    return out
+
+
+def make_multi_examples(lemma, pos, senses_list, conj, pt_cands):
+    """为一词多义生成每个义项的例句；单义词返回 1 条。"""
+    if len(senses_list) <= 1:
+        if pt_cands:
+            return [pt_cands[0]]
+        return [make_fallback_example(lemma, pos, senses_list[0] if senses_list else "", conj)]
+
+    exs = []
+    for idx, sz in enumerate(senses_list):
+        if idx == 0 and pt_cands:
+            ex = dict(pt_cands[0])
+            ex["sense"] = sz
+            exs.append(ex)
+        else:
+            ex = make_fallback_example(lemma, pos, sz, conj)
+            ex["sense"] = sz
+            exs.append(ex)
+    return exs
+
+
+def parse_u4_multi_examples():
+    """从 content/unit_vocab_notes/u04.md 同步多义项精选例句到第四课词条。"""
+    u4_path = os.path.join(ROOT, "content", "unit_vocab_notes", "u04.md")
+    if not os.path.exists(u4_path):
+        return {}
+    lines = open(u4_path, "r", encoding="utf-8").read().splitlines()
+    res = {}
+    cur_lemma = None
+    in_ex = False
+    for line in lines:
+        t = line.strip()
+        if t.startswith("### "):
+            head = t[4:].split("|")[0].strip()
+            head = re.sub(r"^\d+\.\s*", "", head).split(",")[0].split("+")[0].strip().lower()
+            cur_lemma = head
+            in_ex = False
+        elif cur_lemma and t.startswith("- **例句**"):
+            rest = re.sub(r"^- \*\*例句\*\*[:：]\s*", "", t).strip()
+            if rest:
+                m = re.match(r"^(?:【([^】]+)】)?(.+?)（([^）]+)）$", rest)
+                if m:
+                    item = {"es": m.group(2).strip(), "zh": m.group(3).strip()}
+                    if m.group(1):
+                        item["sense"] = m.group(1).strip()
+                    res.setdefault(cur_lemma, []).append(item)
+                in_ex = False
+            else:
+                in_ex = True
+        elif cur_lemma and in_ex and re.match(r"^\s{2,}-\s+", line):
+            rest = re.sub(r"^\s*-\s+", "", line).strip()
+            m = re.match(r"^(?:【([^】]+)】)?(.+?)（([^）]+)）$", rest)
+            if m:
+                item = {"es": m.group(2).strip(), "zh": m.group(3).strip()}
+                if m.group(1):
+                    item["sense"] = m.group(1).strip()
+                res.setdefault(cur_lemma, []).append(item)
+        elif not t.startswith("  "):
+            in_ex = False
+    return res
 def main():
     words_data = load_js_assignment(WORDS_JS, "WORDS")
     defs_map = load_js_assignment(DEFS_JS, "WORDS_DEFS")
     points_data = load_js_assignment(POINTS_JS, "POINTS")
+    u4_exs = parse_u4_multi_examples()
 
     wlist = words_data["list"]
     non_forms = [w for w in wlist if not w.get("formOf")]
@@ -1205,11 +1293,14 @@ def main():
         pos = effective_pos(w, defs_map)
         zh = first_zh(w, defs_map)
 
-        # 优先使用第四课精选笔记
+        # 优先使用第四课精选笔记（同步 u04.md 的多义项例句）
         if low in CURATED_BY_LEMMA:
             entry = dict(CURATED_BY_LEMMA[low])
             if not entry.get("fam"):
                 entry.pop("fam", None)
+            if low in u4_exs and len(u4_exs[low]) > 1:
+                entry["exs"] = u4_exs[low]
+                entry.pop("ex", None)
             notes[wid] = entry
             curated_hits += 1
             if "conj" in entry:
@@ -1318,14 +1409,16 @@ def main():
         if fam:
             entry["fam"] = fam
 
-        # 例句：优先课本 points_data.js 双语例句
-        if wid in point_examples:
-            # 选长度适中、最清晰的一句
-            cands = sorted(point_examples[wid], key=lambda x: abs(len(x["es"]) - 42))
-            entry["ex"] = cands[0]
+        # 例句：优先课本 points_data.js 双语例句；一词多义按义项逐条生成例句
+        senses_list = all_distinct_senses(w, defs_map)
+        pt_cands = sorted(point_examples[wid], key=lambda x: abs(len(x["es"]) - 42)) if wid in point_examples else []
+        if pt_cands:
             pt_ex_hits += 1
+        exs = make_multi_examples(lemma, pos, senses_list, entry.get("conj"), pt_cands)
+        if len(exs) > 1:
+            entry["exs"] = exs
         else:
-            entry["ex"] = make_fallback_example(lemma, pos, zh, entry.get("conj"))
+            entry["ex"] = exs[0]
 
         notes[wid] = entry
 

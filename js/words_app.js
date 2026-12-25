@@ -320,16 +320,18 @@
           </div>`
         : "";
 
-      const exHtml = wn.ex && wn.ex.es
+      const exItems = Array.isArray(wn.exs) && wn.exs.length ? wn.exs : (wn.ex && wn.ex.es ? [wn.ex] : []);
+      const exHtml = exItems.length
         ? `<div class="wn-row">
-            <div class="wn-k">例句</div>
-            <div class="wn-ex">
+            <div class="wn-k">例句${exItems.length > 1 ? `（共 ${exItems.length} 个义项）` : ""}</div>
+            <div class="wn-ex-list">${exItems.map((ex) => `<div class="wn-ex">
+              ${ex.sense ? `<div class="wn-ex-sense">【${esc(ex.sense)}】</div>` : ""}
               <div class="wn-ex-top">
-                <div class="wn-ex-es">${mdInline(wn.ex.es)}</div>
-                <button type="button" class="spk-btn wn-ex-spk" data-speak="${esc(wn.ex.es.replace(/\*\*/g, ""))}" title="听例句读音" aria-label="听例句读音">🔊</button>
+                <div class="wn-ex-es">${mdInline(ex.es)}</div>
+                <button type="button" class="spk-btn wn-ex-spk" data-speak="${esc(ex.es.replace(/\*\*/g, ""))}" title="听例句读音" aria-label="听例句读音">🔊</button>
               </div>
-              ${wn.ex.zh ? `<div class="wn-ex-zh">${esc(wn.ex.zh)}</div>` : ""}
-            </div>
+              ${ex.zh ? `<div class="wn-ex-zh">${esc(ex.zh)}</div>` : ""}
+            </div>`).join("")}</div>
           </div>`
         : "";
 

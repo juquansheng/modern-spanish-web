@@ -463,6 +463,8 @@
 .wn-speak-code:hover { border-color: var(--accent); background: var(--accent-soft); }
 .wn-fam { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.8; }
 .wn-fam li { margin: 3px 0; }
+.wn-ex-list { display: flex; flex-direction: column; gap: 7px; }
+.wn-ex-sense { font-size: 11.5px; font-weight: 600; color: var(--accent-ink); margin-bottom: 3px; }
 .wn-ex {
   padding: 10px 12px; border-radius: 9px;
   background: var(--panel-2); border-left: 3px solid var(--accent);
@@ -549,7 +551,9 @@
 .uvn-list { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.8; }
 .uvn-list li { margin: 3px 0; }
 .uvn-sub-li { list-style-type: circle; margin-left: 16px !important; font-size: 13px; color: var(--muted); }
+.uvn-ex-head { font-weight: 600; margin-top: 6px !important; }
 .uvn-ex-li { display: flex; align-items: flex-start; gap: 8px; list-style: none; margin-left: -18px !important; padding: 7px 10px; border-radius: 8px; background: var(--panel-2); border-left: 3px solid var(--accent); margin-top: 6px !important; }
+.uvn-ex-sub { margin-left: 0 !important; margin-top: 5px !important; }
 .uvn-ex-txt { flex: 1; }
 
 .uvn-table-wrap { overflow-x: auto; margin: 12px 0 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }

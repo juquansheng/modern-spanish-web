@@ -155,13 +155,14 @@
       ? `<div class="tx-pop-morph"><span>形态：</span>${mdPlainInline(wn.m)}</div>`
       : "";
 
-    const exHtml = wn && wn.ex && wn.ex.es
+    const firstEx = wn && ((Array.isArray(wn.exs) && wn.exs[0]) || wn.ex);
+    const exHtml = firstEx && firstEx.es
       ? `<div class="tx-pop-ex">
           <div class="tx-pop-ex-row">
-            <span class="tx-pop-ex-es">${mdPlainInline(wn.ex.es)}</span>
-            <button type="button" class="spk-btn tx-pop-ex-spk" data-speak="${esc(wn.ex.es.replace(/\*\*/g, ""))}" title="听例句">🔊</button>
+            <span class="tx-pop-ex-es">${mdPlainInline(firstEx.es)}</span>
+            <button type="button" class="spk-btn tx-pop-ex-spk" data-speak="${esc(firstEx.es.replace(/\*\*/g, ""))}" title="听例句">🔊</button>
           </div>
-          ${wn.ex.zh ? `<div class="tx-pop-ex-zh">${esc(wn.ex.zh)}</div>` : ""}
+          ${firstEx.zh ? `<div class="tx-pop-ex-zh">${esc(firstEx.zh)}</div>` : ""}
         </div>`
       : "";
 
