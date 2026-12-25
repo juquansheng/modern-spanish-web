@@ -4,8 +4,8 @@
   const BOOK = window.BOOK;
   const TEXTDATA = window.TEXTDATA || { pages: {} };
   const PAGES = TEXTDATA.pages || {};
+  const LEX = window.LEX || null;
 
-  const LS_EDITS = "ems1.text.v1";
   const LS_UI = "ems1.textui.v1";
 
   const $ = (s, r = document) => r.querySelector(s);
@@ -17,41 +17,221 @@
     try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; }
   };
 
-  let edits = load(LS_EDITS, {});
   let ui = load(LS_UI, { theme: "auto", expanded: {}, font: "normal", leftMode: "text", hideBlank: false });
 
   const unitById = (id) => BOOK.units.find((u) => u.id === id) || null;
   const frontById = (id) => BOOK.front.find((f) => f.id === id) || null;
   const backById = (id) => BOOK.back.find((b) => b.id === id) || null;
 
-  const originalText = (p) => (PAGES[String(p)] || []).map(([, t]) => t).join("\n");
-  const pageText = (p) => (Object.prototype.hasOwnProperty.call(edits, String(p)) ? edits[String(p)] : originalText(p));
-  const isEdited = (p) => Object.prototype.hasOwnProperty.call(edits, String(p)) && edits[String(p)] !== originalText(p);
-
-  const debounce = (fn, ms) => {
-    let t = 0;
-    return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); };
-  };
-
-  let flagTimer = 0;
-  function flashSaved() {
-    const el = $("#saveFlag");
-    if (!el) return;
-    el.textContent = "已保存 " + new Date().toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" });
-    el.classList.add("show");
-    clearTimeout(flagTimer);
-    flagTimer = setTimeout(() => el.classList.remove("show"), 1600);
-  }
-
-  const saveEdits = debounce(() => {
-    localStorage.setItem(LS_EDITS, JSON.stringify(edits));
-    flashSaved();
-  }, 400);
+  const pageText = (p) => (PAGES[String(p)] || []).map(([, t]) => t).join("\n");
 
   const saveUi = () => localStorage.setItem(LS_UI, JSON.stringify(ui));
 
-  window.addEventListener("beforeunload", () => {
-    localStorage.setItem(LS_EDITS, JSON.stringify(edits));
+  /* ---------- 词典反查与点击小窗 ---------- */
+
+  const lemmaExact = new Map();
+  const lemmaFold = new Map();
+  if (LEX && window.WORDS && Array.isArray(window.WORDS.list)) {
+    window.WORDS.list.forEach((w) => {
+      if (w.formOf) return;
+      const k = LEX.norm(w.lemma);
+      if (k && !lemmaExact.has(k)) lemmaExact.set(k, w.id);
+      const fk = LEX.fold(w.lemma);
+      if (fk && !lemmaFold.has(fk)) lemmaFold.set(fk, w.id);
+    });
+  }
+
+  function resolveWord(surface) {
+    if (!LEX || !surface) return null;
+    const raw = LEX.norm(surface);
+    let id = null;
+
+    // 1. 精确原形命中
+    if (lemmaExact.has(raw)) id = lemmaExact.get(raw);
+    // 2. 精确词形命中（如 hablamos -> hablar）
+    if (!id) {
+      const hit = LEX.findFormHit(surface);
+      if (hit && hit.ids && hit.ids.length) id = hit.ids[0];
+    }
+    // 3. 去重音兜底（OCR 偶发丢重音）
+    if (!id) {
+      const fk = LEX.fold(surface);
+      if (fk && lemmaFold.has(fk)) id = lemmaFold.get(fk);
+    }
+    if (!id) return null;
+
+    let w = LEX.byId.get(id);
+    if (w && w.formOf && LEX.byId.get(w.formOf)) {
+      w = LEX.byId.get(w.formOf);
+    }
+    return w || null;
+  }
+
+  const WORD_RE = /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+/g;
+  const SINGLE_OK = new Set(["a", "y", "o", "e", "u"]);
+
+  function buildInteractiveHtml(rawText) {
+    if (!rawText) return "";
+    let out = "";
+    let last = 0;
+    WORD_RE.lastIndex = 0;
+    let m;
+    while ((m = WORD_RE.exec(rawText))) {
+      if (m.index > last) out += esc(rawText.slice(last, m.index));
+      const tok = m[0];
+      const low = tok.toLowerCase();
+      if (tok.length === 1 && !SINGLE_OK.has(low)) {
+        out += esc(tok);
+      } else {
+        const w = resolveWord(tok);
+        const cls = w ? "tx-w known" : "tx-w";
+        const widAttr = w ? ` data-wid="${esc(w.id)}"` : "";
+        out += `<span class="${cls}" data-word="${esc(tok)}"${widAttr}>${esc(tok)}</span>`;
+      }
+      last = m.index + tok.length;
+    }
+    if (last < rawText.length) out += esc(rawText.slice(last));
+    return out;
+  }
+
+  let popEl = null;
+  let popBackdrop = null;
+  let activeWordEl = null;
+
+  function closeWordPop() {
+    if (popEl) popEl.hidden = true;
+    if (popBackdrop) popBackdrop.hidden = true;
+    if (activeWordEl) {
+      activeWordEl.classList.remove("active");
+      activeWordEl = null;
+    }
+  }
+
+  function ensureWordPop() {
+    if (popEl) return popEl;
+    popBackdrop = document.createElement("div");
+    popBackdrop.className = "tx-pop-mask";
+    popBackdrop.hidden = true;
+    popBackdrop.addEventListener("click", closeWordPop);
+    document.body.appendChild(popBackdrop);
+
+    popEl = document.createElement("div");
+    popEl.id = "wordPop";
+    popEl.className = "tx-pop";
+    popEl.hidden = true;
+    popEl.setAttribute("role", "dialog");
+    document.body.appendChild(popEl);
+    return popEl;
+  }
+
+  function mdPlainInline(raw) {
+    return esc(raw || "")
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+      .replace(/`([^`]+)`/g, '<code class="wn-code">$1</code>');
+  }
+
+  function openWordPop(el) {
+    const surface = el.dataset.word || el.textContent.trim();
+    const wid = el.dataset.wid || "";
+    const w = (wid && LEX && LEX.byId.get(wid)) || resolveWord(surface);
+    const pop = ensureWordPop();
+
+    if (activeWordEl && activeWordEl !== el) activeWordEl.classList.remove("active");
+    activeWordEl = el;
+    el.classList.add("active");
+
+    const lemma = w ? (w.display || w.lemma) : surface;
+    const isInflected = w && LEX && LEX.norm(surface) !== LEX.norm(w.lemma);
+    const senses = (w && w.senses) || [];
+    const wn = w && LEX ? LEX.noteOf(w) : null;
+
+    const sensesHtml = senses.length
+      ? `<ol class="tx-pop-senses">${senses.slice(0, 4).map((s) =>
+          `<li>${esc(s.zh || "释义待补")}</li>`).join("")}</ol>`
+      : `<div class="tx-pop-empty">${w ? "词典暂无中文释义，可点下方查看详情或出现页。" : "词典未直接收录该词形，可听读音或去单词库搜索。"}</div>`;
+
+    const morphHtml = wn && wn.m
+      ? `<div class="tx-pop-morph"><span>形态：</span>${mdPlainInline(wn.m)}</div>`
+      : "";
+
+    const exHtml = wn && wn.ex && wn.ex.es
+      ? `<div class="tx-pop-ex">
+          <div class="tx-pop-ex-row">
+            <span class="tx-pop-ex-es">${mdPlainInline(wn.ex.es)}</span>
+            <button type="button" class="spk-btn tx-pop-ex-spk" data-speak="${esc(wn.ex.es.replace(/\*\*/g, ""))}" title="听例句">🔊</button>
+          </div>
+          ${wn.ex.zh ? `<div class="tx-pop-ex-zh">${esc(wn.ex.zh)}</div>` : ""}
+        </div>`
+      : "";
+
+    const detailHref = w && LEX ? LEX.hrefToWord(w.id) : `words.html#/q/${encodeURIComponent(surface)}`;
+    const detailLabel = w ? "查看单词详情 ›" : "去单词库搜索 ›";
+
+    pop.innerHTML = `
+      <div class="tx-pop-head">
+        <div class="tx-pop-title">
+          <strong class="tx-pop-lemma">${esc(lemma)}</strong>
+          ${w && w.pos ? `<span class="tx-pop-pos">${esc(w.pos)}</span>` : ""}
+          ${isInflected ? `<span class="tx-pop-form">文中：${esc(surface)}</span>` : ""}
+        </div>
+        <div class="tx-pop-hact">
+          <button type="button" class="btn ghost tx-pop-spk" id="txPopSpk" data-speak="${esc(surface)}" title="听读音">🔊 读音</button>
+          <button type="button" class="tx-pop-close" id="txPopClose" aria-label="关闭">✕</button>
+        </div>
+      </div>
+      <div class="tx-pop-body">
+        ${sensesHtml}
+        ${morphHtml}
+        ${exHtml}
+      </div>
+      <div class="tx-pop-foot">
+        ${isInflected ? `<button type="button" class="btn ghost tx-pop-spk-base" data-speak="${esc(lemma)}" title="听原形读音">🔊 原形 ${esc(lemma)}</button>` : "<span></span>"}
+        <a class="btn tx-pop-go" href="${detailHref}">${detailLabel}</a>
+      </div>`;
+
+    pop.hidden = false;
+    const isMobile = window.innerWidth <= 640;
+    popBackdrop.hidden = !isMobile;
+
+    if (isMobile) {
+      pop.style.left = "";
+      pop.style.top = "";
+    } else {
+      const rect = el.getBoundingClientRect();
+      const pw = Math.min(360, window.innerWidth - 24);
+      pop.style.width = pw + "px";
+      const ph = pop.offsetHeight || 220;
+      let left = rect.left;
+      if (left + pw > window.innerWidth - 12) left = window.innerWidth - pw - 12;
+      if (left < 12) left = 12;
+      let top = rect.bottom + 8;
+      if (top + ph > window.innerHeight - 12) {
+        top = Math.max(12, rect.top - ph - 8);
+      }
+      pop.style.left = Math.round(left) + "px";
+      pop.style.top = Math.round(top) + "px";
+    }
+
+    const spkBtn = pop.querySelector("#txPopSpk");
+    if (spkBtn && LEX) spkBtn.addEventListener("click", () => LEX.speak(spkBtn.dataset.speak, spkBtn));
+    pop.querySelector("#txPopClose").addEventListener("click", closeWordPop);
+    pop.querySelectorAll("[data-speak]").forEach((btn) => {
+      if (btn === spkBtn) return;
+      btn.addEventListener("click", () => LEX && LEX.speak(btn.dataset.speak, btn));
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    const wEl = e.target.closest(".tx-w");
+    if (wEl) {
+      e.stopPropagation();
+      openWordPop(wEl);
+      return;
+    }
+    if (popEl && !popEl.hidden && !e.target.closest("#wordPop")) {
+      closeWordPop();
+    }
   });
 
   /* ---------- theme / font ---------- */
@@ -170,7 +350,7 @@
 
   function updateStat() {
     const n = Object.keys(PAGES).length;
-    $("#txStat").textContent = n ? `已识别 ${n} / 305 页，可直接修改` : "文字识别中…";
+    $("#txStat").textContent = n ? `共 ${n} / 305 页 · 点词查释义听读音` : "文字加载中…";
   }
 
   function render(r = parseRoute()) {
@@ -199,11 +379,10 @@
 
   function pageBlock(p, totalLabel, blankAllowed = true) {
     const text = pageText(p);
-    const orig = originalText(p);
-    if (!orig && !text && ui.hideBlank) return null;
+    if (!text && ui.hideBlank) return null;
 
     const sec = document.createElement("section");
-    sec.className = "tx-page" + (!orig ? " blank" : "") + (isEdited(p) ? " modified" : "");
+    sec.className = "tx-page" + (!text ? " blank" : "");
     sec.id = "tp-" + p;
 
     const info = BOOK.pageInfo(p);
@@ -212,9 +391,7 @@
       <div class="tx-phead">
         <span class="pid">${esc(info.label)}</span>
         <span>${esc(totalLabel || "")}</span>
-        <span class="badge">已修改</span>
         <span class="spacer"></span>
-        <button class="tx-restore">恢复文字</button>
         <button class="tx-zoom">看原页</button>
       </div>
       <div class="tx-body">
@@ -224,7 +401,6 @@
 
     const content = sec.querySelector(".tx-content");
     const mode = ui.leftMode === "pdf" ? "pdf" : "text";
-    let box = null;
 
     if (mode === "pdf") {
       const img = document.createElement("img");
@@ -235,46 +411,15 @@
       img.addEventListener("click", () => openLightbox(p));
       content.appendChild(img);
     } else {
-      box = document.createElement("div");
-      box.className = "tx-text";
-      box.contentEditable = "true";
-      box.spellcheck = false;
-      box.innerText = text;
+      const box = document.createElement("div");
+      box.className = "tx-text tx-readonly";
+      if (text) {
+        box.innerHTML = buildInteractiveHtml(text);
+      } else {
+        box.innerHTML = '<span class="tx-empty-page">（本页无正文文字，可点右上角「看原页」查看扫描页）</span>';
+      }
       content.appendChild(box);
-
-      box.addEventListener("input", () => {
-        const v = box.innerText;
-        if (v === "" && !orig) delete edits[String(p)];
-        else edits[String(p)] = v;
-        sec.classList.toggle("modified", isEdited(p));
-        saveEdits();
-      });
-
-      box.addEventListener("paste", (e) => {
-        e.preventDefault();
-        const plain = (e.clipboardData || window.clipboardData).getData("text/plain");
-        document.execCommand("insertText", false, plain);
-      });
-
-      let base = text;
-      box.addEventListener("blur", () => {
-        const v = box.innerText;
-        if (v === base) return;
-        if (window.NOTEBOOK) window.NOTEBOOK.logHistory(p, "修改课文文字", `${base.length} → ${v.length} 字`);
-        base = v;
-      });
-      sec.addEventListener("tx-reset", () => { base = orig; });
     }
-
-    sec.querySelector(".tx-restore").addEventListener("click", () => {
-      if (!confirm(`恢复 P.${p} 的原始识别文字？你的修改将丢失。`)) return;
-      delete edits[String(p)];
-      if (box) { box.innerText = orig; sec.dispatchEvent(new Event("tx-reset")); }
-      sec.classList.remove("modified");
-      sec.classList.toggle("blank", !orig);
-      saveEdits();
-      if (window.NOTEBOOK) window.NOTEBOOK.logHistory(p, "恢复原文", "");
-    });
 
     sec.querySelector(".tx-zoom").addEventListener("click", () => openLightbox(p));
 
@@ -307,8 +452,7 @@
         <button id="toggleBlank">${ui.hideBlank ? "显示空白页" : "隐藏空白页"}</button>
         <span class="sep"></span>
         <button id="exportUnit">导出本课</button>
-        <button id="resetUnit">恢复本课全部</button>
-        <span class="hint">左栏可切文字/原页；右侧笔记两版共享</span>
+        <span class="hint">点击任意西语单词查释义与读音；右侧笔记两版共享</span>
       </div>
       <div id="txPages"></div>`;
 
@@ -325,12 +469,6 @@
     $("#modePdf").addEventListener("click", () => { ui.leftMode = "pdf"; saveUi(); renderUnit(u, null); });
     $("#toggleBlank").addEventListener("click", () => { ui.hideBlank = !ui.hideBlank; saveUi(); renderUnit(u, null); });
     $("#exportUnit").addEventListener("click", () => exportMarkdown([u]));
-    $("#resetUnit").addEventListener("click", () => {
-      if (!confirm(`恢复 ${u.cn} 全部页面为原始识别文字？`)) return;
-      for (let p = u.pdfStart; p <= u.pdfEnd; p++) delete edits[String(p)];
-      saveEdits();
-      renderUnit(u, null);
-    });
   }
 
   function renderDoc(doc, kicker, page) {
@@ -398,6 +536,10 @@
   window.addEventListener("mouseup", () => { drag = null; });
 
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && popEl && !popEl.hidden) {
+      closeWordPop();
+      return;
+    }
     if (!$("#lightbox").hidden) {
       if (e.key === "Escape") closeLb();
       if (e.key === "ArrowLeft" && lbIndex > 0) { lbIndex--; showLb(); }
@@ -507,34 +649,8 @@
     URL.revokeObjectURL(a.href);
   }
 
-  $("#exportBtn").addEventListener("click", () => exportMarkdown(null));
-
-  $("#backupBtn").addEventListener("click", () => {
-    const blob = new Blob([JSON.stringify({ app: "ems1-text", exportedAt: new Date().toISOString(), edits }, null, 2)], { type: "application/json" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = `现代西班牙语1-文字修改备份-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(a.href);
-  });
-
-  $("#importBtn").addEventListener("click", () => $("#importFile").click());
-  $("#importFile").addEventListener("change", (e) => {
-    const f = e.target.files[0];
-    if (!f) return;
-    const fr = new FileReader();
-    fr.onload = () => {
-      try {
-        const data = JSON.parse(fr.result);
-        if (!confirm("导入会覆盖当前全部文字修改，继续？")) return;
-        edits = data.edits || {};
-        localStorage.setItem(LS_EDITS, JSON.stringify(edits));
-        route();
-      } catch (err) { alert("文件格式不正确。"); }
-      e.target.value = "";
-    };
-    fr.readAsText(f);
-  });
+  const exportBtn = $("#exportBtn");
+  if (exportBtn) exportBtn.addEventListener("click", () => exportMarkdown(null));
 
   /* ---------------- 当前页 / 跳页 ---------------- */
 
@@ -600,6 +716,7 @@
   if (mainEl) {
     let ticking = false;
     mainEl.addEventListener("scroll", () => {
+      if (popEl && !popEl.hidden && window.innerWidth > 640) closeWordPop();
       if (ticking) return;
       ticking = true;
       requestAnimationFrame(() => { ticking = false; refreshCur(); });

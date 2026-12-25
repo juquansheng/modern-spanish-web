@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
-<meta property="og:title" content="现代西班牙语 1 · 文字版（可编辑）">
-<meta property="og:description" content="新版现代西班牙语学生用书 1 OCR 纯文字对照版，支持逐页编辑与笔记。">
-<title>现代西班牙语 1 · 文字版（可编辑）</title>
+<meta property="og:title" content="现代西班牙语 1 · 文字版">
+<meta property="og:description" content="新版现代西班牙语学生用书 1 纯文字对照版，点击单词即可听读音、看释义并跳至单词详情。">
+<title>现代西班牙语 1 · 文字版</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lex.css">
 <link rel="stylesheet" href="css/text.css">
 </head>
 <body>
@@ -26,7 +27,7 @@
     <div class="brand-mark">Ñ</div>
     <div class="brand-text">
       <strong>现代西班牙语 · 文字版</strong>
-      <span>可编辑纯文字 · 与扫描页对应</span>
+      <span>与原书逐页对应 · 点词听读音查释义</span>
     </div>
   </div>
 
@@ -37,15 +38,11 @@
   </div>
 
   <div class="top-actions">
-    <span class="save-flag" id="saveFlag"></span>
     <a class="btn ghost nav-link" href="index.html" title="返回图文阅读">图文版</a>
     <a class="btn ghost nav-link" href="words.html" title="单词查询">单词</a>
     <a class="btn ghost nav-link" href="points.html" title="知识点讲解">知识点</a>
     <button class="btn ghost" id="exportBtn">导出文字</button>
-    <button class="btn ghost" id="backupBtn">备份</button>
-    <button class="btn ghost" id="importBtn">导入</button>
-    <button class="icon-btn" id="themeBtn">◐</button>
-    <input type="file" id="importFile" accept="application/json" hidden>
+    <button class="icon-btn" id="themeBtn" title="切换主题">◐</button>
   </div>
 </header>
 
@@ -56,7 +53,7 @@
       <div class="tx-stat" id="txStat">文字识别中…</div>
     </div>
     <nav class="tree" id="tree"></nav>
-    <div class="side-foot">文字由 OCR 识别，可逐页修改；修改保存在本机浏览器</div>
+    <div class="side-foot">文字与原书逐页对应（只读）· 点击任意西语词听读音查释义</div>
   </aside>
 
   <main class="main" id="main">
@@ -78,6 +75,11 @@
 
 <script src="js/data.js"></script>
 <script src="js/text_ocr.js"></script>
+<script src="js/words.js"></script>
+<script src="js/words_defs.js"></script>
+<script src="js/word_index.js"></script>
+<script src="js/word_notes.js"></script>
+<script src="js/lex_core.js"></script>
 <script src="js/notebook.js"></script>
 <script src="js/text.js"></script>
 <script src="js/nav.js"></script>
