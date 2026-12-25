@@ -271,6 +271,86 @@
     });
   }
 
+  /* ---------- 西语点击朗读（有道西语音频优先，离线回退浏览器 SpeechSynthesis） ---------- */
+
+  let curAudio = null;
+  let curBtn = null;
+
+  function cleanForSpeech(raw) {
+    let s = String(raw || "");
+    s = s.replace(/\*\*/g, "").replace(/\*/g, "").replace(/[«»`]/g, "");
+    s = s.replace(/\+\s*inf\.?/gi, "").replace(/\.\.\./g, " ");
+    s = s.replace(/\bel\/la\b/gi, "el").replace(/\blos\/las\b/gi, "los");
+    // 形如 "estudiado, da" / "nuevo, va" 取第一个主词形朗读
+    if (/^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+,\s*[a-z]{1,3}$/.test(s.trim())) {
+      s = s.split(",")[0];
+    }
+    return s.replace(/\s+/g, " ").trim();
+  }
+
+  function clearSpeaking() {
+    if (curBtn) { curBtn.classList.remove("speaking"); curBtn = null; }
+  }
+
+  function speakFallback(text, btn) {
+    if (!("speechSynthesis" in window)) { clearSpeaking(); return; }
+    try {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "es-ES";
+      u.rate = 0.92;
+      const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+      const esv = voices.find((v) => /^es[-_]/i.test(v.lang)) || voices.find((v) => /spanish|español/i.test(v.name));
+      if (esv) u.voice = esv;
+      u.onend = clearSpeaking;
+      u.onerror = clearSpeaking;
+      if (btn) { curBtn = btn; btn.classList.add("speaking"); }
+      window.speechSynthesis.speak(u);
+    } catch (e) {
+      clearSpeaking();
+    }
+  }
+
+  function speak(rawText, btn) {
+    const text = cleanForSpeech(rawText);
+    if (!text) return;
+    if (curAudio) {
+      try { curAudio.pause(); curAudio.src = ""; } catch (e) {}
+      curAudio = null;
+    }
+    if ("speechSynthesis" in window) {
+      try { window.speechSynthesis.cancel(); } catch (e) {}
+    }
+    clearSpeaking();
+    if (btn) { curBtn = btn; btn.classList.add("speaking"); }
+
+    try {
+      const a = new Audio("https://dict.youdao.com/dictvoice?audio=" + encodeURIComponent(text) + "&le=es");
+      curAudio = a;
+      let fellBack = false;
+      const fallback = () => {
+        if (fellBack || curAudio !== a) return;
+        fellBack = true;
+        curAudio = null;
+        speakFallback(text, btn);
+      };
+      a.addEventListener("ended", () => { if (curAudio === a) { curAudio = null; clearSpeaking(); } });
+      a.addEventListener("error", fallback);
+      const p = a.play();
+      if (p && typeof p.catch === "function") p.catch(fallback);
+    } catch (e) {
+      speakFallback(text, btn);
+    }
+  }
+
+  function noteOf(w) {
+    const map = window.WORD_NOTES || {};
+    if (!w) return null;
+    if (map[w.id]) return map[w.id];
+    if (w.formOf && map[w.formOf]) return map[w.formOf];
+    return null;
+  }
+
   /* ---------- 移动端侧栏遮罩（不影响桌面端） ---------- */
 
   function initMobileBackdrop() {
@@ -300,6 +380,7 @@
     pointsByUnit, pointById,
     KIND_LABEL, SEC_LABEL,
     bindWordLinks,
+    speak, noteOf, cleanForSpeech,
     counts: {
       words: WORDS.list.length,
       forms: Object.keys(formPages).length,

@@ -233,8 +233,16 @@
         </div>
 
         ${(p.examples || []).length ? `<div class="wd-section"><h3>例句 · EJEMPLOS</h3>
-          <div class="ex-table">${p.examples.map((e) =>
-            `<div class="ex-row"><div class="ex-es">${e.es}</div><div class="ex-zh">${e.zh}</div></div>`).join("")}</div>
+          <div class="ex-table">${p.examples.map((e) => {
+            const plainEs = String(e.es || "").replace(/<[^>]+>/g, "");
+            return `<div class="ex-row">
+              <div class="ex-top">
+                <div class="ex-es">${e.es}</div>
+                <button type="button" class="spk-btn" data-speak="${esc(plainEs)}" title="听例句读音" aria-label="听例句读音">🔊</button>
+              </div>
+              <div class="ex-zh">${e.zh}</div>
+            </div>`;
+          }).join("")}</div>
         </div>` : ""}
 
         ${(p.pitfalls || []).length ? `<div class="wd-section"><h3>易错点 · CUIDADO</h3>
@@ -248,6 +256,12 @@
       </div>`;
 
     $("#back").addEventListener("click", () => navigate(u ? "#/u/" + u.num : "#/"));
+    $$(".spk-btn[data-speak]", $("#view")).forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        LEX.speak(btn.dataset.speak, btn);
+      });
+    });
     $("#toBook").addEventListener("click", () => {
       location.href = u ? `index.html#/u/${u.num}/s/${p.sec}` : "index.html";
     });
