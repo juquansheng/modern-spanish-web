@@ -41,8 +41,32 @@
   function parseRoute() {
     const p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     if (p[0] === "p") return { kind: "point", id: p[1] || "" };
+    if (p[0] === "u" && p[2] === "vocab") return { kind: "vocab", unit: Number(p[1]) || 0 };
     if (p[0] === "u") return { kind: "unit", unit: Number(p[1]) || 0 };
     return { kind: "all", unit: 0 };
+  }
+
+  /* ---------- 各课「单词笔记」数据与 Google AI Studio 接口 ---------- */
+
+  const UVN_BUNDLE = window.UNIT_VOCAB_NOTES || { meta: {}, notes: {} };
+  const UVN_LS_KEY = "ems1.uvn.v1";
+  const UVN_API_KEY = "ems1.aistudio.key.v1";
+
+  function uvnLocalAll() {
+    try { return JSON.parse(localStorage.getItem(UVN_LS_KEY) || "{}"); } catch (e) { return {}; }
+  }
+  function uvnSaveLocal(unit, rec) {
+    const all = uvnLocalAll();
+    all[String(unit)] = rec;
+    localStorage.setItem(UVN_LS_KEY, JSON.stringify(all));
+  }
+  function uvnMeta(unit) {
+    return (UVN_BUNDLE.meta && UVN_BUNDLE.meta[String(unit)]) || null;
+  }
+  function uvnNote(unit) {
+    const loc = uvnLocalAll()[String(unit)];
+    if (loc && loc.md) return loc;
+    return (UVN_BUNDLE.notes && UVN_BUNDLE.notes[String(unit)]) || null;
   }
   const navigate = (h) => { if (location.hash === h) render(); else location.hash = h; };
 
@@ -96,6 +120,14 @@
           `<span class="tr-title">${esc(LEX.SEC_LABEL[k] || k)}<small>${arr.length}</small></span>`;
         holder.appendChild(sub);
       });
+
+      const vn = uvnNote(u.num);
+      const vSub = document.createElement("div");
+      vSub.className = "tree-row sub-row";
+      vSub.dataset.href = "#/u/" + u.num + "/vocab";
+      vSub.innerHTML = `<span class="tr-dot" style="background:#0d8a8a"></span>` +
+        `<span class="tr-title">单词笔记<small>${vn ? (vn.count ? vn.count + " 词" : "已生成") : "AI 生成"}</small></span>`;
+      holder.appendChild(vSub);
 
       chev.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -173,6 +205,26 @@
     parts.push(`<button class="wd-back" id="backAll">‹ 全部知识点</button>
       <h1 class="lex-h1">${esc(u ? u.cn : "第 " + unit + " 课")}<span style="color:var(--muted);font-size:15px;font-weight:400"> · UNIDAD ${u ? u.roman : ""}</span></h1>
       <p class="lex-sub">${list.length} 条 · 点卡片看讲解</p>`);
+    const vn = uvnNote(unit);
+    const vm = uvnMeta(unit);
+    parts.push(`<div class="wd-section" id="pc-vocab-notes">
+      <h3>单词笔记 · NOTAS DE VOCABULARIO</h3>
+      <div class="uvn-entry-card" id="openUnitVocab">
+        <div class="pc-top">
+          <span class="pc-dot" style="background:#0d8a8a"></span>
+          <span class="pc-kind">单词笔记</span>
+          <span class="pc-unit">${vm ? esc(vm.printed) : ""}</span>
+        </div>
+        <div class="pc-title">${esc(u ? u.cn : "第 " + unit + " 课")} · 课本词汇表逐词精讲（形态 · 变位 · 词族 · 例句）</div>
+        <div class="pc-foot">
+          ${vn
+            ? `<span class="pc-n uvn-ready">${vn.source === "curated" ? "精选完整笔记" : "AI Studio 已生成"}${vn.count ? " · " + vn.count + " 词" : ""}</span>`
+            : `<span class="pc-n">待生成 · 支持 Google AI Studio 一键获取</span>`}
+          <span class="pc-n">点击可听读音</span>
+        </div>
+      </div>
+    </div>`);
+
     ["comunicacion", "fonetica", "gramatica", "ortografia", "cultura", "vocabulario"].forEach((k) => {
       const arr = bySec[k];
       if (!arr || !arr.length) return;
@@ -183,7 +235,302 @@
     });
     $("#view").innerHTML = parts.join("");
     $("#backAll").addEventListener("click", () => navigate("#/"));
+    $("#openUnitVocab").addEventListener("click", () => navigate("#/u/" + unit + "/vocab"));
     bindCards();
+  }
+
+  /* ---------- 各课「单词笔记」渲染与 Google AI Studio 生成 ---------- */
+
+  function findWordIdForHead(headText) {
+    const clean = String(headText || "").split("|")[0].replace(/^\d+\.\s*/, "").trim();
+    const first = clean.split(",")[0].split("+")[0].replace(/\.\.\./g, " ").trim();
+    const tries = [clean, first, first.split(/\s+/)[0]].filter(Boolean);
+    for (const t of tries) {
+      const hit = LEX.findFormHit(t);
+      if (hit && hit.ids && hit.ids.length) {
+        const w = LEX.byId.get(hit.ids[0]);
+        if (w) return w.formOf && LEX.byId.get(w.formOf) ? w.formOf : w.id;
+      }
+      const fk = LEX.fold(t);
+      const found = (window.WORDS.list || []).find((x) => !x.formOf && LEX.fold(x.lemma) === fk);
+      if (found) return found.id;
+    }
+    return null;
+  }
+
+  function uvnInline(raw) {
+    return esc(raw || "")
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+      .replace(/`([^`]+)`/g, (_, code) =>
+        `<button type="button" class="wn-code wn-speak-code" data-speak="${code}" title="点击听读音">${code}</button>`
+      );
+  }
+
+  function renderVocabMarkdown(md) {
+    const lines = String(md || "").replace(/\r\n/g, "\n").split("\n");
+    const out = [];
+    let inCard = false;
+    let inList = false;
+    let inQuote = false;
+    let tableRows = [];
+
+    const closeList = () => { if (inList) { out.push("</ul>"); inList = false; } };
+    const closeCard = () => { closeList(); if (inCard) { out.push("</div>"); inCard = false; } };
+    const closeQuote = () => { if (inQuote) { out.push("</blockquote>"); inQuote = false; } };
+    const flushTable = () => {
+      if (!tableRows.length) return;
+      const parseRow = (r) => r.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      const head = parseRow(tableRows[0]);
+      const body = tableRows.slice(2).map(parseRow);
+      out.push('<div class="uvn-table-wrap"><table class="uvn-table"><thead><tr>' +
+        head.map((h) => `<th>${uvnInline(h)}</th>`).join("") +
+        "</tr></thead><tbody>" +
+        body.map((cols) => "<tr>" + cols.map((c, idx) => {
+          const plain = c.replace(/\*\*/g, "").replace(/`/g, "").trim();
+          const speakable = idx !== 1 && /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{2,}/.test(plain);
+          return speakable
+            ? `<td><button type="button" class="uvn-cell-spk" data-speak="${esc(plain)}" title="点击听读音">${uvnInline(c)}</button></td>`
+            : `<td>${uvnInline(c)}</td>`;
+        }).join("") + "</tr>").join("") +
+        "</tbody></table></div>");
+      tableRows = [];
+    };
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      const trim = line.trim();
+
+      if (trim.startsWith("|") && trim.endsWith("|")) {
+        closeCard(); closeQuote();
+        tableRows.push(trim);
+        continue;
+      } else if (tableRows.length) {
+        flushTable();
+      }
+
+      if (!trim) {
+        closeQuote();
+        continue;
+      }
+      if (/^---+$/.test(trim)) {
+        closeCard(); closeQuote();
+        continue;
+      }
+      if (trim.startsWith(">")) {
+        closeCard();
+        if (!inQuote) { out.push('<blockquote class="uvn-quote">'); inQuote = true; }
+        const qt = trim.replace(/^>\s?/, "");
+        if (qt.startsWith("- ")) out.push(`<div class="uvn-qline">• ${uvnInline(qt.slice(2))}</div>`);
+        else out.push(`<div>${uvnInline(qt)}</div>`);
+        continue;
+      }
+      closeQuote();
+
+      if (trim.startsWith("# ") || trim.startsWith("## ")) {
+        closeCard();
+        const title = trim.replace(/^#+\s+/, "");
+        out.push(`<h2 class="uvn-part">${uvnInline(title)}</h2>`);
+        continue;
+      }
+
+      if (trim.startsWith("### ")) {
+        closeCard();
+        const body = trim.slice(4).trim();
+        const parts = body.split("|");
+        const left = parts[0].trim();
+        const right = parts.slice(1).join("|").trim();
+        const speakText = left.replace(/^\d+\.\s*/, "").trim();
+        const wid = findWordIdForHead(left);
+        out.push(`<div class="uvn-card">
+          <div class="uvn-card-head">
+            <button type="button" class="spk-btn" data-speak="${esc(speakText)}" title="听读音" aria-label="听读音">🔊</button>
+            <div class="uvn-card-title">
+              <strong class="uvn-word">${uvnInline(left)}</strong>
+              ${right ? `<span class="uvn-gloss">${uvnInline(right)}</span>` : ""}
+            </div>
+            ${wid ? `<a class="uvn-dict-link" href="${LEX.hrefToWord(wid)}">词典 ›</a>` : ""}
+          </div>`);
+        inCard = true;
+        continue;
+      }
+
+      if (/^[-*]\s+/.test(trim)) {
+        if (!inList) { out.push('<ul class="uvn-list">'); inList = true; }
+        const content = trim.replace(/^[-*]\s+/, "");
+        const isSub = /^\s{2,}[-*]\s+/.test(line);
+        // 例句行自动提取西语句子加朗读按钮
+        const exMatch = /^\*\*例句\*\*[:：]\s*(.+)$/.exec(content);
+        if (exMatch) {
+          const exRaw = exMatch[1];
+          const esOnly = exRaw.split("（")[0].replace(/\*\*/g, "").trim();
+          out.push(`<li class="uvn-ex-li"><span class="uvn-ex-txt">${uvnInline(content)}</span>` +
+            (esOnly ? `<button type="button" class="spk-btn" data-speak="${esc(esOnly)}" title="听例句读音">🔊</button>` : "") +
+            `</li>`);
+        } else {
+          out.push(`<li class="${isSub ? "uvn-sub-li" : ""}">${uvnInline(content)}</li>`);
+        }
+        continue;
+      }
+
+      closeList();
+      out.push(`<p class="uvn-p">${uvnInline(trim)}</p>`);
+    }
+
+    flushTable();
+    closeCard();
+    closeQuote();
+    return out.join("\n");
+  }
+
+  async function fetchImageBase64(url) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("无法加载课本图片：" + url);
+    const blob = await res.blob();
+    return new Promise((resolve, reject) => {
+      const fr = new FileReader();
+      fr.onload = () => resolve(String(fr.result || "").split(",")[1] || "");
+      fr.onerror = reject;
+      fr.readAsDataURL(blob);
+    });
+  }
+
+  async function generateUnitVocabViaAIStudio(unit, apiKey, model, onStatus) {
+    const meta = uvnMeta(unit);
+    if (!meta) throw new Error("未找到本课词汇表页码信息");
+    onStatus(`正在读取 ${meta.cn}（${meta.printed}）课本词汇页图片…`);
+    const prompt = `你是一位资深的西班牙语教材教研专家。请仔细阅读附带的《现代西班牙语 学生用书1》${meta.cn}（${meta.printed}）词汇表扫描页图片，按课本词汇表的原始顺序完整提取全部词条（一个不漏），严格按以下 Markdown 格式整理：
+
+这份笔记涵盖了 **《现代西班牙语 学生用书1》${meta.cn}（${meta.printed}）词汇表的全部 N 个词条**，按课本顺序整理。
+
+> **符号说明**：
+> - \`现在时\`：默认给出陈述式现在时 **yo / tú / él / nosotros / vosotros / ellos** 的变位（不规则部分**加粗**）。
+> - \`p.p.\`：过去分词；\`复\`：复数形式；\`m./f.\`：阳性/阴性；\`prnl.\`：自复动词。
+> - \`词族\`：汇总该词对应的动词、名词、形容词、副词等衍生词。
+
+---
+
+按页码与左右栏分组（如 \`# 第一部分：P.XX 左栏（1–...）\`），每个词条严格使用：
+### 序号. 西语词条 | *词性* 中文释义
+- **形态**：（动词写规则/不规则类型，换行缩进列出 \`现在时\` 6 人称与 \`p.p.\`，不规则部分**加粗**；名词写阴阳性与 \`复：\`；形容词写性数变化）
+- **词族**：（西语词用反引号包裹）
+- **例句**：自然地道的西语句子（目标词**加粗**）。（中文翻译。）
+
+最后附本课高频不规则动词速查表（Markdown 表格，列：原形 | 不规则类型 | yo | tú | él/ella/Ud. | nosotros | vosotros | ellos/Uds. | 过去分词）。只输出 Markdown 正文，不要多余寒暄。`;
+
+    const parts = [{ text: prompt }];
+    for (const p of meta.pages) {
+      const pad = String(p).padStart(3, "0");
+      const b64 = await fetchImageBase64(`pages/p${pad}.webp`);
+      parts.push({ inline_data: { mime_type: "image/webp", data: b64 } });
+    }
+
+    onStatus(`正在调用 Google AI Studio（${model}）生成 ${meta.cn} 单词笔记，约需 15–40 秒…`);
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts }],
+        generationConfig: { temperature: 0.2, maxOutputTokens: 16384 },
+      }),
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      throw new Error((data && data.error && data.error.message) || `HTTP ${res.status}`);
+    }
+    const cands = data.candidates || [];
+    const md = cands.length
+      ? (cands[0].content.parts || []).map((x) => x.text || "").join("\n").trim()
+      : "";
+    if (!md) throw new Error("Google AI Studio 返回内容为空");
+    const count = (md.match(/^###\s+\d+\./gm) || []).length;
+    uvnSaveLocal(unit, { source: "ai-studio", count, md, updatedAt: Date.now() });
+    return md;
+  }
+
+  function renderUnitVocab(unit) {
+    const u = BOOK.units.find((x) => x.num === unit);
+    const meta = uvnMeta(unit);
+    const note = uvnNote(unit);
+    const savedKey = localStorage.getItem(UVN_API_KEY) || "";
+
+    $("#view").innerHTML = `
+      <div class="pdetail uvn-detail">
+        <button class="wd-back" id="uvnBack">‹ 返回${u ? esc(u.cn) : ""}</button>
+        <div class="pd-head">
+          <div class="wd-badges" style="margin-bottom:10px">
+            <span class="wd-badge" style="background:#0d8a8a;color:#fff">单词笔记</span>
+            ${u ? `<span class="wd-badge">${esc(u.cn)} · UNIDAD ${u.roman}</span>` : ""}
+            ${meta ? `<span class="wd-badge">${esc(meta.printed)}</span>` : ""}
+            ${note ? `<span class="wd-badge">${note.source === "curated" ? "精选笔记" : "AI Studio 生成"}${note.count ? " · " + note.count + " 词" : ""}</span>` : ""}
+          </div>
+          <h1 class="pd-title">${esc(u ? u.cn : "第 " + unit + " 课")} · 单词笔记</h1>
+          <div class="uvn-bar">
+            <button type="button" class="btn lx-primary" id="uvnToggleAi">✨ AI Studio ${note ? "重新生成" : "一键生成本课笔记"}</button>
+            ${meta ? `<a class="btn ghost nav-link" href="index.html#/u/${unit}/p/${meta.pages[0]}">看原书词汇页</a>` : ""}
+            ${note ? `<button type="button" class="btn ghost" id="uvnExportMd">导出 Markdown</button>` : ""}
+          </div>
+        </div>
+
+        <div class="uvn-ai-box" id="uvnAiBox" ${note ? "hidden" : ""}>
+          <div class="uvn-ai-title">通过 Google AI Studio 接口直接读取本课词汇表图片并生成笔记</div>
+          <div class="uvn-ai-row">
+            <input type="password" class="lx-input" id="uvnKey" placeholder="粘贴你的 Google AI Studio API Key（仅保存在本机浏览器）" value="${esc(savedKey)}">
+            <select class="lx-input uvn-model" id="uvnModel">
+              <option value="gemini-2.5-flash">gemini-2.5-flash（推荐 · 快速）</option>
+              <option value="gemini-2.5-pro">gemini-2.5-pro（更精细）</option>
+            </select>
+            <button type="button" class="btn lx-primary" id="uvnRunAi">开始生成</button>
+          </div>
+          <div class="uvn-ai-tip" id="uvnAiStatus">说明：API Key 仅保存在当前浏览器 localStorage；也可在本地命令行运行 <code>python tools/gen_unit_vocab_notes.py --all</code> 批量生成全部 16 课。</div>
+        </div>
+
+        <div class="uvn-content" id="uvnContent">
+          ${note ? renderVocabMarkdown(note.md) : '<div class="lex-empty">本课尚未生成单词笔记。<br>在上方填入你的 Google AI Studio API Key，点击「开始生成」即可按第四课精选格式自动生成本课全部词条笔记。</div>'}
+        </div>
+      </div>`;
+
+    $("#uvnBack").addEventListener("click", () => navigate("#/u/" + unit));
+    $("#uvnToggleAi").addEventListener("click", () => {
+      const box = $("#uvnAiBox");
+      box.hidden = !box.hidden;
+    });
+    if ($("#uvnExportMd") && note) {
+      $("#uvnExportMd").addEventListener("click", () => {
+        const blob = new Blob([note.md], { type: "text/markdown;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `u${String(unit).padStart(2, "0")}.md`;
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+    }
+    $("#uvnRunAi").addEventListener("click", async () => {
+      const key = $("#uvnKey").value.trim();
+      const model = $("#uvnModel").value;
+      const statusEl = $("#uvnAiStatus");
+      const btn = $("#uvnRunAi");
+      if (!key) { statusEl.textContent = "请先填写 Google AI Studio API Key。"; return; }
+      localStorage.setItem(UVN_API_KEY, key);
+      btn.disabled = true;
+      btn.textContent = "生成中…";
+      try {
+        await generateUnitVocabViaAIStudio(unit, key, model, (msg) => { statusEl.textContent = msg; });
+        renderUnitVocab(unit);
+      } catch (err) {
+        statusEl.textContent = "生成失败：" + (err && err.message ? err.message : String(err));
+        btn.disabled = false;
+        btn.textContent = "开始生成";
+      }
+    });
+
+    $$("[data-speak]", $("#view")).forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        LEX.speak(btn.dataset.speak, btn);
+      });
+    });
   }
 
   function bindCards() {
@@ -463,6 +810,7 @@
     const r = parseRoute();
     buildTree();
     if (r.kind === "point") renderDetail(r.id);
+    else if (r.kind === "vocab") renderUnitVocab(r.unit);
     else if (r.kind === "unit") renderUnit(r.unit);
     else renderAll();
     $("#main").scrollTop = 0;
