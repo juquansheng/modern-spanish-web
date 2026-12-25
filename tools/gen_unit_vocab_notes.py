@@ -33,22 +33,22 @@ OUT_JS = os.path.join(ROOT, "js", "unit_vocab_notes.js")
 
 # 各课词汇表（VOCABULARIO）对应的 PDF 页码与书上页码（pdfOffset = 15）
 UNIT_VOCAB_PAGES = {
-    1:  {"cn": "第一课",   "pages": [18, 19],      "printed": "P.3–P.4"},
-    2:  {"cn": "第二课",   "pages": [34, 35],      "printed": "P.19–P.20"},
-    3:  {"cn": "第三课",   "pages": [50, 51],      "printed": "P.35–P.36"},
-    4:  {"cn": "第四课",   "pages": [66, 67],      "printed": "P.51–P.52"},
-    5:  {"cn": "第五课",   "pages": [82, 83],      "printed": "P.67–P.68"},
-    6:  {"cn": "第六课",   "pages": [100, 101],    "printed": "P.85–P.86"},
-    7:  {"cn": "第七课",   "pages": [116, 117],    "printed": "P.101–P.102"},
-    8:  {"cn": "第八课",   "pages": [132, 133],    "printed": "P.117–P.118"},
-    9:  {"cn": "第九课",   "pages": [148, 149],    "printed": "P.133–P.134"},
-    10: {"cn": "第十课",   "pages": [166, 167],    "printed": "P.151–P.152"},
-    11: {"cn": "第十一课", "pages": [182, 183, 184], "printed": "P.167–P.169"},
-    12: {"cn": "第十二课", "pages": [200, 201, 202], "printed": "P.185–P.187"},
-    13: {"cn": "第十三课", "pages": [218, 219, 220], "printed": "P.203–P.205"},
-    14: {"cn": "第十四课", "pages": [238, 239, 240], "printed": "P.223–P.225"},
-    15: {"cn": "第十五课", "pages": [260, 261, 262], "printed": "P.245–P.247"},
-    16: {"cn": "第十六课", "pages": [278, 279, 280], "printed": "P.263–P.265"},
+    1:  {"cn": "第一课",   "pages": [18, 19],   "printed": "P.3–P.4"},
+    2:  {"cn": "第二课",   "pages": [34],       "printed": "P.19"},
+    3:  {"cn": "第三课",   "pages": [50, 51],   "printed": "P.35–P.36"},
+    4:  {"cn": "第四课",   "pages": [66, 67],   "printed": "P.51–P.52"},
+    5:  {"cn": "第五课",   "pages": [82, 83],   "printed": "P.67–P.68"},
+    6:  {"cn": "第六课",   "pages": [100],      "printed": "P.85"},
+    7:  {"cn": "第七课",   "pages": [116, 117], "printed": "P.101–P.102"},
+    8:  {"cn": "第八课",   "pages": [132, 133], "printed": "P.117–P.118"},
+    9:  {"cn": "第九课",   "pages": [148, 149], "printed": "P.133–P.134"},
+    10: {"cn": "第十课",   "pages": [166, 167], "printed": "P.151–P.152"},
+    11: {"cn": "第十一课", "pages": [182, 183], "printed": "P.167–P.168"},
+    12: {"cn": "第十二课", "pages": [200, 201], "printed": "P.185–P.186"},
+    13: {"cn": "第十三课", "pages": [218, 219], "printed": "P.203–P.204"},
+    14: {"cn": "第十四课", "pages": [238, 239], "printed": "P.223–P.224"},
+    15: {"cn": "第十五课", "pages": [260, 261], "printed": "P.245–P.246"},
+    16: {"cn": "第十六课", "pages": [278, 279], "printed": "P.263–P.264"},
 }
 
 PROMPT_TEMPLATE = """你是一位资深的西班牙语教材教研专家。请仔细阅读附带的《现代西班牙语 学生用书1》{cn}（{printed}）词汇表扫描页图片，**按课本词汇表的原始顺序完整提取全部词条（一个不漏）**，并严格按照以下 Markdown 格式整理成「单词笔记」：
@@ -130,7 +130,7 @@ def build_bundle():
         md = open(md_path, "r", encoding="utf-8").read().strip()
         count = len(re.findall(r"^###\s+\d+\.", md, flags=re.M))
         bundle["notes"][str(u)] = {
-            "source": "curated" if u == 4 else "ai-studio",
+            "source": "curated",
             "count": count,
             "md": md,
         }
